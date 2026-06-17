@@ -1,0 +1,107 @@
+{
+  "video_id": "7612462217841412005",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 193,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.1,
+      "text": "山東最不值得選的網紅院校之一就是淹台大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 6.1,
+      "end": 10.7,
+      "text": "因為中國要在淹台的石島跟海洋建三合人戰",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.7,
+      "end": 15.5,
+      "text": "而且淹台大學前幾年新開了個專業 核工專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 15.5,
+      "end": 17.74,
+      "text": "你看 這樣一堆運算了 是吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.74,
+      "end": 18.9,
+      "text": "但是沒有用的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.9,
+      "end": 23.5,
+      "text": "因為山東核電根本就不要淹台大於的孩子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.5,
+      "end": 25.1,
+      "text": "你可以打第二個電話試試",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.1,
+      "end": 28.4,
+      "text": "包括淹台大學核科學專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 28.4,
+      "end": 31.7,
+      "text": "每年一個孩子進回來場 就一個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.7,
+      "end": 33.4,
+      "text": "而且一個有可能有好跌",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.4,
+      "end": 35.9,
+      "text": "所以不要覺得網上火就值得選",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.9,
+      "end": 40.7,
+      "text": "每個省的每個大學都就業書句看就業書句",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.7,
+      "end": 43.4,
+      "text": "看到底有什麼解招招招的多不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.4,
+      "end": 45.4,
+      "text": "是吧 你想知道那個大學",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "山東最不值得選的網紅院校之一就是淹台大學因為中國要在淹台的石島跟海洋建三合人戰而且淹台大學前幾年新開了個專業 核工專業你看 這樣一堆運算了 是吧但是沒有用的因為山東核電根本就不要淹台大於的孩子你可以打第二個電話試試包括淹台大學核科學專業每年一個孩子進回來場 就一個而且一個有可能有好跌所以不要覺得網上火就值得選每個省的每個大學都就業書句看就業書句看到底有什麼解招招招的多不多是吧 你想知道那個大學"
+}

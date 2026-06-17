@@ -1,0 +1,275 @@
+{
+  "video_id": "7644110246536842532_一定要根据就业数据选大学 ",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 352,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.56,
+      "text": "一定一定要根据就业数据选大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 5.48,
+      "end": 7.92,
+      "text": "因为学科评估排名高啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 7.92,
+      "end": 9.4,
+      "text": "保员率高 升学率高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 9.4,
+      "end": 11.4,
+      "text": "就业不一定好的 不一定好的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.0,
+      "end": 12.6,
+      "text": "比如",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.12,
+      "end": 14.96,
+      "text": "像北方公业 北新科",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.96,
+      "end": 16.08,
+      "text": "明治特别大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 16.08,
+      "end": 17.4,
+      "text": "保员率升率特别高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.4,
+      "end": 19.56,
+      "text": "学科评估排名特别高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 19.68,
+      "end": 21.12,
+      "text": "就业数据特别一般",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.72,
+      "end": 22.8,
+      "text": "包括比如广东的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.2,
+      "end": 25.4,
+      "text": "比如深圳技术大学 广州大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.4,
+      "end": 27.76,
+      "text": "分数超级高 尝试超级好的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.76,
+      "end": 29.12,
+      "text": "就业数据很一般的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 29.4,
+      "end": 30.72,
+      "text": "包括你们河北的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.44,
+      "end": 34.0,
+      "text": "什么河北大学河北科技 名其大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 34.48,
+      "end": 35.6,
+      "text": "保员率高 升率高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.6,
+      "end": 37.0,
+      "text": "学科评估排名高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.0,
+      "end": 38.6,
+      "text": "但是就业数据特别差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.2,
+      "end": 40.4,
+      "text": "再比如你湖北的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.68,
+      "end": 41.8,
+      "text": "什么武汉科技",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.8,
+      "end": 43.52,
+      "text": "百率 升率超级高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.52,
+      "end": 45.04,
+      "text": "学科排名超级高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.6,
+      "end": 46.68,
+      "text": "分数600一二",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 46.68,
+      "end": 48.48,
+      "text": "但是就业数据很差很差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.48,
+      "end": 51.88,
+      "text": "所以选大学先别看什么保员率升率",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 51.88,
+      "end": 54.72,
+      "text": "也别看他学科评估排名软格排名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 55.04,
+      "end": 57.56,
+      "text": "你先看这大学并也能去什么企业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.56,
+      "end": 58.44,
+      "text": "去的人多不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.8,
+      "end": 60.88,
+      "text": "去得好企业多 工资高就选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.16,
+      "end": 62.48,
+      "text": "去得好企业不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 62.48,
+      "end": 64.16,
+      "text": "就在他分儿再高 迷再大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 64.16,
+      "end": 65.24,
+      "text": "深圳率再高也别选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 65.76,
+      "end": 68.44,
+      "text": "假如他就业数据同样好的天地",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 68.44,
+      "end": 70.88,
+      "text": "我再去对比谁的保员率高 升率高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 71.08,
+      "end": 72.72,
+      "text": "而不是上来就看什么升学率",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 72.72,
+      "end": 74.28,
+      "text": "软格排名 学科排名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.28,
+      "end": 75.8,
+      "text": "那个不太重要 不太重要的",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "一定一定要根据就业数据选大学因为学科评估排名高啊保员率高 升学率高就业不一定好的 不一定好的比如像北方公业 北新科明治特别大保员率升率特别高学科评估排名特别高就业数据特别一般包括比如广东的比如深圳技术大学 广州大学分数超级高 尝试超级好的就业数据很一般的包括你们河北的什么河北大学河北科技 名其大保员率高 升率高学科评估排名高但是就业数据特别差再比如你湖北的什么武汉科技百率 升率超级高学科排名超级高分数600一二但是就业数据很差很差所以选大学先别看什么保员率升率也别看他学科评估排名软格排名你先看这大学并也能去什么企业去的人多不多去得好企业多 工资高就选去得好企业不多就在他分儿再高 迷再大深圳率再高也别选假如他就业数据同样好的天地我再去对比谁的保员率高 升率高而不是上来就看什么升学率软格排名 学科排名那个不太重要 不太重要的"
+}

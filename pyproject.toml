@@ -1,0 +1,50 @@
+﻿[build-system]
+requires = [\"setuptools>=68.0\", \"wheel\"]
+build-backend = \"setuptools.build_meta\"
+
+[project]
+name = \"vk-pipeline\"
+version = \"0.1.0\"
+description = \"Video-to-Knowledge Pipeline: Extract insights from Douyin/TikTok videos and feed back into AI model enhancement\"
+readme = \"README.md\"
+requires-python = \">=3.10\"
+license = {text = \"MIT\"}
+authors = [
+    {name = \"Codex\", email = \"codex@openai.com\"}
+]
+keywords = [\"douyin\", \"tiktok\", \"video\", \"transcription\", \"knowledge-extraction\", \"ai-enhancement\"]
+classifiers = [
+    \"Development Status :: 3 - Alpha\",
+    \"Intended Audience :: Developers\",
+    \"License :: OSI Approved :: MIT License\",
+    \"Programming Language :: Python :: 3\",
+]
+
+dependencies = [
+    \"openai>=1.0.0\",
+    \"requests>=2.31.0\",
+    \"python-dotenv>=1.0.0\",
+    \"tiktoken>=0.5.0\",
+    \"openpyxl>=3.1.0\",
+    \"pydantic>=2.0.0\",
+    \"rich>=13.0.0\",
+    \"tqdm>=4.65.0\",
+]
+
+[project.optional-dependencies]
+whisper = [\"openai-whisper>=20231117\"]
+dev = [
+    \"pytest>=7.0\",
+    \"pytest-cov>=4.0\",
+    \"ruff>=0.1.0\",
+]
+
+[project.scripts]
+vk-pipeline = \"vk_pipeline.cli:main\"
+
+[tool.setuptools.packages.find]
+where = [\"src\"]
+
+[tool.ruff]
+line-length = 120
+target-version = \"py310\"

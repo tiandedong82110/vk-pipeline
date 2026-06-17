@@ -1,0 +1,401 @@
+{
+  "video_id": "7644168198796512554_女生报志愿三步法 ",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 542,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.48,
+      "text": "女生选大学三步法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2.48,
+      "end": 4.72,
+      "text": "学会了你自己就能保持远",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 4.72,
+      "end": 9.08,
+      "text": "第一步看每个阳国企招人最多的大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 9.08,
+      "end": 9.84,
+      "text": "你分不够",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 9.84,
+      "end": 10.92,
+      "text": "比如我想去使用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.92,
+      "end": 12.08,
+      "text": "我看看三统游",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.08,
+      "end": 13.72,
+      "text": "招人最多的大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.72,
+      "end": 14.64,
+      "text": "你分不够",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.64,
+      "end": 17.12,
+      "text": "够的话说明有自关的这行业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.12,
+      "end": 19.48,
+      "text": "比如特乐局看铁路局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 19.48,
+      "end": 20.8,
+      "text": "招人最多的大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.8,
+      "end": 21.56,
+      "text": "你分不够",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.56,
+      "end": 24.0,
+      "text": "你分不够说明有自关的这行业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 24.0,
+      "end": 26.56,
+      "text": "每个阳国企每年去哪来招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 26.56,
+      "end": 28.76,
+      "text": "每个大学招几个人都数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 28.84,
+      "end": 30.56,
+      "text": "第一步先看这个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.56,
+      "end": 31.36,
+      "text": "第二步",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.36,
+      "end": 34.0,
+      "text": "看下每个阳国企的男女比例",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 34.0,
+      "end": 35.84,
+      "text": "比如我想去铁路局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.84,
+      "end": 38.64,
+      "text": "那我就看看铁路局招不招女孩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 38.64,
+      "end": 41.08,
+      "text": "招女孩的比例及比例",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.08,
+      "end": 44.24,
+      "text": "比如发现铁路局招女孩的比例是10比1",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.24,
+      "end": 45.44,
+      "text": "招女孩特别少",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.44,
+      "end": 46.96,
+      "text": "所以铁路院校里就不愿选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 46.96,
+      "end": 50.56,
+      "text": "比路开始由中市由中市化招女孩的比例",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.56,
+      "end": 52.68,
+      "text": "是28.7跟28.9",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 52.68,
+      "end": 54.72,
+      "text": "相当于招三分离世女孩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 54.72,
+      "end": 56.24,
+      "text": "三统游招女孩特别多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.24,
+      "end": 57.44,
+      "text": "所以三统游就可以看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.44,
+      "end": 60.4,
+      "text": "所以第二步就是看每个行业的男女比例",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.4,
+      "end": 63.64,
+      "text": "第三步看每个专业干什么活",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.64,
+      "end": 65.56,
+      "text": "比如我去发电厂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 65.56,
+      "end": 68.44,
+      "text": "我去电了高校学能动自动化机械通信",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 68.44,
+      "end": 70.28,
+      "text": "那女生去了发电厂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.28,
+      "end": 72.44,
+      "text": "每个专业对什么岗位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 72.44,
+      "end": 75.56,
+      "text": "每个岗位工作环境工作内容什么样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 75.56,
+      "end": 77.96,
+      "text": "你看你能不能接触这工作环境工作贷物",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 77.96,
+      "end": 79.28,
+      "text": "比如你想去铁路",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.28,
+      "end": 80.12,
+      "text": "你想去市由",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 80.12,
+      "end": 81.24,
+      "text": "你看看三统游",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.24,
+      "end": 83.2,
+      "text": "每个专业分别干什么活",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 83.2,
+      "end": 85.52,
+      "text": "女生对什么岗位什么工作",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 85.56,
+      "end": 87.2,
+      "text": "这个工作环境工作贷物",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 87.2,
+      "end": 87.96,
+      "text": "也接不接受",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 87.96,
+      "end": 90.64,
+      "text": "因为大多阳国企是最底层岗位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 90.64,
+      "end": 92.8,
+      "text": "最底层岗位要么是环境差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 92.8,
+      "end": 93.56,
+      "text": "工资高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 93.56,
+      "end": 95.48,
+      "text": "要么是工资高环境差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 95.48,
+      "end": 96.28,
+      "text": "他总有缺点",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 96.28,
+      "end": 97.96,
+      "text": "所以你要看看他的优点",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 97.96,
+      "end": 99.92,
+      "text": "你喜不喜欢缺点能不能接受",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.92,
+      "end": 101.16,
+      "text": "所以要看看每个专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.16,
+      "end": 102.12,
+      "text": "将来干什么活",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 102.12,
+      "end": 103.08,
+      "text": "这就是第三步",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 103.08,
+      "end": 106.0,
+      "text": "看一下每个专业去了每个阳国企干什么岗位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 106.0,
+      "end": 108.8,
+      "text": "这就是女生填暴的三个步种",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "女生选大学三步法学会了你自己就能保持远第一步看每个阳国企招人最多的大学你分不够比如我想去使用我看看三统游招人最多的大学你分不够够的话说明有自关的这行业比如特乐局看铁路局招人最多的大学你分不够你分不够说明有自关的这行业每个阳国企每年去哪来招每个大学招几个人都数据第一步先看这个第二步看下每个阳国企的男女比例比如我想去铁路局那我就看看铁路局招不招女孩招女孩的比例及比例比如发现铁路局招女孩的比例是10比1招女孩特别少所以铁路院校里就不愿选比路开始由中市由中市化招女孩的比例是28.7跟28.9相当于招三分离世女孩三统游招女孩特别多所以三统游就可以看所以第二步就是看每个行业的男女比例第三步看每个专业干什么活比如我去发电厂我去电了高校学能动自动化机械通信那女生去了发电厂每个专业对什么岗位每个岗位工作环境工作内容什么样你看你能不能接触这工作环境工作贷物比如你想去铁路你想去市由你看看三统游每个专业分别干什么活女生对什么岗位什么工作这个工作环境工作贷物也接不接受因为大多阳国企是最底层岗位最底层岗位要么是环境差工资高要么是工资高环境差他总有缺点所以你要看看他的优点你喜不喜欢缺点能不能接受所以要看看每个专业将来干什么活这就是第三步看一下每个专业去了每个阳国企干什么岗位这就是女生填暴的三个步种"
+}

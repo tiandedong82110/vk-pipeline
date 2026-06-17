@@ -1,0 +1,842 @@
+{
+  "video_id": "7648100519201891839_河北工业大学vs燕山大学对比",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 937,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.56,
+      "text": "河北工业大学跟烟山大学怎么排序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 3.56,
+      "end": 5.24,
+      "text": "咱们看一下他们的分数",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 5.24,
+      "end": 6.0,
+      "text": "首先",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 6.0,
+      "end": 9.64,
+      "text": "分是最高的是河北工业大学的电器主要班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 9.64,
+      "end": 11.36,
+      "text": "跟河北工业大学的电器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.36,
+      "end": 13.04,
+      "text": "这两个排低肯定没问题",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.04,
+      "end": 16.6,
+      "text": "但是河北工业大学的电子信息",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 16.6,
+      "end": 18.2,
+      "text": "主要班跟飞主要班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.2,
+      "end": 19.08,
+      "text": "还有他计算机",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 19.08,
+      "end": 19.88,
+      "text": "人物只能",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 19.88,
+      "end": 21.76,
+      "text": "包括烟大界主要班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.76,
+      "end": 23.2,
+      "text": "排阁一点儿模式",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.2,
+      "end": 23.92,
+      "text": "首先",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.92,
+      "end": 25.96,
+      "text": "河北工业大学的电子类",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.96,
+      "end": 28.08,
+      "text": "计算机类就业很一般",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 28.2,
+      "end": 30.64,
+      "text": "这个是河北工业大学的整体就需要",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.64,
+      "end": 31.56,
+      "text": "电子类的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.56,
+      "end": 32.24,
+      "text": "计算机类的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 32.24,
+      "end": 33.96,
+      "text": "互联外类的起很少很少",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.96,
+      "end": 35.84,
+      "text": "就算有一些大常来招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.84,
+      "end": 37.04,
+      "text": "招的也是销售类",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.04,
+      "end": 39.04,
+      "text": "所以把他们放这儿动务合适",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.04,
+      "end": 40.84,
+      "text": "最应该放在这个位置的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.84,
+      "end": 43.04,
+      "text": "是烟山大学电器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.04,
+      "end": 43.68,
+      "text": "你要知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.68,
+      "end": 45.76,
+      "text": "烟山大学电器准业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.76,
+      "end": 48.04,
+      "text": "每年纪的最多的都是台达电子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.04,
+      "end": 49.16,
+      "text": "会穿电子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.16,
+      "end": 50.64,
+      "text": "纪北电亡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.64,
+      "end": 51.8,
+      "text": "阳光电源",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 51.8,
+      "end": 53.56,
+      "text": "这种电力电的句头",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 53.56,
+      "end": 56.12,
+      "text": "就这个就这样绝对比河北工业大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.12,
+      "end": 57.88,
+      "text": "除了电器以外的所有专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.88,
+      "end": 58.88,
+      "text": "绝对好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.88,
+      "end": 62.32,
+      "text": "所以它的电器应该紧碎于河北工业电器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 62.32,
+      "end": 65.16,
+      "text": "再往后排的应该轮到河北工业大学的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 65.16,
+      "end": 67.68,
+      "text": "自动化或者是河北工业大学的机器人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.68,
+      "end": 70.56,
+      "text": "烟大机械卓越班绝对不敢排的这",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.56,
+      "end": 73.56,
+      "text": "你要说烟大机械很强我承认",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 73.56,
+      "end": 75.72,
+      "text": "但是烟大每年却最多的是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 75.72,
+      "end": 76.52,
+      "text": "学中工",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 76.52,
+      "end": 77.36,
+      "text": "生意中工",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 77.36,
+      "end": 78.2,
+      "text": "注联中歌",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.2,
+      "end": 79.28,
+      "text": "学工流工",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.28,
+      "end": 81.2,
+      "text": "这种传统的接制道业的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.2,
+      "end": 82.44,
+      "text": "这种机械制道业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.44,
+      "end": 83.2,
+      "text": "虽然阳光起",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 83.2,
+      "end": 84.6,
+      "text": "但是服势代也比较少",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.6,
+      "end": 86.48,
+      "text": "比如大多给你交无限已经",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 86.48,
+      "end": 87.6,
+      "text": "严重奖给你个五千一万",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 87.64,
+      "end": 88.56,
+      "text": "到头了吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 88.56,
+      "end": 90.16,
+      "text": "它跟电力电子行业比",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 90.16,
+      "end": 92.24,
+      "text": "跟电网发电比绝对比不过的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 92.24,
+      "end": 93.68,
+      "text": "包括烟大的卓越班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 93.68,
+      "end": 96.4,
+      "text": "烟大的卓越班只比非卓越班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 96.4,
+      "end": 97.92,
+      "text": "保原率高了1%",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 97.92,
+      "end": 99.72,
+      "text": "你都花了将近十几分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.72,
+      "end": 101.52,
+      "text": "就这一保严不划算的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.52,
+      "end": 103.2,
+      "text": "别的学校的特色班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 103.2,
+      "end": 104.12,
+      "text": "给非特的班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 104.12,
+      "end": 105.2,
+      "text": "我都花了十分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 105.2,
+      "end": 106.92,
+      "text": "我买了50%的保严",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 106.92,
+      "end": 107.72,
+      "text": "那划算",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.72,
+      "end": 108.48,
+      "text": "那烟大呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 108.48,
+      "end": 109.4,
+      "text": "你都花了十分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 109.4,
+      "end": 110.96,
+      "text": "只买了1%的保严",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 110.96,
+      "end": 113.08,
+      "text": "所以烟山大学机械卓越班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 113.08,
+      "end": 113.76,
+      "text": "放在这个位置",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 113.76,
+      "end": 115.44,
+      "text": "太不合适了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 115.44,
+      "end": 116.56,
+      "text": "而河北工业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 116.68,
+      "end": 117.36,
+      "text": "河北工业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 117.36,
+      "end": 119.0,
+      "text": "比如自动化专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 119.0,
+      "end": 120.64,
+      "text": "甚至它的机械专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 120.64,
+      "end": 122.32,
+      "text": "你要知道河北工业大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 122.32,
+      "end": 125.04,
+      "text": "是有自个心进到中和广和",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 125.04,
+      "end": 126.68,
+      "text": "这种顶级电量器的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 126.68,
+      "end": 127.48,
+      "text": "包括烟大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 127.48,
+      "end": 127.92,
+      "text": "我跟你说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 127.92,
+      "end": 129.24,
+      "text": "就算你烟人大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 129.24,
+      "end": 130.72,
+      "text": "你学机械学的动画",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 130.72,
+      "end": 131.64,
+      "text": "你考上酒吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 131.64,
+      "end": 132.6,
+      "text": "我考上二楼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 132.6,
+      "end": 134.56,
+      "text": "你想起好的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 134.56,
+      "end": 135.6,
+      "text": "央国器搞研发",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 135.6,
+      "end": 136.4,
+      "text": "也没自个的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 136.4,
+      "end": 137.64,
+      "text": "央国器的研发感",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 137.64,
+      "end": 138.72,
+      "text": "肯定卡丁学类的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 138.72,
+      "end": 139.72,
+      "text": "肯定会卡的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 139.72,
+      "end": 140.56,
+      "text": "所以觉得你烟大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 140.56,
+      "end": 141.6,
+      "text": "你保原卡的酒吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 141.6,
+      "end": 142.28,
+      "text": "我也没有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 142.28,
+      "end": 144.56,
+      "text": "所以烟大哪怕的机械卓越班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 144.56,
+      "end": 145.68,
+      "text": "应该也保护牌",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 145.68,
+      "end": 147.12,
+      "text": "另外很多人担心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 147.12,
+      "end": 149.88,
+      "text": "烟山大学电器类是大类招生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 149.88,
+      "end": 152.52,
+      "text": "里面包含电器自动化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 152.52,
+      "end": 154.08,
+      "text": "自动科学也有机械机",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.08,
+      "end": 154.96,
+      "text": "但是你要知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.96,
+      "end": 157.72,
+      "text": "烟大分最高的是机械机械专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 157.72,
+      "end": 160.88,
+      "text": "所以这个大类里面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 160.88,
+      "end": 162.64,
+      "text": "分最高的应该是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 162.64,
+      "end": 164.08,
+      "text": "自动科学也有机械机",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 164.08,
+      "end": 165.08,
+      "text": "其次是电器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 165.08,
+      "end": 166.4,
+      "text": "然后自动化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 166.4,
+      "end": 169.84,
+      "text": "所以它电器类最高分616",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 169.84,
+      "end": 171.76,
+      "text": "电器类最对分616",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 171.76,
+      "end": 172.92,
+      "text": "所以电器的分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 172.92,
+      "end": 174.88,
+      "text": "大概应该在611左右",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 174.88,
+      "end": 176.88,
+      "text": "这个611应该放在",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 176.88,
+      "end": 178.2,
+      "text": "河北国大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 178.2,
+      "end": 180.4,
+      "text": "电器624的后面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 180.4,
+      "end": 181.04,
+      "text": "你没听错",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 181.04,
+      "end": 181.96,
+      "text": "均在放在这",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 181.96,
+      "end": 183.36,
+      "text": "这就是烟山大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 183.36,
+      "end": 185.24,
+      "text": "跟河北国安台的排讯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 185.24,
+      "end": 187.16,
+      "text": "每个省的每一个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 187.16,
+      "end": 188.24,
+      "text": "我都能告诉你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 188.24,
+      "end": 189.08,
+      "text": "就业数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 189.08,
+      "end": 190.44,
+      "text": "你想象的那个大学",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "河北工业大学跟烟山大学怎么排序咱们看一下他们的分数首先分是最高的是河北工业大学的电器主要班跟河北工业大学的电器这两个排低肯定没问题但是河北工业大学的电子信息主要班跟飞主要班还有他计算机人物只能包括烟大界主要班排阁一点儿模式首先河北工业大学的电子类计算机类就业很一般这个是河北工业大学的整体就需要电子类的计算机类的互联外类的起很少很少就算有一些大常来招招的也是销售类所以把他们放这儿动务合适最应该放在这个位置的是烟山大学电器你要知道烟山大学电器准业每年纪的最多的都是台达电子会穿电子纪北电亡阳光电源这种电力电的句头就这个就这样绝对比河北工业大学除了电器以外的所有专业绝对好所以它的电器应该紧碎于河北工业电器再往后排的应该轮到河北工业大学的自动化或者是河北工业大学的机器人烟大机械卓越班绝对不敢排的这你要说烟大机械很强我承认但是烟大每年却最多的是学中工生意中工注联中歌学工流工这种传统的接制道业的这种机械制道业虽然阳光起但是服势代也比较少比如大多给你交无限已经严重奖给你个五千一万到头了吧它跟电力电子行业比跟电网发电比绝对比不过的包括烟大的卓越班烟大的卓越班只比非卓越班保原率高了1%你都花了将近十几分就这一保严不划算的别的学校的特色班给非特的班我都花了十分我买了50%的保严那划算那烟大呢你都花了十分只买了1%的保严所以烟山大学机械卓越班放在这个位置太不合适了而河北工业河北工业比如自动化专业甚至它的机械专业你要知道河北工业大学是有自个心进到中和广和这种顶级电量器的包括烟大我跟你说就算你烟人大学你学机械学的动画你考上酒吧我考上二楼你想起好的央国器搞研发也没自个的央国器的研发感肯定卡丁学类的肯定会卡的所以觉得你烟大你保原卡的酒吧我也没有所以烟大哪怕的机械卓越班应该也保护牌另外很多人担心烟山大学电器类是大类招生里面包含电器自动化自动科学也有机械机但是你要知道烟大分最高的是机械机械专业所以这个大类里面分最高的应该是自动科学也有机械机其次是电器然后自动化所以它电器类最高分616电器类最对分616所以电器的分大概应该在611左右这个611应该放在河北国大学电器624的后面你没听错均在放在这这就是烟山大学跟河北国安台的排讯每个省的每一个大学我都能告诉你就业数据你想象的那个大学"
+}

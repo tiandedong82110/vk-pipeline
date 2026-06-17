@@ -1,0 +1,198 @@
+{
+  "video_id": "7603375372345254393_学科排名高没啥用 学科排名高没啥用#高考志愿填报#升学规划#选大学#选专业#涨知识",
+  "language": "zh",
+  "model_used": "whisper-base",
+  "word_count": 320,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.64,
+      "text": "天天看什么学歌评估排名 软科排名有个批用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 4.64,
+      "end": 7.12,
+      "text": "学科评估排名都就许就一定好吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 7.76,
+      "end": 11.2,
+      "text": "比如河北大学 保育论时 升学率35",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.48,
+      "end": 15.32,
+      "text": "包括光学计算机排名B 排名C加 排名特别高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 15.68,
+      "end": 17.68,
+      "text": "有用吗 就业来招聘的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.84,
+      "end": 20.72,
+      "text": "不都是赴岛班 只要尝了岛班的三一招销售",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.88,
+      "end": 22.92,
+      "text": "产招工与而相比不高招销售吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.48,
+      "end": 26.76,
+      "text": "比如弯科技 弯科技 华人6 声率33",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.16,
+      "end": 30.68,
+      "text": "机器鞋排名B 机器排名C加 排名都特别高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.84,
+      "end": 31.56,
+      "text": "高用吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 32.2,
+      "end": 34.92,
+      "text": "每年来招聘的不是工地 中建工地 中铁建",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 34.92,
+      "end": 36.68,
+      "text": "中教建工地的还要高地厂吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.08,
+      "end": 37.96,
+      "text": "排名高用吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 38.28,
+      "end": 39.8,
+      "text": "排名高不等于就一好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.16,
+      "end": 41.76,
+      "text": "也别过先看什么保育论时",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.76,
+      "end": 42.64,
+      "text": "就是后话",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.0,
+      "end": 45.4,
+      "text": "你先过看这个大学有什么好企业招聘",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.4,
+      "end": 46.76,
+      "text": "招几个人招了多不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 46.96,
+      "end": 49.6,
+      "text": "每个省的每一个大学有什么企业招聘",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.88,
+      "end": 51.76,
+      "text": "招聘多不多 都听那么这不",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 52.04,
+      "end": 53.0,
+      "text": "你先看这个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 53.24,
+      "end": 55.48,
+      "text": "在他就业数据同样好的前例下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 55.48,
+      "end": 57.08,
+      "text": "我再看保严率剩下率",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.36,
+      "end": 59.32,
+      "text": "所以不要上来就给我看什么升学率",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 59.32,
+      "end": 61.48,
+      "text": "保严率 学哥排名 软哥排名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.6,
+      "end": 63.24,
+      "text": "高就也不一定好 知道吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.52,
+      "end": 64.44,
+      "text": "别太无知",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "天天看什么学歌评估排名 软科排名有个批用学科评估排名都就许就一定好吗比如河北大学 保育论时 升学率35包括光学计算机排名B 排名C加 排名特别高有用吗 就业来招聘的不都是赴岛班 只要尝了岛班的三一招销售产招工与而相比不高招销售吗比如弯科技 弯科技 华人6 声率33机器鞋排名B 机器排名C加 排名都特别高高用吗每年来招聘的不是工地 中建工地 中铁建中教建工地的还要高地厂吗排名高用吗排名高不等于就一好也别过先看什么保育论时就是后话你先过看这个大学有什么好企业招聘招几个人招了多不多每个省的每一个大学有什么企业招聘招聘多不多 都听那么这不你先看这个在他就业数据同样好的前例下我再看保严率剩下率所以不要上来就给我看什么升学率保严率 学哥排名 软哥排名高就也不一定好 知道吧别太无知"
+}

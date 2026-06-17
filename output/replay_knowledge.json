@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "total_videos": 13,
+    "successful_analyses": 13,
+    "total_knowledge_points": 13,
+    "unique_knowledge_points": 1,
+    "categories": {
+      "综合": 1
+    }
+  },
+  "knowledge_points": [
+    {
+      "id": "7603375372345254393_学科排名高没啥用 学科排名高没啥用#高考志愿填报#升学规划#选大学#选专业#涨知识_summary",
+      "category": "综合",
+      "title": "内容摘要",
+      "content": "分析失败: Chat API 错误: Error code: 503 - {'error': {'code': 'model_not_found', 'message': 'No available channel for model gpt-4o-mini under group default (distributor) (request id: 20260614220752813812052Xq41bFdK)', 'type': 'AgnesAI_error'}}",
+      "source_video": "7603375372345254393_学科排名高没啥用 学科排名高没啥用#高考志愿填报#升学规划#选大学#选专业#涨知识",
+      "confidence": 0.8,
+      "related_points": [],
+      "tags": []
+    }
+  ]
+}

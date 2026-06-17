@@ -1,0 +1,2151 @@
+{
+  "video_id": "7645142634537702501",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 2088,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.72,
+      "text": "这江省除了这江贵大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2.72,
+      "end": 4.36,
+      "text": "杭州电的黑大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 4.36,
+      "end": 6.64,
+      "text": "这江李宫大学一外",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 6.64,
+      "end": 9.84,
+      "text": "这江的其他一本大学都不太着得选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 9.84,
+      "end": 11.2,
+      "text": "首先看杭电",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.2,
+      "end": 12.8,
+      "text": "杭电就却是好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.8,
+      "end": 13.4,
+      "text": "却是好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.4,
+      "end": 14.88,
+      "text": "你看一下杭电23年",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.88,
+      "end": 16.92,
+      "text": "24年25年的借数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 16.92,
+      "end": 17.76,
+      "text": "可以这么说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.76,
+      "end": 20.04,
+      "text": "他就一笔一半的二号海利益",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.04,
+      "end": 21.64,
+      "text": "杭电却是就业真好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.64,
+      "end": 23.2,
+      "text": "那夫人却真高是吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.2,
+      "end": 25.12,
+      "text": "这江贵大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.12,
+      "end": 27.16,
+      "text": "这温贵大学保原率挺高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.16,
+      "end": 28.44,
+      "text": "声率也挺高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 28.44,
+      "end": 31.6,
+      "text": "包括这江贵大学的王牌是化工",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.6,
+      "end": 33.68,
+      "text": "机械计算机",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.68,
+      "end": 35.56,
+      "text": "但是别选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.56,
+      "end": 36.88,
+      "text": "最缩最高的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 36.88,
+      "end": 38.24,
+      "text": "最防盘的不要选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 38.24,
+      "end": 38.84,
+      "text": "你看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 38.84,
+      "end": 41.44,
+      "text": "监贵大学二年二三年",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.44,
+      "end": 43.0,
+      "text": "还有二四年去了什么单位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.0,
+      "end": 43.88,
+      "text": "去了几个人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.88,
+      "end": 45.48,
+      "text": "监贵大学就越超级好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.48,
+      "end": 47.64,
+      "text": "但是却比较多的是海康威士",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.64,
+      "end": 48.92,
+      "text": "电子安防的龙头",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.92,
+      "end": 50.68,
+      "text": "大华电子顺利光学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.68,
+      "end": 52.32,
+      "text": "却比较多的都是电子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 52.32,
+      "end": 54.04,
+      "text": "光电电子去头闷",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 54.04,
+      "end": 55.08,
+      "text": "所以他最主要选的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 55.08,
+      "end": 57.0,
+      "text": "不是他的王牌化工机械",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.0,
+      "end": 58.0,
+      "text": "计算机不是的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.0,
+      "end": 58.8,
+      "text": "而是电器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.8,
+      "end": 60.92,
+      "text": "电子光电种专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.92,
+      "end": 61.8,
+      "text": "大家一定要知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.8,
+      "end": 63.36,
+      "text": "学科排名高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.36,
+      "end": 64.44,
+      "text": "具体不一定好的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 64.44,
+      "end": 66.0,
+      "text": "很多大学的王牌中也",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 66.0,
+      "end": 66.64,
+      "text": "虽然很出名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 66.64,
+      "end": 67.84,
+      "text": "但是就会不好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.84,
+      "end": 70.52,
+      "text": "像这些都是大家长电的一些物区",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.52,
+      "end": 72.4,
+      "text": "然后是浙江李宫大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 72.4,
+      "end": 74.44,
+      "text": "浙江李宫大学是访智利高小",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.44,
+      "end": 75.88,
+      "text": "他的王牌是访智",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 75.88,
+      "end": 77.04,
+      "text": "机械计算机",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 77.04,
+      "end": 78.32,
+      "text": "他的王牌对不对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.32,
+      "end": 81.04,
+      "text": "但是你看下他的就业数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.04,
+      "end": 82.36,
+      "text": "浙江李宫大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.36,
+      "end": 83.76,
+      "text": "每年就得比较多的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 83.76,
+      "end": 84.96,
+      "text": "什么海天素衣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.96,
+      "end": 86.32,
+      "text": "三花之空",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 86.32,
+      "end": 87.88,
+      "text": "水电子大华电子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 87.88,
+      "end": 89.08,
+      "text": "去的也是电子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 89.08,
+      "end": 90.8,
+      "text": "光电电力电子去头",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 90.8,
+      "end": 92.68,
+      "text": "所以他最主要选的什么专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 92.68,
+      "end": 93.44,
+      "text": "最主要选的一个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 93.44,
+      "end": 95.04,
+      "text": "电器电子光电力",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 95.04,
+      "end": 95.96,
+      "text": "而不是在王牌",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 95.96,
+      "end": 97.28,
+      "text": "什么机械访智",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 97.28,
+      "end": 98.6,
+      "text": "计算机不是的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 98.6,
+      "end": 99.28,
+      "text": "除此之外",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.28,
+      "end": 101.16,
+      "text": "比较大学都不太主要选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.16,
+      "end": 102.28,
+      "text": "比如宁国大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 102.28,
+      "end": 103.8,
+      "text": "宁国大学说一流",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 103.8,
+      "end": 105.2,
+      "text": "说一流分超级高的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 105.2,
+      "end": 106.4,
+      "text": "但是你看经验",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 106.4,
+      "end": 107.52,
+      "text": "每年纪都比较多的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.52,
+      "end": 109.76,
+      "text": "宁国银行的中建工地社圈",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 109.76,
+      "end": 111.28,
+      "text": "建行的移动联通",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 111.28,
+      "end": 112.2,
+      "text": "因为移动联通",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 112.2,
+      "end": 113.24,
+      "text": "大部分需要卖卡的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 113.24,
+      "end": 114.28,
+      "text": "就卖卡的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 114.28,
+      "end": 115.52,
+      "text": "所以这么高的分数",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 115.52,
+      "end": 117.24,
+      "text": "就这一就业对不起的分数",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 117.24,
+      "end": 117.88,
+      "text": "是吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 117.88,
+      "end": 118.8,
+      "text": "西湖大学好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 118.8,
+      "end": 119.72,
+      "text": "你考上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 119.72,
+      "end": 121.44,
+      "text": "这将可以大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 121.44,
+      "end": 122.68,
+      "text": "别看没什么名气",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 122.68,
+      "end": 123.44,
+      "text": "但是夫人高的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 123.44,
+      "end": 124.68,
+      "text": "因为在行中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 124.68,
+      "end": 125.52,
+      "text": "但是看经验",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 125.52,
+      "end": 126.08,
+      "text": "来招聚",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 126.08,
+      "end": 127.36,
+      "text": "基本没啥好奇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 127.36,
+      "end": 129.08,
+      "text": "这是他的招聘请名单",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 129.08,
+      "end": 130.48,
+      "text": "确实有一小部分好奇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 130.48,
+      "end": 131.16,
+      "text": "不是大华",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 131.16,
+      "end": 132.28,
+      "text": "大华确实会来招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 132.28,
+      "end": 133.28,
+      "text": "让个测试",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 133.28,
+      "end": 134.72,
+      "text": "这个签议室确实有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 134.72,
+      "end": 135.8,
+      "text": "但是别的大问题",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 135.8,
+      "end": 136.84,
+      "text": "招的崗位都很一般的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 136.84,
+      "end": 137.56,
+      "text": "比如领袍",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 137.56,
+      "end": 138.72,
+      "text": "领袍来招销售的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 138.72,
+      "end": 139.56,
+      "text": "卖汽车的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 139.56,
+      "end": 140.32,
+      "text": "比如汉电",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 140.32,
+      "end": 141.08,
+      "text": "汉电照明",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 141.08,
+      "end": 142.44,
+      "text": "来招工与而倒班的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 142.44,
+      "end": 143.6,
+      "text": "招取到销售的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 143.6,
+      "end": 145.44,
+      "text": "顺于顺于招调试的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 145.44,
+      "end": 146.36,
+      "text": "招工与而倒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 146.36,
+      "end": 147.08,
+      "text": "小米",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 147.08,
+      "end": 148.28,
+      "text": "小米来招门店销售",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 148.28,
+      "end": 149.4,
+      "text": "卖小米汽车的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 149.4,
+      "end": 150.44,
+      "text": "精胜机电",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 150.44,
+      "end": 151.44,
+      "text": "精胜机电很练",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 151.44,
+      "end": 152.6,
+      "text": "来招管媒声",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 152.6,
+      "end": 153.08,
+      "text": "这眼圆",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 153.08,
+      "end": 154.0,
+      "text": "销售圆",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.0,
+      "end": 154.64,
+      "text": "有赞",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.64,
+      "end": 155.32,
+      "text": "有赞来招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 155.32,
+      "end": 155.92,
+      "text": "八国精力",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 155.92,
+      "end": 156.68,
+      "text": "招销售",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 156.68,
+      "end": 158.76,
+      "text": "然后是中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 158.76,
+      "end": 159.4,
+      "text": "浙江",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 159.4,
+      "end": 160.12,
+      "text": "新战比",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 160.12,
+      "end": 160.96,
+      "text": "最低",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 160.96,
+      "end": 161.92,
+      "text": "最低的大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 161.92,
+      "end": 163.2,
+      "text": "中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 163.2,
+      "end": 164.8,
+      "text": "因为是中国开头的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 164.8,
+      "end": 165.48,
+      "text": "光这两个字",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 165.48,
+      "end": 166.4,
+      "text": "就只十分二十分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 166.4,
+      "end": 166.92,
+      "text": "我告诉你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 166.92,
+      "end": 167.84,
+      "text": "就是因为分高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 167.84,
+      "end": 169.16,
+      "text": "所以不值得选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 169.16,
+      "end": 170.08,
+      "text": "看经验",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 170.12,
+      "end": 171.48,
+      "text": "中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 171.48,
+      "end": 172.76,
+      "text": "他学校从来没有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 172.76,
+      "end": 174.52,
+      "text": "公布过具体就业数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 174.52,
+      "end": 175.36,
+      "text": "去了什么单位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 175.36,
+      "end": 175.84,
+      "text": "去了几人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 175.84,
+      "end": 176.76,
+      "text": "他没公布过",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 176.76,
+      "end": 180.28,
+      "text": "但是他公布过重点就业单位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 180.28,
+      "end": 181.8,
+      "text": "他说他去了表多的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 181.8,
+      "end": 183.8,
+      "text": "是中石油中石化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 183.8,
+      "end": 184.96,
+      "text": "中国华能",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 184.96,
+      "end": 186.08,
+      "text": "中国华电",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 186.08,
+      "end": 188.04,
+      "text": "中和工业跟华为",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 188.04,
+      "end": 189.48,
+      "text": "这是他说的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 189.48,
+      "end": 191.08,
+      "text": "但是他没有公布人数",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 191.08,
+      "end": 192.08,
+      "text": "别的单位就一般满了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 192.08,
+      "end": 193.12,
+      "text": "您向银行的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 193.12,
+      "end": 194.36,
+      "text": "大多前台的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 194.36,
+      "end": 195.64,
+      "text": "像移动联动电信",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 195.64,
+      "end": 196.84,
+      "text": "大多的做网络维护的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 196.84,
+      "end": 198.04,
+      "text": "做卖卡的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 198.04,
+      "end": 200.04,
+      "text": "好单位就中石油中石化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 200.08,
+      "end": 201.92,
+      "text": "中国华能中和华电",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 201.92,
+      "end": 202.96,
+      "text": "中和零华为",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 202.96,
+      "end": 204.04,
+      "text": "但是你知道吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 204.04,
+      "end": 205.2,
+      "text": "每个阳国起",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 205.2,
+      "end": 206.76,
+      "text": "每年去哪个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 206.76,
+      "end": 208.24,
+      "text": "每个大学招几个人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 208.24,
+      "end": 210.28,
+      "text": "每个专业招几个人做数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 210.28,
+      "end": 212.44,
+      "text": "比如他说他进行华为",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 212.44,
+      "end": 214.44,
+      "text": "但是华为每年的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 214.44,
+      "end": 216.2,
+      "text": "校长大学根本就没有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 216.2,
+      "end": 218.04,
+      "text": "中国技能大学根本就没有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 218.04,
+      "end": 219.4,
+      "text": "包括每个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 219.4,
+      "end": 220.16,
+      "text": "这些人数都有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 220.16,
+      "end": 220.96,
+      "text": "根本就没有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 220.96,
+      "end": 222.0,
+      "text": "中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 222.0,
+      "end": 223.64,
+      "text": "包括他说进中和多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 223.64,
+      "end": 225.08,
+      "text": "但是中和每年的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 225.08,
+      "end": 226.8,
+      "text": "公布大学根本就没有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 226.8,
+      "end": 227.84,
+      "text": "中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 227.84,
+      "end": 229.08,
+      "text": "有比较分析好多的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 229.12,
+      "end": 230.68,
+      "text": "但是没有中级的大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 230.68,
+      "end": 231.6,
+      "text": "甚至每个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 231.6,
+      "end": 232.88,
+      "text": "招几个人我都能告诉你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 232.88,
+      "end": 235.04,
+      "text": "包括中国华能那么大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 235.04,
+      "end": 237.08,
+      "text": "也是没有中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 237.08,
+      "end": 239.2,
+      "text": "还有中国华电的那么大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 239.2,
+      "end": 240.84,
+      "text": "也是没有中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 240.84,
+      "end": 241.64,
+      "text": "也没有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 241.64,
+      "end": 243.04,
+      "text": "但是你可以好好看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 243.04,
+      "end": 244.92,
+      "text": "油比这个是要低百分大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 244.92,
+      "end": 245.96,
+      "text": "但是没那个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 245.96,
+      "end": 247.48,
+      "text": "所以中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.48,
+      "end": 249.0,
+      "text": "就算能去这种单位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 249.0,
+      "end": 250.52,
+      "text": "去得也很少很少",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 250.52,
+      "end": 252.76,
+      "text": "包括你看下中国技能大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 252.76,
+      "end": 254.12,
+      "text": "最大的招费贿",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 254.12,
+      "end": 254.96,
+      "text": "去一招病",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 254.96,
+      "end": 256.76,
+      "text": "来招病的基本上很少大场",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 256.76,
+      "end": 257.96,
+      "text": "很少大场的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 257.96,
+      "end": 259.56,
+      "text": "大企业很少的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 259.56,
+      "end": 261.68,
+      "text": "都是当地的中型的名习",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 261.68,
+      "end": 262.92,
+      "text": "所以拿这么高的份",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 262.92,
+      "end": 264.64,
+      "text": "选中一类的大学不划算的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 264.64,
+      "end": 265.44,
+      "text": "名习下比",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 265.44,
+      "end": 267.04,
+      "text": "然后其他大学就一般办了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 267.04,
+      "end": 268.64,
+      "text": "浙江农民大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 268.64,
+      "end": 270.6,
+      "text": "农民的高校就一都差不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 270.6,
+      "end": 271.68,
+      "text": "招费他们食品厂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 271.68,
+      "end": 272.44,
+      "text": "水果厂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 272.44,
+      "end": 273.2,
+      "text": "农药厂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 273.2,
+      "end": 274.2,
+      "text": "白丢厂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 274.2,
+      "end": 275.0,
+      "text": "食品厂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 275.0,
+      "end": 276.68,
+      "text": "只要厂贷12的多这些原因",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 276.68,
+      "end": 278.36,
+      "text": "浙江海洋大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 278.36,
+      "end": 279.2,
+      "text": "来招费就不说了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 279.2,
+      "end": 280.84,
+      "text": "只要传一圆修传的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 280.84,
+      "end": 281.72,
+      "text": "造船的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 281.72,
+      "end": 282.68,
+      "text": "养汁厂的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 282.68,
+      "end": 284.24,
+      "text": "似料厂的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 284.24,
+      "end": 285.08,
+      "text": "水线厂的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 285.08,
+      "end": 286.24,
+      "text": "海洋世界的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 286.24,
+      "end": 287.68,
+      "text": "养汁厂的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 287.68,
+      "end": 289.24,
+      "text": "鱼干厂的就是这个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 289.24,
+      "end": 291.08,
+      "text": "单独说下温州一个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 291.08,
+      "end": 292.04,
+      "text": "温州一个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 292.04,
+      "end": 292.88,
+      "text": "演示光",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 292.88,
+      "end": 294.36,
+      "text": "排全国第一",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 294.36,
+      "end": 295.4,
+      "text": "有个球用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 295.4,
+      "end": 296.44,
+      "text": "有球用吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 296.44,
+      "end": 297.44,
+      "text": "确实",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 297.44,
+      "end": 298.2,
+      "text": "温州一个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 298.2,
+      "end": 299.08,
+      "text": "下面资助院",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 299.08,
+      "end": 300.6,
+      "text": "附如院很多很多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 300.6,
+      "end": 301.44,
+      "text": "但是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 301.44,
+      "end": 302.2,
+      "text": "你在浙江",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 302.2,
+      "end": 303.4,
+      "text": "浙江好事",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 303.4,
+      "end": 304.24,
+      "text": "你想回河北",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 304.24,
+      "end": 305.04,
+      "text": "想回四川",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 305.04,
+      "end": 306.68,
+      "text": "天天你回不去啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 306.68,
+      "end": 307.64,
+      "text": "全国排第一",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 307.64,
+      "end": 309.16,
+      "text": "回你们本省也回不去啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 309.16,
+      "end": 311.28,
+      "text": "议学对这些很强很强的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 311.28,
+      "end": 312.0,
+      "text": "你不用看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 312.0,
+      "end": 313.16,
+      "text": "那不是大学排第一排第二",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 313.16,
+      "end": 314.0,
+      "text": "没用的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 314.0,
+      "end": 314.8,
+      "text": "他在他们省",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 314.8,
+      "end": 315.52,
+      "text": "确实够用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 315.52,
+      "end": 316.04,
+      "text": "回你们省",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 316.04,
+      "end": 316.84,
+      "text": "他就不管用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 316.84,
+      "end": 318.52,
+      "text": "所以一学不用看排名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 318.52,
+      "end": 319.76,
+      "text": "然后还有温州大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 319.76,
+      "end": 320.96,
+      "text": "温州大学风也很高的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 320.96,
+      "end": 322.6,
+      "text": "因为他温州嘛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 322.6,
+      "end": 324.04,
+      "text": "但是你看下决数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 324.04,
+      "end": 324.88,
+      "text": "来浙江的企业呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 324.88,
+      "end": 325.48,
+      "text": "海康",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 325.48,
+      "end": 326.32,
+      "text": "浙江小寿",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 326.32,
+      "end": 327.48,
+      "text": "恒亦浙公亦",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 327.48,
+      "end": 328.96,
+      "text": "青山浙江寿",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 328.96,
+      "end": 330.08,
+      "text": "飞客浙江小寿",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 330.08,
+      "end": 331.96,
+      "text": "海星浙市场推广",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 331.96,
+      "end": 333.8,
+      "text": "整体就越狠一般狠一般",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 333.8,
+      "end": 334.56,
+      "text": "没什么下评书",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 334.56,
+      "end": 335.44,
+      "text": "话这种大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 335.44,
+      "end": 336.64,
+      "text": "就是之前的二本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 336.64,
+      "end": 337.92,
+      "text": "就是之前的二本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 337.92,
+      "end": 340.08,
+      "text": "包括后面的加薪大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 340.08,
+      "end": 341.16,
+      "text": "一样来浙江",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 341.16,
+      "end": 341.84,
+      "text": "那么飞乐",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 341.84,
+      "end": 342.16,
+      "text": "服势",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 342.16,
+      "end": 342.8,
+      "text": "快于服势",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 342.8,
+      "end": 343.44,
+      "text": "七八十服势",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 343.44,
+      "end": 344.92,
+      "text": "防止场恒亦化工",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 344.96,
+      "end": 346.56,
+      "text": "这样场昭卖一二的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 346.56,
+      "end": 347.72,
+      "text": "就是之前的二本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 347.72,
+      "end": 348.88,
+      "text": "但是城市比较好一些",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 348.88,
+      "end": 350.36,
+      "text": "风比较高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 350.36,
+      "end": 351.76,
+      "text": "还有什么少星大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 351.76,
+      "end": 353.24,
+      "text": "之前叫少星问你学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 353.24,
+      "end": 354.68,
+      "text": "现在赶大学了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 354.68,
+      "end": 356.48,
+      "text": "但是就业基本没啥就业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 356.48,
+      "end": 357.68,
+      "text": "没啥调了就业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 357.68,
+      "end": 358.28,
+      "text": "比较好点",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 358.28,
+      "end": 359.92,
+      "text": "经营行当个园的算不错的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 359.92,
+      "end": 361.72,
+      "text": "就是浙江的一本大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 361.72,
+      "end": 362.8,
+      "text": "但是浙江有几个小",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 362.8,
+      "end": 364.56,
+      "text": "二本就业反而超级好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 364.56,
+      "end": 366.12,
+      "text": "一个是浙江水利",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 366.12,
+      "end": 366.76,
+      "text": "包括你们看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 366.76,
+      "end": 367.76,
+      "text": "宁波伦选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 367.76,
+      "end": 370.0,
+      "text": "还有浙江基电",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 370.0,
+      "end": 371.52,
+      "text": "你看浙江之子了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 371.52,
+      "end": 372.64,
+      "text": "别看他们分属地",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 372.64,
+      "end": 374.36,
+      "text": "但是反而浙江特别好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 374.36,
+      "end": 376.28,
+      "text": "当然还有一个东方理工大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 376.28,
+      "end": 378.2,
+      "text": "东方理工大学是包芬佩的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 378.2,
+      "end": 380.64,
+      "text": "这个需要学位比较贵十万",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 380.64,
+      "end": 382.48,
+      "text": "它分配到为二五份中心国际",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 382.48,
+      "end": 383.6,
+      "text": "长期的小米",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 383.6,
+      "end": 384.36,
+      "text": "这个需要确实不错",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 384.36,
+      "end": 385.44,
+      "text": "一个三本方是不错",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 385.44,
+      "end": 386.36,
+      "text": "但这个需要学费高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 386.36,
+      "end": 387.64,
+      "text": "这个需要学费十万",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 387.64,
+      "end": 389.68,
+      "text": "每一个省的每一个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 389.68,
+      "end": 391.44,
+      "text": "你都能在我家长学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 391.44,
+      "end": 392.64,
+      "text": "找到去了什么单位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 392.64,
+      "end": 394.04,
+      "text": "去的多不多的数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 394.04,
+      "end": 396.76,
+      "text": "你知道了每个大学的据许数据",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 396.76,
+      "end": 399.12,
+      "text": "你会发现很多大学分数超级高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 399.12,
+      "end": 401.48,
+      "text": "明期超级大就业特别烂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 401.48,
+      "end": 402.32,
+      "text": "反而有些大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 402.32,
+      "end": 404.0,
+      "text": "明期不大分数特别低",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 404.0,
+      "end": 405.32,
+      "text": "反而就业超级好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 405.32,
+      "end": 406.36,
+      "text": "有的大学生日能让你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 406.36,
+      "end": 407.36,
+      "text": "减了一百多份漏空",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 407.36,
+      "end": 407.96,
+      "text": "行不行",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 407.96,
+      "end": 409.68,
+      "text": "你想知道哪个大学哪个上分",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "这江省除了这江贵大学杭州电的黑大学这江李宫大学一外这江的其他一本大学都不太着得选首先看杭电杭电就却是好却是好你看一下杭电23年24年25年的借数据可以这么说他就一笔一半的二号海利益杭电却是就业真好那夫人却真高是吧这江贵大学这温贵大学保原率挺高声率也挺高包括这江贵大学的王牌是化工机械计算机但是别选最缩最高的最防盘的不要选你看一下监贵大学二年二三年还有二四年去了什么单位去了几个人监贵大学就越超级好但是却比较多的是海康威士电子安防的龙头大华电子顺利光学却比较多的都是电子光电电子去头闷所以他最主要选的不是他的王牌化工机械计算机不是的而是电器电子光电种专业大家一定要知道学科排名高具体不一定好的很多大学的王牌中也虽然很出名但是就会不好像这些都是大家长电的一些物区然后是浙江李宫大学浙江李宫大学是访智利高小他的王牌是访智机械计算机他的王牌对不对但是你看下他的就业数据浙江李宫大学每年就得比较多的什么海天素衣三花之空水电子大华电子去的也是电子光电电力电子去头所以他最主要选的什么专业最主要选的一个电器电子光电力而不是在王牌什么机械访智计算机不是的除此之外比较大学都不太主要选比如宁国大学宁国大学说一流说一流分超级高的但是你看经验每年纪都比较多的宁国银行的中建工地社圈建行的移动联通因为移动联通大部分需要卖卡的就卖卡的所以这么高的分数就这一就业对不起的分数是吧西湖大学好你考上这将可以大学别看没什么名气但是夫人高的因为在行中但是看经验来招聚基本没啥好奇这是他的招聘请名单确实有一小部分好奇不是大华大华确实会来招让个测试这个签议室确实有但是别的大问题招的崗位都很一般的比如领袍领袍来招销售的卖汽车的比如汉电汉电照明来招工与而倒班的招取到销售的顺于顺于招调试的招工与而倒小米小米来招门店销售卖小米汽车的精胜机电精胜机电很练来招管媒声这眼圆销售圆有赞有赞来招八国精力招销售然后是中国技能大学浙江新战比最低最低的大学中国技能大学因为是中国开头的光这两个字就只十分二十分我告诉你就是因为分高所以不值得选看经验中国技能大学他学校从来没有公布过具体就业数据去了什么单位去了几人他没公布过但是他公布过重点就业单位他说他去了表多的是中石油中石化中国华能中国华电中和工业跟华为这是他说的但是他没有公布人数别的单位就一般满了您向银行的大多前台的像移动联动电信大多的做网络维护的做卖卡的好单位就中石油中石化中国华能中和华电中和零华为但是你知道吗每个阳国起每年去哪个大学每个大学招几个人每个专业招几个人做数据比如他说他进行华为但是华为每年的校长大学根本就没有中国技能大学根本就没有包括每个大学这些人数都有根本就没有中国技能大学包括他说进中和多但是中和每年的公布大学根本就没有中国技能大学有比较分析好多的但是没有中级的大学甚至每个大学招几个人我都能告诉你包括中国华能那么大学也是没有中国技能大学还有中国华电的那么大学也是没有中国技能大学也没有但是你可以好好看一下油比这个是要低百分大学但是没那个大学所以中国技能大学就算能去这种单位去得也很少很少包括你看下中国技能大学最大的招费贿去一招病来招病的基本上很少大场很少大场的大企业很少的都是当地的中型的名习所以拿这么高的份选中一类的大学不划算的名习下比然后其他大学就一般办了浙江农民大学农民的高校就一都差不多招费他们食品厂水果厂农药厂白丢厂食品厂只要厂贷12的多这些原因浙江海洋大学来招费就不说了只要传一圆修传的造船的养汁厂的似料厂的水线厂的海洋世界的养汁厂的鱼干厂的就是这个单独说下温州一个大学温州一个大学演示光排全国第一有个球用有球用吗确实温州一个大学下面资助院附如院很多很多但是你在浙江浙江好事你想回河北想回四川天天你回不去啊全国排第一回你们本省也回不去啊议学对这些很强很强的你不用看那不是大学排第一排第二没用的他在他们省确实够用回你们省他就不管用所以一学不用看排名然后还有温州大学温州大学风也很高的因为他温州嘛但是你看下决数据来浙江的企业呢海康浙江小寿恒亦浙公亦青山浙江寿飞客浙江小寿海星浙市场推广整体就越狠一般狠一般没什么下评书话这种大学就是之前的二本就是之前的二本包括后面的加薪大学一样来浙江那么飞乐服势快于服势七八十服势防止场恒亦化工这样场昭卖一二的就是之前的二本但是城市比较好一些风比较高还有什么少星大学之前叫少星问你学现在赶大学了但是就业基本没啥就业没啥调了就业比较好点经营行当个园的算不错的就是浙江的一本大学但是浙江有几个小二本就业反而超级好一个是浙江水利包括你们看一下宁波伦选还有浙江基电你看浙江之子了别看他们分属地但是反而浙江特别好当然还有一个东方理工大学东方理工大学是包芬佩的这个需要学位比较贵十万它分配到为二五份中心国际长期的小米这个需要确实不错一个三本方是不错但这个需要学费高这个需要学费十万每一个省的每一个大学你都能在我家长学找到去了什么单位去的多不多的数据你知道了每个大学的据许数据你会发现很多大学分数超级高明期超级大就业特别烂反而有些大学明期不大分数特别低反而就业超级好有的大学生日能让你减了一百多份漏空行不行你想知道哪个大学哪个上分"
+}

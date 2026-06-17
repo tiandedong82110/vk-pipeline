@@ -1,0 +1,548 @@
+{
+  "video_id": "7647390100737137531",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 549,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.56,
+      "text": "我之前發過一視頻",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1.56,
+      "end": 4.16,
+      "text": "我說江蘇是中國上海學習驗比",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 4.16,
+      "end": 5.2,
+      "text": "最低的成分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 5.72,
+      "end": 6.96,
+      "text": "很多人對我說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 6.96,
+      "end": 9.28,
+      "text": "江蘇城市好機會多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 9.28,
+      "end": 10.12,
+      "text": "好企業多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.12,
+      "end": 11.24,
+      "text": "有用嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.24,
+      "end": 12.2,
+      "text": "比如上海",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.2,
+      "end": 13.76,
+      "text": "上海機會更多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.76,
+      "end": 14.72,
+      "text": "比如上海電機",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.72,
+      "end": 15.32,
+      "text": "上海運用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 15.32,
+      "end": 16.2,
+      "text": "上海工廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 16.2,
+      "end": 17.4,
+      "text": "這種上海的小部分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.4,
+      "end": 18.72,
+      "text": "分比你們江蘇還高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.72,
+      "end": 20.68,
+      "text": "但是人家的就業對比分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.68,
+      "end": 23.2,
+      "text": "比如上海分最低的公本科",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.2,
+      "end": 24.32,
+      "text": "上海電學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 24.32,
+      "end": 25.16,
+      "text": "一個小本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.16,
+      "end": 26.52,
+      "text": "每年進上海機大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 26.52,
+      "end": 27.4,
+      "text": "華麗基城",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.4,
+      "end": 28.88,
+      "text": "上海飛機車的工廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 28.88,
+      "end": 29.88,
+      "text": "合一光電",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 29.88,
+      "end": 31.36,
+      "text": "愛航天社被工廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.36,
+      "end": 32.92,
+      "text": "中國保護港鐵中英國島",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 32.92,
+      "end": 35.08,
+      "text": "這話中共華方自己的一對一對的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.08,
+      "end": 37.04,
+      "text": "人家分五百六七",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.04,
+      "end": 38.56,
+      "text": "就業對比分數",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 38.56,
+      "end": 39.88,
+      "text": "但是你江蘇可不是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.88,
+      "end": 42.12,
+      "text": "你江蘇的學校除了南京有電",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 42.12,
+      "end": 44.64,
+      "text": "南京公園學家長州大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.64,
+      "end": 47.32,
+      "text": "江蘇的其他一本大學都不是學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.32,
+      "end": 49.0,
+      "text": "就業都對不起分數呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.0,
+      "end": 50.0,
+      "text": "江哪個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.0,
+      "end": 51.56,
+      "text": "你說哪個大學對比分數",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 51.56,
+      "end": 52.32,
+      "text": "南信大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 52.32,
+      "end": 54.2,
+      "text": "江蘇新加比最低的大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 54.2,
+      "end": 54.8,
+      "text": "南信大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 55.6,
+      "end": 57.68,
+      "text": "分最高就業最一般",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.68,
+      "end": 58.76,
+      "text": "包括南京公頁",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.76,
+      "end": 60.56,
+      "text": "南公頁的就業也對不起分數",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.56,
+      "end": 61.56,
+      "text": "就是就業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.56,
+      "end": 62.64,
+      "text": "包括南京頁",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 62.64,
+      "end": 64.28,
+      "text": "南京頁就更不用說了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 64.28,
+      "end": 66.48,
+      "text": "甚至連江蘇科技都不可以",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 66.48,
+      "end": 67.36,
+      "text": "都不怎麼樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.36,
+      "end": 68.92,
+      "text": "雖然是中傳的前兒子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 68.92,
+      "end": 70.0,
+      "text": "但是分老高了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.0,
+      "end": 72.32,
+      "text": "而且咱先別說他乾淨增港",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 72.32,
+      "end": 74.08,
+      "text": "看一下他們每個專業分別",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.08,
+      "end": 75.56,
+      "text": "進中傳進了幾人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 75.56,
+      "end": 77.36,
+      "text": "這個專業不也就進史萊哥嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 77.36,
+      "end": 78.44,
+      "text": "這不多呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.44,
+      "end": 79.72,
+      "text": "包括江蘇大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.72,
+      "end": 81.28,
+      "text": "江大學也分太高了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.28,
+      "end": 82.04,
+      "text": "南東大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.04,
+      "end": 83.16,
+      "text": "江蘇大學更不用說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 83.16,
+      "end": 84.8,
+      "text": "啥就也沒有分老高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.8,
+      "end": 86.44,
+      "text": "就他們這種就業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 86.44,
+      "end": 88.08,
+      "text": "你出生比這第三部的大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 88.12,
+      "end": 88.92,
+      "text": "就得比他好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 88.92,
+      "end": 89.88,
+      "text": "而且能賄江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 89.88,
+      "end": 91.24,
+      "text": "什麼蘇州科技",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 91.24,
+      "end": 92.12,
+      "text": "南京小庄",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 92.12,
+      "end": 93.28,
+      "text": "二人更不用說了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 93.28,
+      "end": 95.48,
+      "text": "這種一本二本更沒就業了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 95.48,
+      "end": 97.08,
+      "text": "所以整個江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 97.08,
+      "end": 98.04,
+      "text": "除了南京有電",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 98.04,
+      "end": 99.0,
+      "text": "南京入選",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.0,
+      "end": 100.2,
+      "text": "加長州大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 100.2,
+      "end": 101.8,
+      "text": "江蘇的其他公共一本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.8,
+      "end": 103.04,
+      "text": "都不是學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 103.04,
+      "end": 105.16,
+      "text": "每個省的每一個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 105.16,
+      "end": 106.12,
+      "text": "有什麼企業招聘",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 106.12,
+      "end": 106.88,
+      "text": "這是多不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 106.88,
+      "end": 107.44,
+      "text": "據我書句",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.44,
+      "end": 108.28,
+      "text": "我都能告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 108.28,
+      "end": 109.44,
+      "text": "你想著哪個大學",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "我之前發過一視頻我說江蘇是中國上海學習驗比最低的成分很多人對我說江蘇城市好機會多好企業多有用嗎比如上海上海機會更多比如上海電機上海運用上海工廠這種上海的小部分分比你們江蘇還高但是人家的就業對比分比如上海分最低的公本科上海電學一個小本每年進上海機大華麗基城上海飛機車的工廠合一光電愛航天社被工廠中國保護港鐵中英國島這話中共華方自己的一對一對的人家分五百六七就業對比分數但是你江蘇可不是你江蘇的學校除了南京有電南京公園學家長州大學江蘇的其他一本大學都不是學就業都對不起分數呀江哪個大學你說哪個大學對比分數南信大江蘇新加比最低的大學南信大分最高就業最一般包括南京公頁南公頁的就業也對不起分數就是就業包括南京頁南京頁就更不用說了甚至連江蘇科技都不可以都不怎麼樣雖然是中傳的前兒子但是分老高了而且咱先別說他乾淨增港看一下他們每個專業分別進中傳進了幾人這個專業不也就進史萊哥嗎這不多呀包括江蘇大學江大學也分太高了南東大學江蘇大學更不用說啥就也沒有分老高就他們這種就業你出生比這第三部的大學就得比他好而且能賄江蘇什麼蘇州科技南京小庄二人更不用說了這種一本二本更沒就業了所以整個江蘇除了南京有電南京入選加長州大學江蘇的其他公共一本都不是學每個省的每一個大學有什麼企業招聘這是多不多據我書句我都能告訴你你想著哪個大學"
+}

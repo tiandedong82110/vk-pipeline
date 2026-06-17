@@ -1,0 +1,1318 @@
+{
+  "video_id": "7414426905761352997",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 1229,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.0,
+      "text": "现在我们来分享一下这个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 3.0,
+      "end": 6.4,
+      "text": "只能不放弃的操作啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 6.4,
+      "end": 7.8,
+      "text": "首先开机",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 7.8,
+      "end": 11.0,
+      "text": "开机之后开屏幕",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.0,
+      "end": 15.6,
+      "text": "屏幕会出现一个小锁",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 15.6,
+      "end": 18.8,
+      "text": "这个时候是没有用的啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.8,
+      "end": 21.2,
+      "text": "但是先把这个小锁去掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.2,
+      "end": 22.8,
+      "text": "然后长按去出键",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 22.8,
+      "end": 27.0,
+      "text": "好 这时候自动进入彩蛋模式",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.6,
+      "end": 31.0,
+      "text": "然后我们进行进行这个编辑程序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 32.6,
+      "end": 33.6,
+      "text": "来编辑程序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.6,
+      "end": 34.6,
+      "text": "来 确定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.6,
+      "end": 37.6,
+      "text": "前输到编辑定时",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 38.4,
+      "end": 39.4,
+      "text": "好 确定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.0,
+      "end": 42.2,
+      "text": "这个时候自动模式认为第一程序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 42.2,
+      "end": 43.0,
+      "text": "确定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.0,
+      "end": 45.8,
+      "text": "这个时候是内存曲目",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.8,
+      "end": 47.2,
+      "text": "是这里的卡里的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.2,
+      "end": 48.4,
+      "text": "啊 一定是卡里的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.2,
+      "end": 50.8,
+      "text": "然后一会儿我再给你讲一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.8,
+      "end": 52.2,
+      "text": "这个卡里的这个歌曲",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 52.2,
+      "end": 53.2,
+      "text": "怎么来的命名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 53.2,
+      "end": 55.2,
+      "text": "好 全身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.2,
+      "end": 58.4,
+      "text": "这件有一个指定时刻刻指定时段",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.4,
+      "end": 60.0,
+      "text": "它的区别就是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.0,
+      "end": 63.4,
+      "text": "指定时刻是五一个时间点",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.4,
+      "end": 66.2,
+      "text": "放完一首曲子就结束",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 66.2,
+      "end": 67.4,
+      "text": "时间段呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.4,
+      "end": 70.2,
+      "text": "就是说比如说是在8点到8点30班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.2,
+      "end": 71.8,
+      "text": "这个这有时间段之内",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 71.8,
+      "end": 73.4,
+      "text": "可以播放一些音乐",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 73.4,
+      "end": 75.4,
+      "text": "咱们尝尖于指定时刻",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 75.4,
+      "end": 76.4,
+      "text": "好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 77.8,
+      "end": 79.0,
+      "text": "我们在指定一个时间",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.0,
+      "end": 80.4,
+      "text": "比如说上午的8点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 80.4,
+      "end": 81.4,
+      "text": "我们走到8点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.4,
+      "end": 84.4,
+      "text": "8点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.4,
+      "end": 85.4,
+      "text": "8点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 87.4,
+      "end": 88.4,
+      "text": "然后第二个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 89.4,
+      "end": 91.4,
+      "text": "这面是编号",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 91.4,
+      "end": 93.4,
+      "text": "这个编号呢就是个指的编号",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 93.4,
+      "end": 95.4,
+      "text": "咱们选个编号",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 96.4,
+      "end": 98.4,
+      "text": "比如说是001",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.4,
+      "end": 100.4,
+      "text": "然后",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 100.4,
+      "end": 101.4,
+      "text": "继续",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 102.4,
+      "end": 103.4,
+      "text": "个指编号是001",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 104.4,
+      "end": 107.4,
+      "text": "这边是星期一到星期天",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.4,
+      "end": 108.4,
+      "text": "我们做一个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 109.4,
+      "end": 110.4,
+      "text": "超整星期一",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 111.4,
+      "end": 112.4,
+      "text": "决定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 112.4,
+      "end": 113.4,
+      "text": "前期二",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 113.4,
+      "end": 114.0,
+      "text": "决定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 114.0,
+      "end": 115.4,
+      "text": "决定的话是按右点头",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 116.4,
+      "end": 117.4,
+      "text": "上个星期三",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 117.4,
+      "end": 118.0,
+      "text": "决定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 118.0,
+      "end": 118.4,
+      "text": "前期四",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 118.4,
+      "end": 119.0,
+      "text": "决定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 119.0,
+      "end": 119.4,
+      "text": "星期五",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 119.4,
+      "end": 120.0,
+      "text": "决定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 120.0,
+      "end": 122.4,
+      "text": "今天六天一天就不需要了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 122.4,
+      "end": 124.4,
+      "text": "给你去现场情况",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 124.4,
+      "end": 126.4,
+      "text": "分区",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 126.4,
+      "end": 128.4,
+      "text": "分区可以全部决定就可以了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 129.4,
+      "end": 130.4,
+      "text": "这个没有影响",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 131.4,
+      "end": 132.4,
+      "text": "六个分区",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 132.4,
+      "end": 133.4,
+      "text": "全部决定有后退了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 133.4,
+      "end": 134.4,
+      "text": "下一个是保存",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 136.4,
+      "end": 137.4,
+      "text": "保存完了是这一个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 137.4,
+      "end": 139.4,
+      "text": "如果和进行下一个定身的话",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 139.4,
+      "end": 140.4,
+      "text": "继续搞下一个定时",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 140.4,
+      "end": 142.4,
+      "text": "他会默认为",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 143.4,
+      "end": 145.4,
+      "text": "第二个定时",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 145.4,
+      "end": 147.4,
+      "text": "这个时候还是同步第一个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 147.4,
+      "end": 148.4,
+      "text": "写完段就是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 148.4,
+      "end": 149.4,
+      "text": "决定时刻",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 150.4,
+      "end": 152.4,
+      "text": "这个时候是九点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 152.4,
+      "end": 153.4,
+      "text": "九点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.4,
+      "end": 155.4,
+      "text": "九点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 155.4,
+      "end": 156.4,
+      "text": "好决定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 157.4,
+      "end": 158.4,
+      "text": "一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 158.4,
+      "end": 160.4,
+      "text": "再选择歌曲",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 160.4,
+      "end": 161.4,
+      "text": "比如说这时候是002",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 164.4,
+      "end": 166.4,
+      "text": "002已经选择完毕",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 166.4,
+      "end": 167.4,
+      "text": "这是一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 167.4,
+      "end": 168.4,
+      "text": "来是操作一下星期",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 168.4,
+      "end": 169.4,
+      "text": "星期一到星期一",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 169.4,
+      "end": 171.4,
+      "text": "星期一到星期五",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 172.4,
+      "end": 173.4,
+      "text": "好分区",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 173.4,
+      "end": 175.4,
+      "text": "一样也是全部选择",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 177.4,
+      "end": 178.4,
+      "text": "这样的话就是保存",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 178.4,
+      "end": 180.4,
+      "text": "咱们先做这两个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 180.4,
+      "end": 182.4,
+      "text": "这个定时",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 182.4,
+      "end": 184.4,
+      "text": "这个时候你可以退出了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 184.4,
+      "end": 185.4,
+      "text": "然后",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 185.4,
+      "end": 187.4,
+      "text": "然后查看程序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 189.4,
+      "end": 191.4,
+      "text": "这个时候就可以看到你边的东西了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 191.4,
+      "end": 192.4,
+      "text": "他们认识01",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 192.4,
+      "end": 193.4,
+      "text": "咱们决定",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 193.4,
+      "end": 194.4,
+      "text": "我们看一看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 194.4,
+      "end": 197.4,
+      "text": "咱们这个定时的一个程序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 199.4,
+      "end": 200.4,
+      "text": "我们时间是8点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 200.4,
+      "end": 202.4,
+      "text": "星期一到星期五",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 202.4,
+      "end": 204.4,
+      "text": "选择的是第一首歌曲",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 204.4,
+      "end": 206.4,
+      "text": "这时候还名舞",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 206.4,
+      "end": 207.4,
+      "text": "好退出",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 207.4,
+      "end": 209.4,
+      "text": "选择第二个程序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 211.4,
+      "end": 213.4,
+      "text": "咱们做的是第二程序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 213.4,
+      "end": 214.4,
+      "text": "全部是002",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 214.4,
+      "end": 216.4,
+      "text": "咱们做的是九点钟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 216.4,
+      "end": 217.4,
+      "text": "一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 217.4,
+      "end": 218.4,
+      "text": "星期一到星期五",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 219.4,
+      "end": 220.4,
+      "text": "让我们返回",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 222.4,
+      "end": 223.4,
+      "text": "就OK了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 223.4,
+      "end": 225.4,
+      "text": "中点的时候的是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 225.4,
+      "end": 226.4,
+      "text": "这个卡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 227.4,
+      "end": 228.4,
+      "text": "这个卡里的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 228.4,
+      "end": 230.4,
+      "text": "这里各卡里的音乐",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 230.4,
+      "end": 232.4,
+      "text": "必须是01",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 232.4,
+      "end": 233.4,
+      "text": "020304",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 233.4,
+      "end": 234.4,
+      "text": "05的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 234.4,
+      "end": 235.4,
+      "text": "格式",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 235.4,
+      "end": 236.4,
+      "text": "来秘密格曲",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 237.4,
+      "end": 238.4,
+      "text": "OK",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 239.4,
+      "end": 241.4,
+      "text": "刚才我们讲的是内部特作",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 241.4,
+      "end": 244.4,
+      "text": "现在我们讲一下这个外部的特作",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 245.4,
+      "end": 247.4,
+      "text": "这几个键",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.4,
+      "end": 249.4,
+      "text": "P1P2是电源",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 249.4,
+      "end": 250.4,
+      "text": "实际器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 250.4,
+      "end": 251.4,
+      "text": "按钮",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 251.4,
+      "end": 253.4,
+      "text": "这个是我们可以手动它",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 254.4,
+      "end": 256.4,
+      "text": "如果说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 256.4,
+      "end": 257.4,
+      "text": "我们是完成去之后",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 257.4,
+      "end": 258.4,
+      "text": "不需要动",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 258.4,
+      "end": 260.4,
+      "text": "它是自动上电的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 261.4,
+      "end": 262.4,
+      "text": "程序接触之后",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 262.4,
+      "end": 264.4,
+      "text": "它这个电是自动",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 264.4,
+      "end": 265.4,
+      "text": "弹调的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 265.4,
+      "end": 266.4,
+      "text": "这样对公帮机",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 266.4,
+      "end": 267.4,
+      "text": "顺利",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 267.4,
+      "end": 268.4,
+      "text": "延长了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 268.4,
+      "end": 270.4,
+      "text": "这边就是分区",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 270.4,
+      "end": 271.4,
+      "text": "到底是一样的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 271.4,
+      "end": 273.4,
+      "text": "手动可以按",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 273.4,
+      "end": 274.4,
+      "text": "程序之中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 274.4,
+      "end": 276.4,
+      "text": "是不需要按的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 276.4,
+      "end": 277.4,
+      "text": "是自动的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 277.4,
+      "end": 278.4,
+      "text": "这边这两个选择",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 278.4,
+      "end": 279.4,
+      "text": "一个是肩厅",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 279.4,
+      "end": 280.4,
+      "text": "选择",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 280.4,
+      "end": 282.4,
+      "text": "一个是输出选择",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 282.4,
+      "end": 283.4,
+      "text": "输出选择的话",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 283.4,
+      "end": 284.4,
+      "text": "就是说它的信号",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 284.4,
+      "end": 286.4,
+      "text": "比公帮机的一个音音那大小",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 286.4,
+      "end": 288.4,
+      "text": "这边是个肩厅按钮",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 288.4,
+      "end": 289.4,
+      "text": "就是这个机器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 289.4,
+      "end": 291.4,
+      "text": "本身带一个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 291.4,
+      "end": 292.4,
+      "text": "阳声器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 292.4,
+      "end": 293.4,
+      "text": "可以我们自己听到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 293.4,
+      "end": 295.4,
+      "text": "这一个是话筒接口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 295.4,
+      "end": 296.4,
+      "text": "可以插广播话筒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 298.4,
+      "end": 301.4,
+      "text": "刚才我们讲了前面的使用面板",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 301.4,
+      "end": 303.4,
+      "text": "现在我们讲下后面的连接",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 304.4,
+      "end": 305.4,
+      "text": "通左边开始",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 305.4,
+      "end": 307.4,
+      "text": "这边是一个输出",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 307.4,
+      "end": 309.4,
+      "text": "它支持两路输出",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 312.4,
+      "end": 313.4,
+      "text": "这两路输出",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 313.4,
+      "end": 315.4,
+      "text": "直接给的公帮机就可以了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 315.4,
+      "end": 316.4,
+      "text": "两路输出",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 316.4,
+      "end": 317.4,
+      "text": "都可以",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 318.4,
+      "end": 319.4,
+      "text": "这边是一个输入",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 319.4,
+      "end": 320.4,
+      "text": "输入不常用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 320.4,
+      "end": 321.4,
+      "text": "这边就是翻去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 321.4,
+      "end": 323.4,
+      "text": "这边可以翻到6个去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 324.4,
+      "end": 326.4,
+      "text": "这个重点讲一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 326.4,
+      "end": 328.4,
+      "text": "就是怎么接分区呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 328.4,
+      "end": 329.4,
+      "text": "你看好了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 329.4,
+      "end": 330.4,
+      "text": "公帮1和公帮2",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 330.4,
+      "end": 332.4,
+      "text": "它首先要把这个公帮的公绿",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 332.4,
+      "end": 333.4,
+      "text": "给接进来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 333.4,
+      "end": 335.4,
+      "text": "就是用跳线跳过来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 335.4,
+      "end": 339.4,
+      "text": "然后分1、2、3、3、3、3可以接",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 339.4,
+      "end": 340.4,
+      "text": "外置阳声器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 340.4,
+      "end": 342.4,
+      "text": "这样是一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 342.4,
+      "end": 344.4,
+      "text": "也是公帮的公绿接过来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 345.4,
+      "end": 346.4,
+      "text": "然后再接来吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 346.4,
+      "end": 350.4,
+      "text": "这边就是接公帮机的公帮机的电源",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 350.4,
+      "end": 354.4,
+      "text": "这三个电源是自动的",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "现在我们来分享一下这个只能不放弃的操作啊首先开机开机之后开屏幕屏幕会出现一个小锁这个时候是没有用的啊但是先把这个小锁去掉然后长按去出键好 这时候自动进入彩蛋模式然后我们进行进行这个编辑程序来编辑程序来 确定前输到编辑定时好 确定这个时候自动模式认为第一程序确定这个时候是内存曲目是这里的卡里的啊 一定是卡里的然后一会儿我再给你讲一下这个卡里的这个歌曲怎么来的命名好 全身这件有一个指定时刻刻指定时段它的区别就是指定时刻是五一个时间点放完一首曲子就结束时间段呢就是说比如说是在8点到8点30班这个这有时间段之内可以播放一些音乐咱们尝尖于指定时刻好我们在指定一个时间比如说上午的8点钟我们走到8点钟8点钟8点钟然后第二个这面是编号这个编号呢就是个指的编号咱们选个编号比如说是001然后继续个指编号是001这边是星期一到星期天我们做一个超整星期一决定前期二决定决定的话是按右点头上个星期三决定前期四决定星期五决定今天六天一天就不需要了给你去现场情况分区分区可以全部决定就可以了这个没有影响六个分区全部决定有后退了下一个是保存保存完了是这一个如果和进行下一个定身的话继续搞下一个定时他会默认为第二个定时这个时候还是同步第一个写完段就是决定时刻这个时候是九点钟九点钟九点钟好决定一样再选择歌曲比如说这时候是002002已经选择完毕这是一样来是操作一下星期星期一到星期一星期一到星期五好分区一样也是全部选择这样的话就是保存咱们先做这两个这个定时这个时候你可以退出了然后然后查看程序这个时候就可以看到你边的东西了他们认识01咱们决定我们看一看咱们这个定时的一个程序我们时间是8点钟星期一到星期五选择的是第一首歌曲这时候还名舞好退出选择第二个程序咱们做的是第二程序全部是002咱们做的是九点钟一样星期一到星期五让我们返回就OK了中点的时候的是这个卡这个卡里的这里各卡里的音乐必须是0102030405的格式来秘密格曲OK刚才我们讲的是内部特作现在我们讲一下这个外部的特作这几个键P1P2是电源实际器按钮这个是我们可以手动它如果说我们是完成去之后不需要动它是自动上电的程序接触之后它这个电是自动弹调的这样对公帮机顺利延长了这边就是分区到底是一样的手动可以按程序之中是不需要按的是自动的这边这两个选择一个是肩厅选择一个是输出选择输出选择的话就是说它的信号比公帮机的一个音音那大小这边是个肩厅按钮就是这个机器本身带一个阳声器可以我们自己听到这一个是话筒接口可以插广播话筒刚才我们讲了前面的使用面板现在我们讲下后面的连接通左边开始这边是一个输出它支持两路输出这两路输出直接给的公帮机就可以了两路输出都可以这边是一个输入输入不常用这边就是翻去这边可以翻到6个去这个重点讲一下就是怎么接分区呢你看好了公帮1和公帮2它首先要把这个公帮的公绿给接进来就是用跳线跳过来然后分1、2、3、3、3、3可以接外置阳声器这样是一样也是公帮的公绿接过来然后再接来吧这边就是接公帮机的公帮机的电源这三个电源是自动的"
+}

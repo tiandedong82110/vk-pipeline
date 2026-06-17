@@ -1,0 +1,8164 @@
+{
+  "video_id": "7419596360661355833",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 7032,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.48,
+      "text": "現在我們來繼續圓掘金的第十講",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 3.48,
+      "end": 6.64,
+      "text": "第九位菩薩 進駐業長菩薩的提問",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 8.36,
+      "end": 10.56,
+      "text": "總共12位菩薩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.56,
+      "end": 12.92,
+      "text": "第九位菩薩出來的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.92,
+      "end": 18.56,
+      "text": "菩薩前面的已經基本把修法的問題講完了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.56,
+      "end": 22.92,
+      "text": "他有重新提起來這個建地的問題",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 22.92,
+      "end": 28.04,
+      "text": "提起來根本重生不能成就的問題",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 28.64,
+      "end": 33.0,
+      "text": "繼續為我們非常沉重的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.0,
+      "end": 35.92,
+      "text": "非常優微的開始",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.6,
+      "end": 39.92,
+      "text": "我們來看這個圓文",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.92,
+      "end": 44.32,
+      "text": "於是進駐業長菩薩在大眾中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.32,
+      "end": 48.12,
+      "text": "即從作氣鼎利佛祖幼稄三宅",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.12,
+      "end": 50.48,
+      "text": "常跪插手而敗佛言",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.48,
+      "end": 55.8,
+      "text": "大悲事尊 為我等被驗說如事不思議事",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.64,
+      "end": 58.8,
+      "text": "為我們講",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.8,
+      "end": 61.28,
+      "text": "這樣不思議的事情",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.28,
+      "end": 64.48,
+      "text": "不思議這三個字在前面講過了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 64.48,
+      "end": 67.0,
+      "text": "要有深刻的理解",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.0,
+      "end": 71.84,
+      "text": "這個不思議的事情一切如來應地形下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 71.84,
+      "end": 74.16,
+      "text": "領住大眾的未曾有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.16,
+      "end": 77.44,
+      "text": "他統共前面8個菩薩的提問",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.44,
+      "end": 79.76,
+      "text": "一起講了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.76,
+      "end": 81.08,
+      "text": "如來說的是什麼呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.08,
+      "end": 83.6,
+      "text": "在這個經歷前面講的是什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 83.72,
+      "end": 87.12,
+      "text": "講的是一切如來應地的形象",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 88.12,
+      "end": 90.36,
+      "text": "你說我們要學佛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 90.36,
+      "end": 92.68,
+      "text": "我們學佛要幹什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 92.68,
+      "end": 94.6,
+      "text": "我們學佛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 94.6,
+      "end": 95.8,
+      "text": "佛怎麼做的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 95.8,
+      "end": 97.04,
+      "text": "我們怎麼學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 97.04,
+      "end": 98.32,
+      "text": "學佛為了什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 98.32,
+      "end": 99.6,
+      "text": "為了沉佛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.6,
+      "end": 101.64,
+      "text": "那麼我們要沉佛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.64,
+      "end": 105.04,
+      "text": "之前反復講佛也有英國",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 106.04,
+      "end": 107.64,
+      "text": "他的應地是他的應",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.64,
+      "end": 109.16,
+      "text": "他沉佛是他的國",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 109.16,
+      "end": 111.16,
+      "text": "那他的應是怎麼來的呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 111.36,
+      "end": 113.84,
+      "text": "如來在前面講的就是這個應",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 113.84,
+      "end": 116.52,
+      "text": "我們一定要牢牢把我這一點",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 116.52,
+      "end": 119.8,
+      "text": "領住大眾的未曾有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 119.8,
+      "end": 122.44,
+      "text": "令我們這些人的得到了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 122.44,
+      "end": 125.0,
+      "text": "從來沒有曾聽過的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 125.0,
+      "end": 126.64,
+      "text": "你們有我們講的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 126.64,
+      "end": 131.84,
+      "text": "賭見條譽讓我們能夠看見條譽",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 131.84,
+      "end": 136.16,
+      "text": "條譽就是條譽丈夫佛的事號之音",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 136.16,
+      "end": 137.56,
+      "text": "佛的十個名號",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 137.56,
+      "end": 139.04,
+      "text": "有一個叫條譽丈夫",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 140.04,
+      "end": 144.04,
+      "text": "條譽及條譽別人跟條譽自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 144.04,
+      "end": 147.44,
+      "text": "還有一個人能夠條服自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 147.44,
+      "end": 150.24,
+      "text": "能夠制裕自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 150.24,
+      "end": 152.04,
+      "text": "就是佛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 152.04,
+      "end": 154.04,
+      "text": "賭見條譽",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.04,
+      "end": 156.04,
+      "text": "讓我們能看見佛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 156.04,
+      "end": 157.68,
+      "text": "力寒殺戒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 157.68,
+      "end": 159.24,
+      "text": "情苦境界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 159.24,
+      "end": 161.04,
+      "text": "一切共有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 161.84,
+      "end": 164.04,
+      "text": "一個佛要沉佛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 164.04,
+      "end": 165.72,
+      "text": "按照現交的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 165.72,
+      "end": 169.92,
+      "text": "見修的說法要三大阿森其界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 169.92,
+      "end": 173.72,
+      "text": "一個阿森其是不可說不可屬的結束",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 173.72,
+      "end": 176.72,
+      "text": "一節又是不可說不可屬的年數",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 176.72,
+      "end": 179.32,
+      "text": "想一想要多少個世界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 179.32,
+      "end": 181.32,
+      "text": "山河更改",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 181.32,
+      "end": 183.72,
+      "text": "倉海三天",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 183.72,
+      "end": 185.12,
+      "text": "情苦",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 185.12,
+      "end": 186.52,
+      "text": "這樣的去修",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 186.52,
+      "end": 189.92,
+      "text": "的這樣境界的一切的功用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 189.92,
+      "end": 191.12,
+      "text": "有如一滅",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 191.12,
+      "end": 192.52,
+      "text": "好像一滅之間",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 192.52,
+      "end": 194.12,
+      "text": "我們就知道了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 194.12,
+      "end": 196.72,
+      "text": "因為你給我們開始了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 196.72,
+      "end": 197.88,
+      "text": "我但不灑",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 197.88,
+      "end": 200.12,
+      "text": "甚至慶慰",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 200.12,
+      "end": 201.52,
+      "text": "但是是尊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 201.52,
+      "end": 203.24,
+      "text": "弱此決心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 203.24,
+      "end": 205.72,
+      "text": "本性清靜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 205.72,
+      "end": 208.12,
+      "text": "你既然說這個圓絕的自信",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 208.12,
+      "end": 209.24,
+      "text": "是本來清靜的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 209.24,
+      "end": 210.04,
+      "text": "終身都有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 210.04,
+      "end": 212.04,
+      "text": "一些終身本來是否",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 212.04,
+      "end": 213.52,
+      "text": "迎合染物",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 213.52,
+      "end": 215.28,
+      "text": "令是諸終身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 215.28,
+      "end": 216.92,
+      "text": "迷悶不入的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 216.92,
+      "end": 219.32,
+      "text": "那我們好像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 219.32,
+      "end": 220.76,
+      "text": "聽佛說好簡單",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 220.76,
+      "end": 222.56,
+      "text": "但我們修的時候怎麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 222.56,
+      "end": 223.72,
+      "text": "這麼迷悶的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 223.72,
+      "end": 225.52,
+      "text": "好像怎麼修不進步",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 225.52,
+      "end": 226.32,
+      "text": "修來修去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 226.32,
+      "end": 230.12,
+      "text": "就是不能震到為什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 230.12,
+      "end": 231.52,
+      "text": "迷悶如來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 231.52,
+      "end": 232.8,
+      "text": "廣為我等",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 232.8,
+      "end": 234.8,
+      "text": "開悟發行",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 234.8,
+      "end": 237.0,
+      "text": "令死大眾情模式終身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 237.0,
+      "end": 240.64,
+      "text": "做將來驗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 240.64,
+      "end": 242.32,
+      "text": "把說說了這個之後",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 242.32,
+      "end": 243.6,
+      "text": "把這個作為將來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 243.6,
+      "end": 246.4,
+      "text": "一切模式終身修的眼目",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 246.4,
+      "end": 247.56,
+      "text": "然後被眼睛一樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.56,
+      "end": 248.64,
+      "text": "讓我們照亮",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 248.64,
+      "end": 249.6,
+      "text": "前面這個路",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 249.6,
+      "end": 251.24,
+      "text": "才知道怎麼走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 251.24,
+      "end": 253.08,
+      "text": "作是於以無題投地",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 253.08,
+      "end": 256.6,
+      "text": "如是三全中而復始",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 256.6,
+      "end": 258.12,
+      "text": "二十是尊高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 258.12,
+      "end": 259.6,
+      "text": "盡主業長庫砸眼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 259.6,
+      "end": 261.24,
+      "text": "現在善在善難子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 261.24,
+      "end": 262.72,
+      "text": "如登賴人為主大眾",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 262.72,
+      "end": 263.84,
+      "text": "經過是終身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 263.84,
+      "end": 266.2,
+      "text": "自問如來如是方便",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 266.2,
+      "end": 267.36,
+      "text": "如今的聽",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 267.36,
+      "end": 268.96,
+      "text": "單為如說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 268.96,
+      "end": 270.44,
+      "text": "是盡主業長庫砸",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 270.44,
+      "end": 271.32,
+      "text": "奉教喚喜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 271.32,
+      "end": 272.04,
+      "text": "記住大眾",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 272.04,
+      "end": 274.04,
+      "text": "莫然而聽",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 274.04,
+      "end": 275.52,
+      "text": "主要這個經道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 275.52,
+      "end": 277.8,
+      "text": "這裡已經接近衛生了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 277.8,
+      "end": 280.2,
+      "text": "佛在這個地方所講的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 280.2,
+      "end": 282.84,
+      "text": "都是可以講是針對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 282.84,
+      "end": 285.32,
+      "text": "一些修行有得的人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 285.32,
+      "end": 288.68,
+      "text": "尤其是一些",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 288.68,
+      "end": 291.48,
+      "text": "自己修得過程當中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 291.48,
+      "end": 295.2,
+      "text": "覺得自己已經見到了實相的人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 295.2,
+      "end": 296.4,
+      "text": "那麼你要想一想",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 296.4,
+      "end": 297.48,
+      "text": "見到實相",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 297.48,
+      "end": 298.72,
+      "text": "你應當有所得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 298.72,
+      "end": 301.08,
+      "text": "有所臣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 301.08,
+      "end": 303.0,
+      "text": "那麼我們自己現在是什麼樣子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 303.0,
+      "end": 304.72,
+      "text": "自己應該清楚",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 304.72,
+      "end": 306.84,
+      "text": "那為什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 306.84,
+      "end": 310.52,
+      "text": "沒有有所真",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 310.52,
+      "end": 311.4,
+      "text": "那麼這個地方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 311.4,
+      "end": 315.32,
+      "text": "就要好好看伏的開始",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 315.32,
+      "end": 316.24,
+      "text": "善難子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 316.24,
+      "end": 318.52,
+      "text": "告訴你一切終身從無史來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 318.52,
+      "end": 321.8,
+      "text": "望想只有我人終身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 321.8,
+      "end": 322.68,
+      "text": "急於受命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 322.68,
+      "end": 324.0,
+      "text": "因為望想而",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 324.0,
+      "end": 325.72,
+      "text": "執著有我下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 325.72,
+      "end": 326.4,
+      "text": "人下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 326.4,
+      "end": 327.24,
+      "text": "終身下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 327.24,
+      "end": 328.12,
+      "text": "受命下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 328.12,
+      "end": 329.56,
+      "text": "受命下就是受者下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 329.56,
+      "end": 331.2,
+      "text": "緊張緊說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 331.2,
+      "end": 332.16,
+      "text": "認死顛倒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 332.16,
+      "end": 333.56,
+      "text": "把這四個顛倒的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 333.56,
+      "end": 335.36,
+      "text": "為實我體",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 335.36,
+      "end": 337.2,
+      "text": "覺得這個當然是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 337.2,
+      "end": 338.56,
+      "text": "有此變身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 338.56,
+      "end": 341.04,
+      "text": "曾愛而盡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 341.04,
+      "end": 343.04,
+      "text": "於希望體",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 343.04,
+      "end": 345.68,
+      "text": "重止虛化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 345.68,
+      "end": 348.64,
+      "text": "因為只有我人終身受者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 348.64,
+      "end": 349.52,
+      "text": "在死下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 349.52,
+      "end": 352.08,
+      "text": "以為這個是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 352.08,
+      "end": 353.32,
+      "text": "所以就剩出來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 353.32,
+      "end": 355.08,
+      "text": "曾和愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 355.08,
+      "end": 357.08,
+      "text": "那有有恨的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 357.08,
+      "end": 358.52,
+      "text": "有喜歡的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 358.52,
+      "end": 361.4,
+      "text": "與對於本來就虛望的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 361.4,
+      "end": 363.12,
+      "text": "這個模體",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 363.12,
+      "end": 364.8,
+      "text": "又更加",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 364.8,
+      "end": 366.04,
+      "text": "增加你的執著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 366.04,
+      "end": 367.0,
+      "text": "執著虛望",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 367.0,
+      "end": 367.68,
+      "text": "執著什麼的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 367.68,
+      "end": 369.32,
+      "text": "執著又更有愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 369.32,
+      "end": 370.88,
+      "text": "二望相依",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 370.88,
+      "end": 372.64,
+      "text": "剩望也倒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 372.64,
+      "end": 374.2,
+      "text": "牛望夜故",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 374.2,
+      "end": 375.36,
+      "text": "望見流轉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 375.36,
+      "end": 376.6,
+      "text": "因為夜裡不停",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 376.6,
+      "end": 378.88,
+      "text": "所以你流轉不能停",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 378.88,
+      "end": 380.44,
+      "text": "驗流轉者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 380.44,
+      "end": 382.48,
+      "text": "又你在流轉當中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 382.48,
+      "end": 384.12,
+      "text": "你又驗氣流轉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 384.12,
+      "end": 385.84,
+      "text": "你說為什麼要流轉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 385.84,
+      "end": 386.84,
+      "text": "望見列盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 386.84,
+      "end": 389.0,
+      "text": "你又以為有一個列盤在",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 389.0,
+      "end": 390.92,
+      "text": "這樣就亂了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 390.92,
+      "end": 394.64,
+      "text": "牛死不能入親警覺",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 394.64,
+      "end": 395.48,
+      "text": "因為這樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 395.48,
+      "end": 396.6,
+      "text": "所以你進入不了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 396.6,
+      "end": 398.52,
+      "text": "那個親警的覺醒當中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 398.52,
+      "end": 400.92,
+      "text": "你還是在流轉裡面走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 400.92,
+      "end": 402.92,
+      "text": "非決為劇朱蘭入者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 402.92,
+      "end": 405.0,
+      "text": "並不是那個覺醒抗拒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 405.0,
+      "end": 406.48,
+      "text": "你不讓你進去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 406.48,
+      "end": 408.36,
+      "text": "有朱蘭入",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 408.36,
+      "end": 409.56,
+      "text": "非決入故",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 409.56,
+      "end": 412.6,
+      "text": "你就算能入到這個覺醒當中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 412.6,
+      "end": 413.28,
+      "text": "這樣的人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 413.28,
+      "end": 415.0,
+      "text": "是不是覺識你進入的呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 415.0,
+      "end": 416.8,
+      "text": "也不是覺識你進入的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 416.8,
+      "end": 418.0,
+      "text": "什麼意思",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 418.0,
+      "end": 420.6,
+      "text": "那個覺本來也是望見",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 420.6,
+      "end": 423.2,
+      "text": "你以為又個覺",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 423.32,
+      "end": 425.4,
+      "text": "所以你能進入這個親警覺",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 425.4,
+      "end": 427.08,
+      "text": "不是那個望見的親警覺",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 427.08,
+      "end": 428.6,
+      "text": "讓你進入的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 428.6,
+      "end": 429.36,
+      "text": "你不能進入",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 429.36,
+      "end": 430.8,
+      "text": "也不是他擋住你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 430.8,
+      "end": 432.08,
+      "text": "你有辦法過不去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 432.08,
+      "end": 432.36,
+      "text": "不",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 432.36,
+      "end": 434.28,
+      "text": "你本來就在裡面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 434.28,
+      "end": 436.84,
+      "text": "事故動念機於系列",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 436.84,
+      "end": 438.32,
+      "text": "統統都歸到秘密",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 438.32,
+      "end": 440.2,
+      "text": "裡面去了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 440.2,
+      "end": 443.68,
+      "text": "這副總的開始",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 443.68,
+      "end": 444.64,
+      "text": "合一故",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 444.64,
+      "end": 447.84,
+      "text": "由有無時本期無名為己主宰",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 447.84,
+      "end": 449.72,
+      "text": "你把這個望見的這個我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 449.72,
+      "end": 451.2,
+      "text": "以為是我的主宰",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 451.2,
+      "end": 454.2,
+      "text": "一切眾神生無惠目",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 454.2,
+      "end": 454.96,
+      "text": "一切眾神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 454.96,
+      "end": 457.04,
+      "text": "身來沒有那個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 457.04,
+      "end": 458.36,
+      "text": "大的知悔的眼睛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 458.36,
+      "end": 459.88,
+      "text": "一下子就進去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 459.88,
+      "end": 460.56,
+      "text": "沒有的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 460.56,
+      "end": 462.12,
+      "text": "你怎麼會有知識",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 462.12,
+      "end": 463.52,
+      "text": "身心擔心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 463.52,
+      "end": 465.08,
+      "text": "解釋無名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 465.08,
+      "end": 467.28,
+      "text": "譬如有人不自斷命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 467.28,
+      "end": 468.72,
+      "text": "好比有人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 468.72,
+      "end": 471.52,
+      "text": "不會自己斷掉自己的命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 471.52,
+      "end": 472.44,
+      "text": "這個比喻",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 472.44,
+      "end": 473.36,
+      "text": "我們知道什麼呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 473.36,
+      "end": 475.0,
+      "text": "事故當之又愛我者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 475.0,
+      "end": 475.92,
+      "text": "我與隨順",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 475.92,
+      "end": 477.16,
+      "text": "非隨順者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 477.16,
+      "end": 479.96,
+      "text": "變神增遠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 479.96,
+      "end": 481.68,
+      "text": "好像你把這個我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 481.68,
+      "end": 483.36,
+      "text": "像這個望見的這個我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 483.36,
+      "end": 484.48,
+      "text": "一抓住之後",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 484.48,
+      "end": 485.56,
+      "text": "對我這個好的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 485.56,
+      "end": 486.72,
+      "text": "我就隨順他",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 486.72,
+      "end": 487.72,
+      "text": "對我這不好的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 487.72,
+      "end": 489.8,
+      "text": "我就抵觸他",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 489.8,
+      "end": 490.96,
+      "text": "為正愛心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 490.96,
+      "end": 492.4,
+      "text": "仰無名故",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 492.4,
+      "end": 494.24,
+      "text": "因為你這個正愛的這個心愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 494.24,
+      "end": 496.16,
+      "text": "你更加自養你那個無名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 496.16,
+      "end": 497.92,
+      "text": "你陳佛是為什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 497.92,
+      "end": 499.12,
+      "text": "為什麼要成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 499.12,
+      "end": 500.36,
+      "text": "就為了除無名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 500.36,
+      "end": 501.96,
+      "text": "你這樣修的話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 501.96,
+      "end": 503.4,
+      "text": "你跟增長你的無名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 503.4,
+      "end": 504.52,
+      "text": "相序求到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 504.52,
+      "end": 505.96,
+      "text": "你還這樣去求",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 505.96,
+      "end": 506.8,
+      "text": "借個成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 506.8,
+      "end": 508.4,
+      "text": "你越來你的原原",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 508.4,
+      "end": 509.52,
+      "text": "求知欲生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 509.52,
+      "end": 511.4,
+      "text": "使知於緣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 511.4,
+      "end": 513.4,
+      "text": "這是否總的假版",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 513.4,
+      "end": 514.76,
+      "text": "那麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 514.76,
+      "end": 517.16,
+      "text": "有的朋友看到這你會說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 517.16,
+      "end": 518.12,
+      "text": "那我沒有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 518.12,
+      "end": 519.16,
+      "text": "我很偷徹",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 519.16,
+      "end": 521.04,
+      "text": "我沒有我人眾神守著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 521.04,
+      "end": 524.0,
+      "text": "我都知道他們是忘的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 524.0,
+      "end": 527.2,
+      "text": "那我們接著往下看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 527.2,
+      "end": 528.24,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 528.24,
+      "end": 531.36,
+      "text": "雲和我下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 531.36,
+      "end": 532.28,
+      "text": "什麼叫我下呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 532.28,
+      "end": 533.2,
+      "text": "告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 533.2,
+      "end": 534.6,
+      "text": "為祖眾神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 534.6,
+      "end": 538.4,
+      "text": "心所振著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 538.4,
+      "end": 542.84,
+      "text": "你在修的過程當中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 542.84,
+      "end": 544.8,
+      "text": "也還以為有一個所振",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 544.8,
+      "end": 546.4,
+      "text": "所振誰是能振的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 546.4,
+      "end": 549.24,
+      "text": "能振是我嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 549.24,
+      "end": 550.4,
+      "text": "好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 550.4,
+      "end": 552.68,
+      "text": "佛的性節有沒有一個所振的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 552.68,
+      "end": 554.96,
+      "text": "振到佛國",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 554.96,
+      "end": 556.12,
+      "text": "你修",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 556.12,
+      "end": 558.28,
+      "text": "修到喜路不動於心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 558.28,
+      "end": 560.0,
+      "text": "有沒有一個所振的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 560.0,
+      "end": 561.64,
+      "text": "所振是這個境界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 561.64,
+      "end": 563.2,
+      "text": "你心裡到底有沒有這個境界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 563.2,
+      "end": 565.92,
+      "text": "你一定有誰是能振",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 565.92,
+      "end": 567.04,
+      "text": "就是我嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 567.04,
+      "end": 570.28,
+      "text": "你沒有能拿來的所能夠振的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 570.28,
+      "end": 571.16,
+      "text": "那個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 571.16,
+      "end": 571.88,
+      "text": "那個東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 571.88,
+      "end": 573.76,
+      "text": "那就是我下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 573.76,
+      "end": 575.36,
+      "text": "這是粗前的我下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 575.36,
+      "end": 576.4,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 576.4,
+      "end": 578.52,
+      "text": "譬如有人擺害條世",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 578.52,
+      "end": 580.8,
+      "text": "呼吹我身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 580.8,
+      "end": 581.84,
+      "text": "他舉個例子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 581.84,
+      "end": 583.28,
+      "text": "說你為什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 583.28,
+      "end": 584.56,
+      "text": "沒有認識到那個東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 584.56,
+      "end": 585.04,
+      "text": "是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 585.04,
+      "end": 586.04,
+      "text": "那個就是我下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 586.04,
+      "end": 588.8,
+      "text": "就是你的無名根本的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 588.8,
+      "end": 589.6,
+      "text": "告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 589.6,
+      "end": 591.6,
+      "text": "好比有一個人身體非常舒服",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 591.6,
+      "end": 593.08,
+      "text": "身體非常舒服",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 593.08,
+      "end": 595.16,
+      "text": "他沒有想到我身體有多麼雷綴",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 595.16,
+      "end": 596.8,
+      "text": "是的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 596.8,
+      "end": 597.68,
+      "text": "老子說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 597.68,
+      "end": 599.68,
+      "text": "無知有大患在無有身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 599.68,
+      "end": 600.88,
+      "text": "幾乎無善",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 600.88,
+      "end": 601.88,
+      "text": "無有何患",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 601.88,
+      "end": 604.28,
+      "text": "我常常開玩笑講",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 604.28,
+      "end": 606.12,
+      "text": "我什麼時候體會這句話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 606.12,
+      "end": 606.88,
+      "text": "最深的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 606.88,
+      "end": 608.92,
+      "text": "無知有大患在無有身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 608.92,
+      "end": 610.12,
+      "text": "我身病的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 610.12,
+      "end": 611.48,
+      "text": "是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 611.48,
+      "end": 612.32,
+      "text": "我不身病的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 612.32,
+      "end": 615.32,
+      "text": "我身體幾耳目之餘",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 615.32,
+      "end": 617.92,
+      "text": "不管是一個人獨處",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 617.92,
+      "end": 619.12,
+      "text": "到高山上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 619.64,
+      "end": 621.08,
+      "text": "零峰效異",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 621.08,
+      "end": 624.44,
+      "text": "或者是去深色圈",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 624.44,
+      "end": 625.48,
+      "text": "也都很舒服",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 625.48,
+      "end": 626.88,
+      "text": "根本想不到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 628.08,
+      "end": 628.92,
+      "text": "對不對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 628.92,
+      "end": 629.68,
+      "text": "所以呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 629.68,
+      "end": 631.0,
+      "text": "百害條世",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 631.0,
+      "end": 632.28,
+      "text": "呼吹我身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 632.28,
+      "end": 634.92,
+      "text": "四之閒緩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 634.92,
+      "end": 636.32,
+      "text": "但是如果你有一天",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 636.32,
+      "end": 638.16,
+      "text": "涉養歸方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 638.16,
+      "end": 639.76,
+      "text": "威家正愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 639.76,
+      "end": 641.2,
+      "text": "即是有我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 641.2,
+      "end": 643.08,
+      "text": "那一天你照顧自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 643.08,
+      "end": 644.88,
+      "text": "不周到身病了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 644.88,
+      "end": 647.36,
+      "text": "這時候給你上藥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 647.36,
+      "end": 648.52,
+      "text": "給你吃藥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 648.64,
+      "end": 650.52,
+      "text": "然後你身體也很不舒服",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 650.52,
+      "end": 651.2,
+      "text": "即使有我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 651.2,
+      "end": 653.4,
+      "text": "你這時候知道有過我想了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 654.4,
+      "end": 656.6,
+      "text": "好比我們平常沒事的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 656.6,
+      "end": 657.6,
+      "text": "在休",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 657.6,
+      "end": 659.04,
+      "text": "我沒有我想",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 659.04,
+      "end": 661.64,
+      "text": "我這個非常平等",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 661.64,
+      "end": 662.04,
+      "text": "對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 662.04,
+      "end": 662.88,
+      "text": "沒錯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 662.88,
+      "end": 665.04,
+      "text": "那因為你四之閒緩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 665.04,
+      "end": 666.92,
+      "text": "因為百害條世",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 666.92,
+      "end": 669.48,
+      "text": "佔遇到一個事情來的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 669.48,
+      "end": 671.28,
+      "text": "你那個冷震",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 671.28,
+      "end": 673.24,
+      "text": "你那個所震的境界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 673.24,
+      "end": 674.56,
+      "text": "被打破的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 676.6,
+      "end": 678.2,
+      "text": "就很討厭",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 678.2,
+      "end": 680.0,
+      "text": "這個討厭是誰討厭",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 680.0,
+      "end": 681.2,
+      "text": "我像就出現了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 681.2,
+      "end": 682.2,
+      "text": "有我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 683.48,
+      "end": 684.88,
+      "text": "事故",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 684.88,
+      "end": 685.88,
+      "text": "佔取",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 685.88,
+      "end": 687.76,
+      "text": "防止我體",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 687.76,
+      "end": 690.2,
+      "text": "因為你有一個正的這種曲",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 690.2,
+      "end": 692.24,
+      "text": "這個曲子用得很好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 692.24,
+      "end": 694.4,
+      "text": "佛經的曲子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 694.4,
+      "end": 696.72,
+      "text": "你取就抓一個東西起來吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 696.72,
+      "end": 698.0,
+      "text": "因為你抓了這個東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 698.0,
+      "end": 699.72,
+      "text": "向外去找這個東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 699.72,
+      "end": 700.96,
+      "text": "一抓",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 700.96,
+      "end": 702.48,
+      "text": "我才出現",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 702.48,
+      "end": 703.32,
+      "text": "你才能看到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 703.32,
+      "end": 705.32,
+      "text": "在這個地方就看到那個窩汁",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 706.32,
+      "end": 708.12,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 708.12,
+      "end": 709.36,
+      "text": "其心來自",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 709.36,
+      "end": 710.36,
+      "text": "正於如來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 710.36,
+      "end": 711.48,
+      "text": "你哪怕",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 711.48,
+      "end": 714.16,
+      "text": "你能夠震到如來境界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 714.16,
+      "end": 717.16,
+      "text": "畢竟了之親近獵盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 717.16,
+      "end": 719.08,
+      "text": "能震到佛德了個獵盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 719.08,
+      "end": 720.16,
+      "text": "解釋我像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 720.16,
+      "end": 722.8,
+      "text": "你同同是無名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 722.8,
+      "end": 725.56,
+      "text": "大家都嘛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 725.56,
+      "end": 726.48,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 726.48,
+      "end": 728.0,
+      "text": "雲和人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 728.0,
+      "end": 729.0,
+      "text": "什麼叫人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 729.0,
+      "end": 730.32,
+      "text": "人像也是我像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 730.32,
+      "end": 732.6,
+      "text": "英國像而有人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 732.6,
+      "end": 733.88,
+      "text": "為豬種身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 733.88,
+      "end": 734.88,
+      "text": "心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 734.88,
+      "end": 738.08,
+      "text": "物震者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 738.08,
+      "end": 739.48,
+      "text": "什麼叫人像呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 739.48,
+      "end": 740.28,
+      "text": "在跟我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 740.28,
+      "end": 740.88,
+      "text": "就對立",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 740.88,
+      "end": 742.68,
+      "text": "因為有我才有人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 742.68,
+      "end": 744.12,
+      "text": "所以其實人像是什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 744.12,
+      "end": 745.88,
+      "text": "還是我像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 745.88,
+      "end": 747.84,
+      "text": "還是我像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 747.84,
+      "end": 749.48,
+      "text": "心物震者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 749.48,
+      "end": 751.32,
+      "text": "你以為我誤到了一個什麼東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 751.32,
+      "end": 752.8,
+      "text": "就這個誤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 752.8,
+      "end": 754.68,
+      "text": "就這個誤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 754.68,
+      "end": 756.6,
+      "text": "這個誤就是人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 756.6,
+      "end": 759.2,
+      "text": "去被我誤我誤到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 759.2,
+      "end": 760.88,
+      "text": "這個誤就人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 760.88,
+      "end": 763.4,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 763.4,
+      "end": 765.4,
+      "text": "物有我者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 765.4,
+      "end": 767.8,
+      "text": "不負任我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 767.8,
+      "end": 769.6,
+      "text": "這幾個我字",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 769.6,
+      "end": 771.96,
+      "text": "所誤非我物有如是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 771.96,
+      "end": 773.84,
+      "text": "這幾個我字",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 773.84,
+      "end": 775.16,
+      "text": "他不是一個意思",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 775.16,
+      "end": 776.48,
+      "text": "那意思不通",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 776.48,
+      "end": 779.76,
+      "text": "物有我者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 779.76,
+      "end": 781.36,
+      "text": "誤到了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 781.36,
+      "end": 783.76,
+      "text": "有一個我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 783.76,
+      "end": 786.88,
+      "text": "他覺得有一個親近的自我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 786.88,
+      "end": 788.32,
+      "text": "自心自信",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 788.32,
+      "end": 790.56,
+      "text": "如來列盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 790.56,
+      "end": 792.68,
+      "text": "如來的親近平等的這個境界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 792.68,
+      "end": 794.24,
+      "text": "這才是爭過",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 794.24,
+      "end": 796.6,
+      "text": "他誤到了這個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 796.6,
+      "end": 798.4,
+      "text": "你說他誤沒誤到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 798.4,
+      "end": 799.52,
+      "text": "他是誤到了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 799.52,
+      "end": 800.64,
+      "text": "誤到了這是什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 800.64,
+      "end": 801.52,
+      "text": "這個誤是什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 801.52,
+      "end": 802.6,
+      "text": "是人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 802.6,
+      "end": 803.44,
+      "text": "也是我像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 803.44,
+      "end": 803.76,
+      "text": "對不對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 803.76,
+      "end": 805.12,
+      "text": "還是誤命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 805.12,
+      "end": 807.12,
+      "text": "他以為他誤到了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 807.12,
+      "end": 808.92,
+      "text": "還有驅著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 808.92,
+      "end": 810.8,
+      "text": "如來的境界是沒有驅著的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 810.8,
+      "end": 812.0,
+      "text": "那他還有驅著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 812.0,
+      "end": 812.72,
+      "text": "不負任我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 812.72,
+      "end": 814.32,
+      "text": "他得到了這個境界之後",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 814.32,
+      "end": 816.68,
+      "text": "他當然知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 816.68,
+      "end": 818.64,
+      "text": "出錢的我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 818.64,
+      "end": 820.0,
+      "text": "我的色身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 820.0,
+      "end": 821.64,
+      "text": "我的思維",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 821.64,
+      "end": 823.84,
+      "text": "他都知道不是我的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 823.84,
+      "end": 824.28,
+      "text": "為什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 824.28,
+      "end": 825.64,
+      "text": "他有一個更高名的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 825.64,
+      "end": 827.16,
+      "text": "虛忘境界出現",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 827.16,
+      "end": 829.2,
+      "text": "他就不要這個粗的境界了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 829.2,
+      "end": 830.32,
+      "text": "這不是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 830.32,
+      "end": 832.56,
+      "text": "所誤非我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 832.56,
+      "end": 835.32,
+      "text": "但是我告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 835.32,
+      "end": 837.16,
+      "text": "你所誤到的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 837.16,
+      "end": 838.76,
+      "text": "親近不得了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 838.76,
+      "end": 840.2,
+      "text": "這樣的境界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 840.2,
+      "end": 842.12,
+      "text": "還不是那個真的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 842.12,
+      "end": 843.72,
+      "text": "不是那個真的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 843.72,
+      "end": 845.88,
+      "text": "誤意如是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 845.88,
+      "end": 847.56,
+      "text": "你冷誤的那個誤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 847.56,
+      "end": 848.72,
+      "text": "也一樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 848.72,
+      "end": 849.92,
+      "text": "統統都是誤命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 849.92,
+      "end": 850.92,
+      "text": "那不是真的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 850.92,
+      "end": 854.52,
+      "text": "你誤意超過一切戰者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 854.52,
+      "end": 855.76,
+      "text": "你哪怕誤我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 855.76,
+      "end": 858.68,
+      "text": "誤到了超過了一切",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 858.68,
+      "end": 860.48,
+      "text": "成就的人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 860.48,
+      "end": 862.48,
+      "text": "你這個誤這麼大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 862.48,
+      "end": 864.76,
+      "text": "這是極嚴之這麼大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 864.76,
+      "end": 865.72,
+      "text": "都是人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 865.72,
+      "end": 866.96,
+      "text": "還是誤命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 866.96,
+      "end": 870.08,
+      "text": "下男子齊興來自原物裂盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 870.08,
+      "end": 872.28,
+      "text": "只是我者告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 872.28,
+      "end": 874.92,
+      "text": "還是誤命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 874.92,
+      "end": 876.4,
+      "text": "心存少惡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 876.4,
+      "end": 878.08,
+      "text": "背彈陣裡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 878.08,
+      "end": 880.88,
+      "text": "皆名人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 880.88,
+      "end": 882.12,
+      "text": "背彈陣裡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 882.12,
+      "end": 883.4,
+      "text": "彈就是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 883.4,
+      "end": 884.36,
+      "text": "就是盡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 884.36,
+      "end": 887.8,
+      "text": "就是盡量的那個盡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 887.8,
+      "end": 890.4,
+      "text": "一切修正的道理",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 890.4,
+      "end": 891.92,
+      "text": "你統統都懂了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 891.92,
+      "end": 895.24,
+      "text": "背彈陣裡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 895.24,
+      "end": 896.84,
+      "text": "皆名人家",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 896.84,
+      "end": 898.0,
+      "text": "還是人家",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 898.0,
+      "end": 899.2,
+      "text": "還是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 899.2,
+      "end": 900.72,
+      "text": "還是誤命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 900.72,
+      "end": 903.04,
+      "text": "不能解脫",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 903.04,
+      "end": 906.68,
+      "text": "上男子雲和重生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 906.68,
+      "end": 908.08,
+      "text": "什麼叫重生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 908.08,
+      "end": 909.08,
+      "text": "為主重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 909.08,
+      "end": 911.8,
+      "text": "心自正物所不及者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 911.8,
+      "end": 913.24,
+      "text": "剛才前面講了人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 913.24,
+      "end": 915.16,
+      "text": "我像和人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 915.16,
+      "end": 917.08,
+      "text": "我和人以外的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 917.08,
+      "end": 918.52,
+      "text": "你覺得還有個東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 918.52,
+      "end": 919.56,
+      "text": "那所有的東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 919.56,
+      "end": 922.88,
+      "text": "統統都屬於叫重生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 922.88,
+      "end": 923.6,
+      "text": "上男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 923.6,
+      "end": 925.6,
+      "text": "譬如有人做如事業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 925.6,
+      "end": 927.0,
+      "text": "我是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 927.0,
+      "end": 928.36,
+      "text": "好比有一個人說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 928.36,
+      "end": 930.16,
+      "text": "我是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 930.16,
+      "end": 931.8,
+      "text": "則之比人說重生著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 931.8,
+      "end": 933.84,
+      "text": "我們聽到這個人說我是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 933.84,
+      "end": 935.44,
+      "text": "那就知道了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 935.44,
+      "end": 937.68,
+      "text": "他說的這個重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 937.68,
+      "end": 940.76,
+      "text": "不是他也不是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 940.76,
+      "end": 942.52,
+      "text": "為什麼說不是他呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 942.52,
+      "end": 943.84,
+      "text": "因為他說的是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 943.84,
+      "end": 945.04,
+      "text": "跟他有什麼關係呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 945.04,
+      "end": 946.36,
+      "text": "雖然他說我是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 946.36,
+      "end": 948.52,
+      "text": "但是他說的那個重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 948.52,
+      "end": 949.76,
+      "text": "不完全是他",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 949.76,
+      "end": 951.16,
+      "text": "他說他是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 951.16,
+      "end": 954.52,
+      "text": "不說他就是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 954.52,
+      "end": 955.6,
+      "text": "當然也不是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 955.6,
+      "end": 956.04,
+      "text": "為什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 956.04,
+      "end": 956.96,
+      "text": "他說的是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 956.96,
+      "end": 959.44,
+      "text": "跟我有什麼關係",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 959.44,
+      "end": 960.92,
+      "text": "那麼我們在休的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 960.92,
+      "end": 964.12,
+      "text": "我們講重生可憐命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 964.12,
+      "end": 966.84,
+      "text": "重生無名置身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 966.84,
+      "end": 968.6,
+      "text": "大家一聽",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 968.6,
+      "end": 969.44,
+      "text": "對重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 969.44,
+      "end": 970.24,
+      "text": "真可憐命",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 970.24,
+      "end": 971.72,
+      "text": "重生確實無名置身",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 971.72,
+      "end": 974.56,
+      "text": "根本就不會拉到自己身上想一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 974.56,
+      "end": 975.24,
+      "text": "為什麼呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 975.24,
+      "end": 976.92,
+      "text": "重生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 976.92,
+      "end": 977.48,
+      "text": "不是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 977.48,
+      "end": 978.76,
+      "text": "也不是人下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 978.76,
+      "end": 979.72,
+      "text": "那個重生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 979.72,
+      "end": 981.0,
+      "text": "重生下是什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 981.0,
+      "end": 982.12,
+      "text": "還是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 982.12,
+      "end": 983.64,
+      "text": "你沒有我拉來的人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 983.64,
+      "end": 985.32,
+      "text": "沒有我人拉來的重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 985.32,
+      "end": 989.16,
+      "text": "還是我像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 989.16,
+      "end": 990.68,
+      "text": "所以假",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 990.68,
+      "end": 992.52,
+      "text": "則之必然說重生者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 992.52,
+      "end": 993.44,
+      "text": "非我非比",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 993.44,
+      "end": 994.24,
+      "text": "雲何非我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 994.24,
+      "end": 995.2,
+      "text": "我是重生則",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 995.2,
+      "end": 995.8,
+      "text": "非是我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 995.8,
+      "end": 996.56,
+      "text": "雲何非比",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 996.56,
+      "end": 997.36,
+      "text": "我是重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 997.36,
+      "end": 998.48,
+      "text": "非比我故",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 998.48,
+      "end": 999.48,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 999.48,
+      "end": 1000.68,
+      "text": "但主重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1000.68,
+      "end": 1002.64,
+      "text": "兩陣兩物",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1002.64,
+      "end": 1003.84,
+      "text": "皆為我人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1003.84,
+      "end": 1005.04,
+      "text": "而我人下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1005.04,
+      "end": 1006.36,
+      "text": "所不及者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1006.36,
+      "end": 1008.52,
+      "text": "存有所謂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1008.52,
+      "end": 1009.2,
+      "text": "名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1009.2,
+      "end": 1012.76,
+      "text": "重生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1012.76,
+      "end": 1013.56,
+      "text": "一切中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1013.56,
+      "end": 1015.76,
+      "text": "一切理所認為的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1015.76,
+      "end": 1017.32,
+      "text": "有一個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1017.32,
+      "end": 1018.08,
+      "text": "震盪的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1018.08,
+      "end": 1019.88,
+      "text": "誤盪的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1019.88,
+      "end": 1022.2,
+      "text": "我像和人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1022.2,
+      "end": 1023.72,
+      "text": "都不在這個範圍類的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1023.72,
+      "end": 1026.32,
+      "text": "都不在我像和人像的範圍類的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1026.32,
+      "end": 1027.04,
+      "text": "那個東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1027.04,
+      "end": 1028.44,
+      "text": "外面的那個東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1028.44,
+      "end": 1030.64,
+      "text": "那就重生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1030.64,
+      "end": 1031.8,
+      "text": "你以為重生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1031.8,
+      "end": 1033.64,
+      "text": "還有一個什麼所振",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1033.64,
+      "end": 1035.88,
+      "text": "比如說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1035.88,
+      "end": 1038.76,
+      "text": "我們家",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1038.76,
+      "end": 1040.52,
+      "text": "所有沒有所振",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1040.52,
+      "end": 1042.2,
+      "text": "住大部才有沒有所振",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1042.2,
+      "end": 1043.64,
+      "text": "當然有所振",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1043.64,
+      "end": 1044.44,
+      "text": "告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1044.44,
+      "end": 1045.48,
+      "text": "存有所謂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1045.48,
+      "end": 1046.68,
+      "text": "你以為他們了的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1046.72,
+      "end": 1047.56,
+      "text": "他們成就了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1047.56,
+      "end": 1048.92,
+      "text": "他們有所振",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1048.92,
+      "end": 1050.28,
+      "text": "名種生下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1050.28,
+      "end": 1053.8,
+      "text": "還是你那個我像在",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1053.8,
+      "end": 1055.96,
+      "text": "善男子雲何受命下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1055.96,
+      "end": 1057.84,
+      "text": "什麼叫受責相呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1057.84,
+      "end": 1058.72,
+      "text": "為主重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1058.72,
+      "end": 1060.44,
+      "text": "心照親近",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1060.44,
+      "end": 1061.88,
+      "text": "角所聊者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1061.88,
+      "end": 1063.6,
+      "text": "一切業制",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1063.6,
+      "end": 1065.04,
+      "text": "所不自介",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1065.04,
+      "end": 1067.92,
+      "text": "由如命根",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1067.92,
+      "end": 1069.68,
+      "text": "什麼叫重生相呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1069.68,
+      "end": 1071.56,
+      "text": "就是一切重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1071.56,
+      "end": 1072.72,
+      "text": "他們去修",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1072.72,
+      "end": 1073.84,
+      "text": "他們覺得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1073.84,
+      "end": 1076.04,
+      "text": "有一個親近覺",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1076.08,
+      "end": 1077.88,
+      "text": "了之了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1077.88,
+      "end": 1079.88,
+      "text": "一切世界的根本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1079.88,
+      "end": 1082.12,
+      "text": "就在這個原決的自信上面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1082.12,
+      "end": 1083.12,
+      "text": "了之了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1083.12,
+      "end": 1084.16,
+      "text": "懂了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1084.16,
+      "end": 1085.32,
+      "text": "一切業制",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1085.32,
+      "end": 1087.96,
+      "text": "所不自信",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1087.96,
+      "end": 1090.6,
+      "text": "可告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1090.6,
+      "end": 1092.72,
+      "text": "你一切的智慧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1092.72,
+      "end": 1094.24,
+      "text": "都不會知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1094.24,
+      "end": 1095.12,
+      "text": "什麼呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1095.12,
+      "end": 1096.52,
+      "text": "就你這個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1096.52,
+      "end": 1098.4,
+      "text": "以為自己知道了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1098.4,
+      "end": 1099.88,
+      "text": "這個以為我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1099.88,
+      "end": 1101.44,
+      "text": "因為你是你知道嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1101.44,
+      "end": 1103.96,
+      "text": "這個東西好像命根一樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1104.0,
+      "end": 1108.52,
+      "text": "由如命根好像你的命根一樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1108.52,
+      "end": 1109.6,
+      "text": "現在跟你講",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1109.6,
+      "end": 1111.72,
+      "text": "就不是好像你的命根一樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1111.72,
+      "end": 1113.8,
+      "text": "這個東西就是你的命根",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1113.8,
+      "end": 1117.0,
+      "text": "就是你這個生命的根",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1117.0,
+      "end": 1118.28,
+      "text": "一切重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1118.28,
+      "end": 1119.88,
+      "text": "我們求",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1119.88,
+      "end": 1121.92,
+      "text": "剛出使求休息",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1121.92,
+      "end": 1124.4,
+      "text": "實際上為什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1124.4,
+      "end": 1126.56,
+      "text": "大家看過稀優劑嘛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1126.56,
+      "end": 1127.68,
+      "text": "稀優劑",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1127.68,
+      "end": 1129.92,
+      "text": "最後",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1129.92,
+      "end": 1132.08,
+      "text": "那個老遠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1132.08,
+      "end": 1134.52,
+      "text": "就叫唐森去稀田起金的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1134.52,
+      "end": 1136.76,
+      "text": "把它問壽屬對不對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1136.76,
+      "end": 1138.68,
+      "text": "大師依賴了最後一賴",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1138.68,
+      "end": 1141.16,
+      "text": "因為唐森沒有問了一個壽屬",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1141.16,
+      "end": 1143.36,
+      "text": "那老遠馬上就急了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1143.36,
+      "end": 1144.84,
+      "text": "把唐森他們就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1144.84,
+      "end": 1145.36,
+      "text": "就搞了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1145.36,
+      "end": 1147.56,
+      "text": "就碰到水裡面去了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1147.56,
+      "end": 1150.52,
+      "text": "大家肯定都看過這個故事了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1150.52,
+      "end": 1151.76,
+      "text": "這表示什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1151.76,
+      "end": 1153.4,
+      "text": "稀優劑是一本真正講",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1153.4,
+      "end": 1155.12,
+      "text": "秀到的屬",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1155.12,
+      "end": 1155.68,
+      "text": "告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1155.68,
+      "end": 1156.76,
+      "text": "人的最後一步",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1156.76,
+      "end": 1158.04,
+      "text": "這個命根",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1158.04,
+      "end": 1158.8,
+      "text": "重生相",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1158.8,
+      "end": 1159.88,
+      "text": "而壽命相",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1159.88,
+      "end": 1161.2,
+      "text": "永遠出不掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1161.32,
+      "end": 1163.24,
+      "text": "永遠想多活長一點",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1163.24,
+      "end": 1165.56,
+      "text": "霸持這個命根",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1165.56,
+      "end": 1167.08,
+      "text": "這個命根是怎麼來的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1167.08,
+      "end": 1168.84,
+      "text": "還是我像嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1168.84,
+      "end": 1169.92,
+      "text": "如果你都沒有我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1169.92,
+      "end": 1172.56,
+      "text": "來拿來壽命相",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1172.56,
+      "end": 1173.76,
+      "text": "那大家在這個地方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1173.76,
+      "end": 1176.04,
+      "text": "就能自己看厭一下自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1176.04,
+      "end": 1176.64,
+      "text": "控制這樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1176.64,
+      "end": 1178.76,
+      "text": "招文道稀死可以",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1178.76,
+      "end": 1180.92,
+      "text": "這是真正沒有壽命相",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1180.92,
+      "end": 1183.56,
+      "text": "你現在讓你招文捏盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1183.56,
+      "end": 1185.2,
+      "text": "你叫你稀死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1185.2,
+      "end": 1186.84,
+      "text": "敢不敢去死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1186.84,
+      "end": 1188.64,
+      "text": "你肯定做不到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1188.64,
+      "end": 1191.04,
+      "text": "什麼緣故的壽命相",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1191.72,
+      "end": 1192.92,
+      "text": "當然我不是說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1192.92,
+      "end": 1194.04,
+      "text": "大家真的誤會了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1194.04,
+      "end": 1197.64,
+      "text": "馬上就要什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1197.64,
+      "end": 1200.44,
+      "text": "也肯定是不對的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1200.44,
+      "end": 1201.48,
+      "text": "但是在那個時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1201.48,
+      "end": 1203.4,
+      "text": "你就沒有這個掛愛了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1203.4,
+      "end": 1205.12,
+      "text": "他不擋著你了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1205.12,
+      "end": 1207.56,
+      "text": "這就處掉壽命相",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1207.56,
+      "end": 1209.76,
+      "text": "下單子若心照見",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1209.76,
+      "end": 1213.28,
+      "text": "一切絕者皆為成購",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1213.28,
+      "end": 1214.88,
+      "text": "哪怕你的心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1214.88,
+      "end": 1218.32,
+      "text": "照到了一切絕物",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1218.32,
+      "end": 1219.28,
+      "text": "能夠照見",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1219.28,
+      "end": 1220.24,
+      "text": "能夠凍見到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1220.24,
+      "end": 1220.96,
+      "text": "一切絕物",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1221.0,
+      "end": 1222.44,
+      "text": "皆為成購",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1222.44,
+      "end": 1224.8,
+      "text": "你知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1224.8,
+      "end": 1227.04,
+      "text": "那些東西都是成購了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1227.04,
+      "end": 1229.88,
+      "text": "絕所絕者不離成購",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1229.88,
+      "end": 1231.4,
+      "text": "你那個男絕和所絕",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1231.4,
+      "end": 1233.4,
+      "text": "所絕是那個一切絕",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1233.4,
+      "end": 1237.44,
+      "text": "男絕的還是成購不離成購",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1237.44,
+      "end": 1239.08,
+      "text": "如湯消病",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1239.08,
+      "end": 1239.96,
+      "text": "好比呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1239.96,
+      "end": 1243.84,
+      "text": "用開水焦在冰上面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1243.84,
+      "end": 1245.52,
+      "text": "那冰就變成水了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1245.52,
+      "end": 1246.64,
+      "text": "無邊有冰",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1246.64,
+      "end": 1247.84,
+      "text": "只冰焦者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1247.84,
+      "end": 1250.24,
+      "text": "你開水焦在冰上面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1250.24,
+      "end": 1251.68,
+      "text": "冰變成什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1251.68,
+      "end": 1253.88,
+      "text": "冰還是變成水",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1253.88,
+      "end": 1255.32,
+      "text": "對不對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1255.32,
+      "end": 1256.76,
+      "text": "你用來焦的是什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1256.76,
+      "end": 1258.32,
+      "text": "也是水",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1258.32,
+      "end": 1259.4,
+      "text": "你以為輕輕了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1259.4,
+      "end": 1260.52,
+      "text": "以為空掉了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1260.52,
+      "end": 1262.4,
+      "text": "以為什麼都沒有了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1262.4,
+      "end": 1263.48,
+      "text": "還是有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1263.48,
+      "end": 1265.92,
+      "text": "只不過他從冰變成了水而已",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1265.92,
+      "end": 1268.44,
+      "text": "還是再來一個地方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1268.44,
+      "end": 1270.24,
+      "text": "那麼你在這個地方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1270.24,
+      "end": 1271.72,
+      "text": "再起一個念頭",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1271.72,
+      "end": 1272.08,
+      "text": "你看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1272.08,
+      "end": 1273.88,
+      "text": "讓我這個絕不能丟掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1273.88,
+      "end": 1276.44,
+      "text": "我這個圓絕這個東西不能丟掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1276.44,
+      "end": 1279.8,
+      "text": "你把那個水再製作住",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1279.8,
+      "end": 1280.96,
+      "text": "還是水",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1280.96,
+      "end": 1282.52,
+      "text": "還是無名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1282.52,
+      "end": 1284.32,
+      "text": "你只說他幹什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1284.32,
+      "end": 1287.08,
+      "text": "存我覺得我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1287.08,
+      "end": 1288.6,
+      "text": "一副如實",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1288.6,
+      "end": 1290.36,
+      "text": "也是這樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1290.36,
+      "end": 1293.12,
+      "text": "善難自莫失重生不了思想",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1293.12,
+      "end": 1294.32,
+      "text": "因為莫失的重生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1294.32,
+      "end": 1296.2,
+      "text": "不能夠了解這思想",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1296.2,
+      "end": 1297.2,
+      "text": "不能夠自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1297.2,
+      "end": 1298.96,
+      "text": "我現在說了不是就了解了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1298.96,
+      "end": 1300.68,
+      "text": "大家真的反覆去探驗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1300.68,
+      "end": 1303.76,
+      "text": "尤其是修行了長時間的人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1303.76,
+      "end": 1307.0,
+      "text": "一定要回過頭來自己去探驗自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1307.0,
+      "end": 1307.96,
+      "text": "這個地方不了掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1307.96,
+      "end": 1310.88,
+      "text": "你還想著成就嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1310.88,
+      "end": 1313.84,
+      "text": "最近多節不是一連兩連",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1313.84,
+      "end": 1315.96,
+      "text": "寄生掉多節",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1315.96,
+      "end": 1317.32,
+      "text": "辛苦修到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1317.32,
+      "end": 1318.56,
+      "text": "擔名有為",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1318.56,
+      "end": 1320.32,
+      "text": "還是有違法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1320.32,
+      "end": 1321.56,
+      "text": "總不能承擔一切",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1321.56,
+      "end": 1323.36,
+      "text": "甚過是顧名為",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1323.36,
+      "end": 1325.48,
+      "text": "振法莫失",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1325.48,
+      "end": 1328.04,
+      "text": "所以這才叫莫法是代價",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1328.04,
+      "end": 1328.92,
+      "text": "何以顧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1328.92,
+      "end": 1332.08,
+      "text": "你認一切我為立盤顧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1332.08,
+      "end": 1334.36,
+      "text": "你把那些無名的那些我向",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1334.36,
+      "end": 1335.6,
+      "text": "人向重生向",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1335.6,
+      "end": 1337.04,
+      "text": "手著向這四個我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1337.04,
+      "end": 1338.44,
+      "text": "一切我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1338.44,
+      "end": 1340.08,
+      "text": "以為那個是立盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1340.08,
+      "end": 1342.04,
+      "text": "有戰有誤名成就顧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1342.04,
+      "end": 1344.88,
+      "text": "你以為有戰有誤才叫成就嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1344.88,
+      "end": 1346.88,
+      "text": "譬如有人認賊為子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1346.88,
+      "end": 1347.88,
+      "text": "其家財保",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1347.88,
+      "end": 1348.56,
+      "text": "重不成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1348.56,
+      "end": 1350.84,
+      "text": "你把這個東西認成是成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1350.84,
+      "end": 1352.96,
+      "text": "你好像認賊為子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1352.96,
+      "end": 1354.2,
+      "text": "你家你怎麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1354.2,
+      "end": 1355.32,
+      "text": "怎麼聚得了才能",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1355.32,
+      "end": 1356.76,
+      "text": "你這邊存了錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1356.76,
+      "end": 1357.52,
+      "text": "你兒子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1357.52,
+      "end": 1358.88,
+      "text": "你那個賊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1358.88,
+      "end": 1362.08,
+      "text": "這假兒子就把他提走了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1362.08,
+      "end": 1363.04,
+      "text": "何以顧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1363.04,
+      "end": 1364.8,
+      "text": "有愛我這",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1364.8,
+      "end": 1369.0,
+      "text": "有我愛這個意愛立盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1369.0,
+      "end": 1370.4,
+      "text": "因為有我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1370.4,
+      "end": 1372.48,
+      "text": "所以你愛我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1372.48,
+      "end": 1373.4,
+      "text": "那麼你愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1373.4,
+      "end": 1374.44,
+      "text": "愛這個我向的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1374.44,
+      "end": 1375.4,
+      "text": "你愛這個立盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1375.4,
+      "end": 1377.64,
+      "text": "因為你覺得立盤是好東西吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1377.64,
+      "end": 1381.0,
+      "text": "服我愛更為立盤向",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1381.0,
+      "end": 1383.64,
+      "text": "你以為",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1383.64,
+      "end": 1385.64,
+      "text": "服了我這個我愛的這個根",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1385.64,
+      "end": 1386.88,
+      "text": "就是立盤了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1386.88,
+      "end": 1391.12,
+      "text": "有增握這一增生死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1391.12,
+      "end": 1393.32,
+      "text": "因為有愛就有增",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1393.32,
+      "end": 1395.44,
+      "text": "你愛立盤就增生死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1395.44,
+      "end": 1396.52,
+      "text": "不知愛著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1396.52,
+      "end": 1398.88,
+      "text": "震生死孤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1398.88,
+      "end": 1401.08,
+      "text": "你不知道你那個愛立盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1401.08,
+      "end": 1402.32,
+      "text": "愛在",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1402.32,
+      "end": 1403.32,
+      "text": "在震生死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1403.32,
+      "end": 1405.52,
+      "text": "那個愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1405.52,
+      "end": 1410.12,
+      "text": "那個才是真正的生死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1410.12,
+      "end": 1411.6,
+      "text": "別增生死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1411.6,
+      "end": 1413.32,
+      "text": "明不解脫",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1413.32,
+      "end": 1414.68,
+      "text": "你說這生死流轉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1414.68,
+      "end": 1416.48,
+      "text": "真不好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1416.48,
+      "end": 1417.72,
+      "text": "我休息",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1417.72,
+      "end": 1418.84,
+      "text": "大家休息為甚麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1418.84,
+      "end": 1420.12,
+      "text": "療症脫死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1420.12,
+      "end": 1421.76,
+      "text": "除六道輪灰",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1421.76,
+      "end": 1423.12,
+      "text": "告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1423.12,
+      "end": 1424.8,
+      "text": "你那個愛立盤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1424.8,
+      "end": 1425.8,
+      "text": "業務",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1425.8,
+      "end": 1426.48,
+      "text": "生死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1426.48,
+      "end": 1429.96,
+      "text": "那個東西才是真正的生死",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1429.96,
+      "end": 1432.84,
+      "text": "雲何當之法不解脫",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1432.84,
+      "end": 1434.48,
+      "text": "善難子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1434.48,
+      "end": 1435.64,
+      "text": "比莫是眾生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1435.64,
+      "end": 1436.56,
+      "text": "習普地者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1436.56,
+      "end": 1438.6,
+      "text": "一己危陣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1438.6,
+      "end": 1439.96,
+      "text": "為子親近",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1439.96,
+      "end": 1441.56,
+      "text": "有為冷靜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1441.56,
+      "end": 1443.64,
+      "text": "我想跟本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1443.64,
+      "end": 1444.52,
+      "text": "你用自己的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1444.52,
+      "end": 1447.64,
+      "text": "那一點小小的陣界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1447.64,
+      "end": 1449.08,
+      "text": "有的人真的有所正",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1449.08,
+      "end": 1449.84,
+      "text": "不能說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1449.84,
+      "end": 1451.08,
+      "text": "不能說這個時代",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1451.08,
+      "end": 1453.52,
+      "text": "這天下無英雄又的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1453.52,
+      "end": 1454.32,
+      "text": "真的有所正",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1454.32,
+      "end": 1455.32,
+      "text": "而且很辛苦",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1455.32,
+      "end": 1457.4,
+      "text": "確實有所正",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1457.4,
+      "end": 1458.72,
+      "text": "就我所遇見",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1458.72,
+      "end": 1461.24,
+      "text": "就很多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1461.24,
+      "end": 1463.0,
+      "text": "但是他有所正的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1463.0,
+      "end": 1464.8,
+      "text": "以為這個是真正的自行",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1464.8,
+      "end": 1466.16,
+      "text": "親近了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1466.16,
+      "end": 1469.12,
+      "text": "還不能盡我想跟本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1469.12,
+      "end": 1470.24,
+      "text": "若富有人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1470.24,
+      "end": 1471.28,
+      "text": "讚嘆比法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1471.28,
+      "end": 1472.96,
+      "text": "寂寞歡喜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1472.96,
+      "end": 1473.96,
+      "text": "寂寞歡喜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1473.96,
+      "end": 1474.76,
+      "text": "便於基督",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1474.76,
+      "end": 1477.16,
+      "text": "要有人讚嘆他",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1477.16,
+      "end": 1478.12,
+      "text": "老師",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1478.12,
+      "end": 1480.48,
+      "text": "你這個講得太好了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1480.48,
+      "end": 1482.28,
+      "text": "你這個真好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1482.28,
+      "end": 1484.08,
+      "text": "我要跟你學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1484.08,
+      "end": 1486.48,
+      "text": "或者有人讚嘆的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1486.48,
+      "end": 1488.68,
+      "text": "但是他沒說跟你學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1488.68,
+      "end": 1490.72,
+      "text": "我的心裡面已經想到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1490.72,
+      "end": 1492.12,
+      "text": "我要去度他",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1492.12,
+      "end": 1492.72,
+      "text": "他呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1492.72,
+      "end": 1493.72,
+      "text": "見弟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1493.72,
+      "end": 1495.2,
+      "text": "他他很好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1495.2,
+      "end": 1496.2,
+      "text": "就見弟",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1496.2,
+      "end": 1497.2,
+      "text": "或者這樣休息",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1497.2,
+      "end": 1498.16,
+      "text": "還沒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1498.16,
+      "end": 1499.2,
+      "text": "還沒走到正路",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1499.2,
+      "end": 1500.2,
+      "text": "我要來幫他一把",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1500.2,
+      "end": 1501.36,
+      "text": "馬上這個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1501.36,
+      "end": 1504.04,
+      "text": "後悔人士的心就出來了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1504.04,
+      "end": 1505.68,
+      "text": "便於基督",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1505.68,
+      "end": 1506.96,
+      "text": "而就是有人若富",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1506.96,
+      "end": 1508.4,
+      "text": "肺瘋比所得者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1508.4,
+      "end": 1510.4,
+      "text": "變身稱恨",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1510.4,
+      "end": 1512.8,
+      "text": "要有人肺瘋他",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1512.8,
+      "end": 1514.64,
+      "text": "所謂肺瘋就見罵他",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1514.64,
+      "end": 1516.24,
+      "text": "說你這個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1516.24,
+      "end": 1517.16,
+      "text": "不對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1517.16,
+      "end": 1519.36,
+      "text": "你這個還沒見到呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1519.36,
+      "end": 1521.16,
+      "text": "你這個物的不對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1521.16,
+      "end": 1523.16,
+      "text": "你這個修打不再贈作上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1523.16,
+      "end": 1524.32,
+      "text": "一聽這個話呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1524.32,
+      "end": 1525.48,
+      "text": "馬上生成恨",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1525.48,
+      "end": 1526.96,
+      "text": "因為他愛他的一個法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1526.96,
+      "end": 1528.32,
+      "text": "馬上就生成恨",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1528.32,
+      "end": 1529.92,
+      "text": "則之我向",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1529.92,
+      "end": 1531.32,
+      "text": "艱固之恥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1531.32,
+      "end": 1533.12,
+      "text": "潛伏葬實",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1533.12,
+      "end": 1534.4,
+      "text": "葬實就阿雷也實",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1534.4,
+      "end": 1535.28,
+      "text": "就是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1535.28,
+      "end": 1536.24,
+      "text": "一切種子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1536.24,
+      "end": 1538.92,
+      "text": "一切時間的種子的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1538.92,
+      "end": 1540.0,
+      "text": "寒藏的地方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1540.0,
+      "end": 1541.32,
+      "text": "就在那個東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1541.32,
+      "end": 1542.68,
+      "text": "這個阿雷壓實",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1542.68,
+      "end": 1544.24,
+      "text": "這講到為時又很複雜了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1544.24,
+      "end": 1545.36,
+      "text": "我們以後再說了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1545.36,
+      "end": 1546.64,
+      "text": "大家可以理解",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1546.64,
+      "end": 1548.88,
+      "text": "就是潛伏在那個心裡面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1548.88,
+      "end": 1549.68,
+      "text": "那個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1549.68,
+      "end": 1552.28,
+      "text": "身子流轉的那個東西裡面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1552.28,
+      "end": 1554.04,
+      "text": "遊戲珠根",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1554.04,
+      "end": 1554.84,
+      "text": "但不簡短",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1554.84,
+      "end": 1556.16,
+      "text": "從來沒斷過",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1556.16,
+      "end": 1557.32,
+      "text": "告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1557.32,
+      "end": 1558.88,
+      "text": "也還是我想見過",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1558.88,
+      "end": 1560.0,
+      "text": "大家自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1560.0,
+      "end": 1562.48,
+      "text": "想一想自己平常",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1562.48,
+      "end": 1565.12,
+      "text": "是不是我想見過之恥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1565.12,
+      "end": 1566.08,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1566.08,
+      "end": 1567.24,
+      "text": "必修道者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1567.24,
+      "end": 1569.0,
+      "text": "不出我下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1569.0,
+      "end": 1571.04,
+      "text": "事故不能入情境局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1571.04,
+      "end": 1572.6,
+      "text": "永遠進不到裡面去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1572.6,
+      "end": 1577.52,
+      "text": "永永在汙名當中抓",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1577.52,
+      "end": 1579.44,
+      "text": "善男子弱之我空",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1579.44,
+      "end": 1580.92,
+      "text": "你要是內務啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1580.92,
+      "end": 1583.28,
+      "text": "真的空掉了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1583.28,
+      "end": 1585.16,
+      "text": "你要是真的把我先空掉了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1585.16,
+      "end": 1586.72,
+      "text": "無悔握著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1586.72,
+      "end": 1589.6,
+      "text": "世界上所有人都會幫你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1589.6,
+      "end": 1590.56,
+      "text": "你都不會知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1590.56,
+      "end": 1591.8,
+      "text": "真的有人會幫你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1591.8,
+      "end": 1593.64,
+      "text": "你心是空的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1593.64,
+      "end": 1594.76,
+      "text": "有我說法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1594.76,
+      "end": 1595.64,
+      "text": "你還以為",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1595.68,
+      "end": 1597.28,
+      "text": "有我再說法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1597.28,
+      "end": 1599.36,
+      "text": "我為斷故",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1599.36,
+      "end": 1600.68,
+      "text": "沒有斷掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1600.68,
+      "end": 1601.68,
+      "text": "眾神首名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1601.68,
+      "end": 1603.08,
+      "text": "一副如始",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1603.08,
+      "end": 1603.8,
+      "text": "眾神像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1603.8,
+      "end": 1604.4,
+      "text": "人像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1604.4,
+      "end": 1605.04,
+      "text": "首名像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1605.04,
+      "end": 1606.32,
+      "text": "都是長",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1606.32,
+      "end": 1607.24,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1607.24,
+      "end": 1608.28,
+      "text": "墨世眾神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1608.28,
+      "end": 1610.16,
+      "text": "說病違法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1610.16,
+      "end": 1611.28,
+      "text": "你把那個污名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1611.28,
+      "end": 1614.04,
+      "text": "把他認成是真正的大法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1614.04,
+      "end": 1617.2,
+      "text": "是故名為克聯名者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1617.2,
+      "end": 1618.08,
+      "text": "所以眾神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1618.08,
+      "end": 1619.8,
+      "text": "克聯名就在這裡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1619.8,
+      "end": 1622.04,
+      "text": "所以情境境",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1622.04,
+      "end": 1623.52,
+      "text": "你哪怕再用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1623.52,
+      "end": 1625.92,
+      "text": "經境地再去修",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1625.92,
+      "end": 1629.72,
+      "text": "藏意逐病",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1629.72,
+      "end": 1631.48,
+      "text": "吃苦不能如情境絕",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1631.48,
+      "end": 1634.16,
+      "text": "你越增淨你這個病",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1634.16,
+      "end": 1636.68,
+      "text": "因為你以為這病是法吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1636.68,
+      "end": 1637.6,
+      "text": "善男子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1637.6,
+      "end": 1638.6,
+      "text": "墨世眾神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1638.6,
+      "end": 1639.88,
+      "text": "不了四下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1639.88,
+      "end": 1642.12,
+      "text": "以如來解及所行",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1642.12,
+      "end": 1643.8,
+      "text": "庫為自修行",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1643.8,
+      "end": 1644.64,
+      "text": "種不成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1644.64,
+      "end": 1645.8,
+      "text": "你不用這個見解",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1645.8,
+      "end": 1647.88,
+      "text": "我的決定的這個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1647.88,
+      "end": 1649.32,
+      "text": "無上的見解",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1649.32,
+      "end": 1651.6,
+      "text": "不把不真正的見到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1651.6,
+      "end": 1653.84,
+      "text": "如來的解",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1653.84,
+      "end": 1656.56,
+      "text": "這個見地",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1656.56,
+      "end": 1658.96,
+      "text": "你不了解這個四下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1658.96,
+      "end": 1661.52,
+      "text": "因為有我向的告你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1661.52,
+      "end": 1662.48,
+      "text": "你這樣去修",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1662.48,
+      "end": 1663.36,
+      "text": "種不成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1663.36,
+      "end": 1664.96,
+      "text": "你永遠不得成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1664.96,
+      "end": 1666.6,
+      "text": "或有眾神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1666.6,
+      "end": 1668.16,
+      "text": "為得為得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1668.16,
+      "end": 1669.08,
+      "text": "為正",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1669.08,
+      "end": 1672.2,
+      "text": "為正",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1672.2,
+      "end": 1673.64,
+      "text": "見善進者",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1673.64,
+      "end": 1675.16,
+      "text": "興神既度",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1675.16,
+      "end": 1677.92,
+      "text": "由比眾神為斷國愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1677.92,
+      "end": 1680.08,
+      "text": "是故不能如情境絕",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1680.08,
+      "end": 1681.56,
+      "text": "還有一些眾神啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1681.84,
+      "end": 1684.48,
+      "text": "更好玩了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1684.48,
+      "end": 1686.28,
+      "text": "沒有得到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1686.28,
+      "end": 1688.32,
+      "text": "他說自己得到了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1688.32,
+      "end": 1689.96,
+      "text": "騙自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1689.96,
+      "end": 1691.16,
+      "text": "沒有正道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1691.16,
+      "end": 1692.72,
+      "text": "說自己正道了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1692.72,
+      "end": 1694.36,
+      "text": "騙自己",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1694.36,
+      "end": 1695.72,
+      "text": "然後呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1695.72,
+      "end": 1698.28,
+      "text": "再看到別人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1698.28,
+      "end": 1699.24,
+      "text": "修得不錯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1699.24,
+      "end": 1700.96,
+      "text": "那兄弟馬上生既度了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1700.96,
+      "end": 1702.84,
+      "text": "為什麼是他生既度之後呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1702.84,
+      "end": 1704.36,
+      "text": "他更加為得為得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1704.36,
+      "end": 1705.56,
+      "text": "為正為正",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1705.56,
+      "end": 1706.4,
+      "text": "他說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1706.4,
+      "end": 1707.76,
+      "text": "其實我也得到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1707.76,
+      "end": 1709.6,
+      "text": "我比他還是好一點吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1709.6,
+      "end": 1711.36,
+      "text": "由比眾神為斷國愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1711.36,
+      "end": 1713.88,
+      "text": "沒有斷掉這個我愛啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1713.88,
+      "end": 1715.8,
+      "text": "是故不能如情境絕",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1715.8,
+      "end": 1718.04,
+      "text": "那怎麼樣斷掉國愛呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1718.04,
+      "end": 1720.76,
+      "text": "哪有什麼經濟與不經濟呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1720.76,
+      "end": 1721.92,
+      "text": "通體平等吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1721.92,
+      "end": 1723.96,
+      "text": "你敢不敢這樣想",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1726.76,
+      "end": 1729.32,
+      "text": "那麼你說通體平等",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1729.32,
+      "end": 1731.64,
+      "text": "那我的這個翻牢還是解脫不了了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1731.64,
+      "end": 1733.64,
+      "text": "你還是不懂通體平等",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1733.64,
+      "end": 1735.8,
+      "text": "還是沒有斷掉這個我人眾神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1735.8,
+      "end": 1737.96,
+      "text": "手上下的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1737.96,
+      "end": 1740.2,
+      "text": "這個地方好好用功",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1740.2,
+      "end": 1741.48,
+      "text": "山南字",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1741.48,
+      "end": 1745.32,
+      "text": "墨石眾神希望成道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1745.32,
+      "end": 1748.28,
+      "text": "無令求物為意多文",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1748.28,
+      "end": 1749.6,
+      "text": "增長我借",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1749.6,
+      "end": 1752.56,
+      "text": "告訴你墨石眾神最可悲哀的地方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1752.56,
+      "end": 1754.56,
+      "text": "就是他們都想成道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1759.76,
+      "end": 1761.56,
+      "text": "但是呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1761.56,
+      "end": 1762.68,
+      "text": "統統啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1762.68,
+      "end": 1766.08,
+      "text": "都在求一個物",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1766.08,
+      "end": 1766.6,
+      "text": "或者呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1766.6,
+      "end": 1767.72,
+      "text": "多聽一些經",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1767.72,
+      "end": 1769.2,
+      "text": "多聽一些說法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1769.2,
+      "end": 1771.4,
+      "text": "或者多看一點書",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1771.4,
+      "end": 1773.4,
+      "text": "多文增長我借",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1773.4,
+      "end": 1775.84,
+      "text": "統統才增加你這個負擔",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1775.84,
+      "end": 1777.8,
+      "text": "好比一個人掉在水裡面去了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1777.8,
+      "end": 1779.64,
+      "text": "你不把它救上來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1779.64,
+      "end": 1781.6,
+      "text": "你先趕快把甘衣服",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1781.6,
+      "end": 1782.48,
+      "text": "把這個糧食",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1782.48,
+      "end": 1783.68,
+      "text": "什麼東西都丟到水裡面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1783.68,
+      "end": 1784.52,
+      "text": "丟到他身上去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1784.52,
+      "end": 1785.52,
+      "text": "你說愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1785.52,
+      "end": 1786.48,
+      "text": "你是衣服施辣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1786.48,
+      "end": 1789.2,
+      "text": "趕快穿甘衣服吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1789.2,
+      "end": 1791.0,
+      "text": "那人還在水裡面呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1791.0,
+      "end": 1792.12,
+      "text": "你越丟東西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1792.12,
+      "end": 1794.24,
+      "text": "他不越重越死的快嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1794.24,
+      "end": 1796.0,
+      "text": "你趕快把它救上來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1796.0,
+      "end": 1797.8,
+      "text": "這救上來怎麼救",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1797.8,
+      "end": 1798.6,
+      "text": "趕快",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1798.6,
+      "end": 1800.52,
+      "text": "現在肩體上求",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1800.52,
+      "end": 1802.6,
+      "text": "真修是成起來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1804.88,
+      "end": 1806.08,
+      "text": "那麼你墨石眾神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1806.08,
+      "end": 1807.4,
+      "text": "如果希望成道的話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1807.4,
+      "end": 1808.6,
+      "text": "怎麼辦呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1808.6,
+      "end": 1809.96,
+      "text": "但當精情",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1809.96,
+      "end": 1812.84,
+      "text": "祥福凡老七大擁夢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1812.84,
+      "end": 1813.68,
+      "text": "未得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1813.68,
+      "end": 1814.88,
+      "text": "令德",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1814.88,
+      "end": 1815.64,
+      "text": "未斷",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1815.64,
+      "end": 1817.72,
+      "text": "令斷",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1817.72,
+      "end": 1819.2,
+      "text": "告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1819.2,
+      "end": 1820.68,
+      "text": "趕快精進的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1820.68,
+      "end": 1822.68,
+      "text": "七個大擁夢的心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1822.68,
+      "end": 1825.16,
+      "text": "祥福一切凡老",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1825.16,
+      "end": 1825.92,
+      "text": "你說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1825.92,
+      "end": 1827.92,
+      "text": "如來說的這個間結的境界",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1827.92,
+      "end": 1829.68,
+      "text": "我沒有得到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1829.68,
+      "end": 1829.96,
+      "text": "對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1829.96,
+      "end": 1831.36,
+      "text": "是沒有得到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1831.36,
+      "end": 1832.12,
+      "text": "你不要",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1832.12,
+      "end": 1832.92,
+      "text": "未得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1832.92,
+      "end": 1834.16,
+      "text": "就說自己得到了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1834.16,
+      "end": 1835.52,
+      "text": "說自己得到是假的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1835.52,
+      "end": 1836.2,
+      "text": "沒有用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1836.2,
+      "end": 1838.52,
+      "text": "你自己心裡也知道是假的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1838.52,
+      "end": 1840.08,
+      "text": "有什麼用的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1840.08,
+      "end": 1841.4,
+      "text": "沒有得到怎麼辦",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1841.4,
+      "end": 1842.56,
+      "text": "前面說的法門",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1842.56,
+      "end": 1844.12,
+      "text": "趕快拒休",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1844.12,
+      "end": 1844.88,
+      "text": "令德",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1844.88,
+      "end": 1847.28,
+      "text": "我偏要讓他得到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1847.28,
+      "end": 1848.12,
+      "text": "未斷",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1848.12,
+      "end": 1849.4,
+      "text": "一切凡老沒有斷",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1849.4,
+      "end": 1851.0,
+      "text": "我偏要讓他斷掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1851.0,
+      "end": 1852.0,
+      "text": "這是大丈夫",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1852.0,
+      "end": 1854.48,
+      "text": "起一個大擁夢的心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1854.48,
+      "end": 1856.8,
+      "text": "貪丞愛慢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1856.8,
+      "end": 1857.52,
+      "text": "貪育",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1857.52,
+      "end": 1858.84,
+      "text": "撐住",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1858.84,
+      "end": 1860.32,
+      "text": "這個貪愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1860.32,
+      "end": 1861.88,
+      "text": "滿交",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1861.88,
+      "end": 1864.2,
+      "text": "殘取季度",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1864.2,
+      "end": 1866.52,
+      "text": "殘取逃後邊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1866.52,
+      "end": 1868.96,
+      "text": "去說話不說真的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1868.96,
+      "end": 1870.88,
+      "text": "不以直行做到場",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1870.88,
+      "end": 1873.56,
+      "text": "我說的都是取責的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1873.56,
+      "end": 1875.64,
+      "text": "季度",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1875.64,
+      "end": 1876.56,
+      "text": "對於盡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1876.56,
+      "end": 1877.2,
+      "text": "不生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1877.2,
+      "end": 1878.92,
+      "text": "比我恩愛一切靜明",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1878.92,
+      "end": 1880.6,
+      "text": "聊到他念到這樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1880.6,
+      "end": 1881.16,
+      "text": "對於盡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1881.16,
+      "end": 1881.64,
+      "text": "不生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1881.64,
+      "end": 1884.04,
+      "text": "比我恩愛一切靜蔽",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1884.04,
+      "end": 1886.28,
+      "text": "那麼你對盡生的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1886.28,
+      "end": 1889.08,
+      "text": "對盡生的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1889.08,
+      "end": 1890.2,
+      "text": "你自己心裡要知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1890.2,
+      "end": 1891.2,
+      "text": "靜醒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1891.2,
+      "end": 1892.52,
+      "text": "靜醒怎麼辦",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1892.52,
+      "end": 1894.36,
+      "text": "提起來前面講的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1894.36,
+      "end": 1896.08,
+      "text": "這換句裡不做方便",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1896.08,
+      "end": 1897.08,
+      "text": "你換句句",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1897.08,
+      "end": 1898.08,
+      "text": "也無見識",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1898.08,
+      "end": 1899.8,
+      "text": "趕快提起來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1899.8,
+      "end": 1901.76,
+      "text": "那麼你平常的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1901.76,
+      "end": 1902.56,
+      "text": "平常的時候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1902.56,
+      "end": 1903.12,
+      "text": "前面講",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1903.12,
+      "end": 1904.72,
+      "text": "25種清晶盾輪",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1904.72,
+      "end": 1907.92,
+      "text": "選擇一法趕快拒休",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1907.92,
+      "end": 1909.04,
+      "text": "否說是人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1909.04,
+      "end": 1909.72,
+      "text": "見識成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1909.72,
+      "end": 1910.68,
+      "text": "你要能這樣做",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1910.68,
+      "end": 1911.36,
+      "text": "我告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1911.36,
+      "end": 1913.12,
+      "text": "你雖然在沒法時代",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1913.12,
+      "end": 1914.12,
+      "text": "我說你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1914.12,
+      "end": 1916.32,
+      "text": "見識成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1916.32,
+      "end": 1917.56,
+      "text": "求善知識",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1917.56,
+      "end": 1918.72,
+      "text": "不躲寫見",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1918.72,
+      "end": 1920.2,
+      "text": "若於所求",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1920.2,
+      "end": 1921.24,
+      "text": "別生正愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1921.24,
+      "end": 1923.4,
+      "text": "則不能如清晶決愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1923.4,
+      "end": 1924.44,
+      "text": "你如果對所求",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1924.44,
+      "end": 1925.8,
+      "text": "又起了一個正愛的行為",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1925.8,
+      "end": 1927.08,
+      "text": "又掉到悟明的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1927.08,
+      "end": 1928.6,
+      "text": "苦容裡面去了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1928.6,
+      "end": 1930.76,
+      "text": "你進不來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1930.76,
+      "end": 1931.64,
+      "text": "二事事故於",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1931.64,
+      "end": 1933.32,
+      "text": "重宣自於二所寂言",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1933.32,
+      "end": 1935.16,
+      "text": "說一個寂寂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1935.16,
+      "end": 1936.4,
+      "text": "盡業如當之",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1936.4,
+      "end": 1937.48,
+      "text": "一切住眾生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1937.48,
+      "end": 1939.24,
+      "text": "皆由職物愛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1939.24,
+      "end": 1941.48,
+      "text": "無使望流轉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1941.6,
+      "end": 1943.68,
+      "text": "這個我人重生受責",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1943.68,
+      "end": 1945.2,
+      "text": "統統都是我來的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1945.2,
+      "end": 1946.84,
+      "text": "都是這個我愛來的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1946.84,
+      "end": 1948.8,
+      "text": "未除四種相",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1948.8,
+      "end": 1950.52,
+      "text": "你不把這個我相除掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1950.52,
+      "end": 1951.92,
+      "text": "不得成不提",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1951.92,
+      "end": 1953.44,
+      "text": "愛曾深於心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1953.44,
+      "end": 1955.32,
+      "text": "殘取存諸戀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1955.32,
+      "end": 1957.0,
+      "text": "而這文字寫得幾好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1957.0,
+      "end": 1958.96,
+      "text": "愛曾深於心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1958.96,
+      "end": 1961.56,
+      "text": "殘取存諸戀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1961.56,
+      "end": 1963.0,
+      "text": "事故多迷悶",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1963.0,
+      "end": 1965.2,
+      "text": "不能如絕成",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1965.2,
+      "end": 1966.84,
+      "text": "若能歸誤差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1966.84,
+      "end": 1968.84,
+      "text": "先取貪稱吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1968.84,
+      "end": 1970.32,
+      "text": "法愛不存心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1970.32,
+      "end": 1971.28,
+      "text": "見刺",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1971.28,
+      "end": 1973.8,
+      "text": "見見了就可以成就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1973.8,
+      "end": 1976.6,
+      "text": "我身本不由",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1976.6,
+      "end": 1978.36,
+      "text": "你這個四山有嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1978.36,
+      "end": 1981.04,
+      "text": "你這個思維的意識流有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1981.04,
+      "end": 1982.64,
+      "text": "統統都是空的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1982.64,
+      "end": 1983.88,
+      "text": "殘愛和有神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1983.88,
+      "end": 1986.68,
+      "text": "你要意識到這個東西是空",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1986.68,
+      "end": 1988.72,
+      "text": "殘愛才不起來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1988.72,
+      "end": 1990.44,
+      "text": "自然求善有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1990.44,
+      "end": 1992.04,
+      "text": "重不多協見",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1992.04,
+      "end": 1995.04,
+      "text": "所求別身心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1995.04,
+      "end": 1998.12,
+      "text": "為什麼要求善有呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1998.12,
+      "end": 1999.64,
+      "text": "那麼你在秀的過程當中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1999.64,
+      "end": 2001.52,
+      "text": "你藍面見底上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2001.52,
+      "end": 2003.04,
+      "text": "你的力量沒有那麼強",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2003.04,
+      "end": 2004.68,
+      "text": "一偷偷過去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2004.68,
+      "end": 2006.36,
+      "text": "那麼你要用朋友",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2006.36,
+      "end": 2007.56,
+      "text": "你沒有見到的地方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2007.56,
+      "end": 2008.96,
+      "text": "或許你朋友見到",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2008.96,
+      "end": 2010.04,
+      "text": "他告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2010.04,
+      "end": 2011.4,
+      "text": "他幫助你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2011.4,
+      "end": 2013.6,
+      "text": "幫助你不騙取",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2013.6,
+      "end": 2014.28,
+      "text": "在這方面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2014.28,
+      "end": 2015.68,
+      "text": "我跟朋友的幫助",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2015.68,
+      "end": 2017.48,
+      "text": "就非常著多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2017.48,
+      "end": 2019.64,
+      "text": "所以朋友是必要的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2019.64,
+      "end": 2020.64,
+      "text": "波熱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2020.64,
+      "end": 2022.8,
+      "text": "波熱有一種波熱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2022.8,
+      "end": 2023.52,
+      "text": "六種波熱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2023.52,
+      "end": 2026.88,
+      "text": "有一種波熱叫捲屬波熱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2026.88,
+      "end": 2028.2,
+      "text": "一切的法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2028.2,
+      "end": 2030.24,
+      "text": "法門一切的修法",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2030.24,
+      "end": 2031.48,
+      "text": "一切的戒律",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2031.48,
+      "end": 2032.8,
+      "text": "統統都是捲屬",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2032.8,
+      "end": 2034.44,
+      "text": "還有什麼是捲屬呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2034.44,
+      "end": 2035.36,
+      "text": "的朋友",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2035.36,
+      "end": 2037.48,
+      "text": "一切跟你有關系的人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2037.48,
+      "end": 2038.32,
+      "text": "之前講過了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2038.32,
+      "end": 2040.24,
+      "text": "都是你的捲屬",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2040.24,
+      "end": 2042.4,
+      "text": "捲屬也要有智慧需求",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2042.4,
+      "end": 2044.12,
+      "text": "也要有智慧需得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2044.12,
+      "end": 2046.36,
+      "text": "也要有智慧需相處",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2046.36,
+      "end": 2049.44,
+      "text": "捲屬波熱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2049.44,
+      "end": 2050.76,
+      "text": "此人求善有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2050.76,
+      "end": 2052.0,
+      "text": "重不多協見",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2052.0,
+      "end": 2055.08,
+      "text": "所求別身心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2055.08,
+      "end": 2056.08,
+      "text": "你對於所求",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2056.08,
+      "end": 2057.48,
+      "text": "又另外的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2057.48,
+      "end": 2058.64,
+      "text": "伸出來一個心",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2058.64,
+      "end": 2059.0,
+      "text": "哎呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2059.0,
+      "end": 2060.48,
+      "text": "這個又是我所求",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2060.48,
+      "end": 2061.64,
+      "text": "求到我就歡喜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2061.64,
+      "end": 2062.84,
+      "text": "不求到我就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2062.84,
+      "end": 2064.4,
+      "text": "覺得不舒服",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2064.4,
+      "end": 2065.68,
+      "text": "究竟肥沉究",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2065.68,
+      "end": 2068.04,
+      "text": "你還是沉究不了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2068.04,
+      "end": 2068.84,
+      "text": "這是否",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2068.84,
+      "end": 2072.52,
+      "text": "檢除我們在修的時候的根本過化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2072.52,
+      "end": 2073.48,
+      "text": "實際上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2073.48,
+      "end": 2075.6,
+      "text": "這個和",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2075.6,
+      "end": 2076.44,
+      "text": "否則前面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2076.44,
+      "end": 2078.52,
+      "text": "普嫻普薩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2078.52,
+      "end": 2080.4,
+      "text": "普嫻普薩的提問",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2080.4,
+      "end": 2081.72,
+      "text": "這都是通起來的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2081.72,
+      "end": 2083.32,
+      "text": "前後就串年起來了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2083.32,
+      "end": 2084.4,
+      "text": "大家聽到這裏呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2084.4,
+      "end": 2085.6,
+      "text": "可以往回",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2085.6,
+      "end": 2087.16,
+      "text": "去看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2087.16,
+      "end": 2089.0,
+      "text": "那我們今天",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2089.0,
+      "end": 2090.4,
+      "text": "盡著業長普薩的這個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2090.4,
+      "end": 2092.2,
+      "text": "最強的證明",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "現在我們來繼續圓掘金的第十講第九位菩薩 進駐業長菩薩的提問總共12位菩薩第九位菩薩出來的時候菩薩前面的已經基本把修法的問題講完了他有重新提起來這個建地的問題提起來根本重生不能成就的問題繼續為我們非常沉重的非常優微的開始我們來看這個圓文於是進駐業長菩薩在大眾中即從作氣鼎利佛祖幼稄三宅常跪插手而敗佛言大悲事尊 為我等被驗說如事不思議事為我們講這樣不思議的事情不思議這三個字在前面講過了要有深刻的理解這個不思議的事情一切如來應地形下領住大眾的未曾有他統共前面8個菩薩的提問一起講了如來說的是什麼呢在這個經歷前面講的是什麼講的是一切如來應地的形象你說我們要學佛我們學佛要幹什麼我們學佛佛怎麼做的我們怎麼學學佛為了什麼為了沉佛那麼我們要沉佛之前反復講佛也有英國他的應地是他的應他沉佛是他的國那他的應是怎麼來的呢如來在前面講的就是這個應我們一定要牢牢把我這一點領住大眾的未曾有令我們這些人的得到了從來沒有曾聽過的你們有我們講的賭見條譽讓我們能夠看見條譽條譽就是條譽丈夫佛的事號之音佛的十個名號有一個叫條譽丈夫條譽及條譽別人跟條譽自己還有一個人能夠條服自己能夠制裕自己就是佛賭見條譽讓我們能看見佛力寒殺戒情苦境界一切共有一個佛要沉佛按照現交的見修的說法要三大阿森其界一個阿森其是不可說不可屬的結束一節又是不可說不可屬的年數想一想要多少個世界山河更改倉海三天情苦這樣的去修的這樣境界的一切的功用有如一滅好像一滅之間我們就知道了因為你給我們開始了我但不灑甚至慶慰但是是尊弱此決心本性清靜你既然說這個圓絕的自信是本來清靜的終身都有一些終身本來是否迎合染物令是諸終身迷悶不入的那我們好像聽佛說好簡單但我們修的時候怎麼這麼迷悶的好像怎麼修不進步修來修去就是不能震到為什麼迷悶如來廣為我等開悟發行令死大眾情模式終身做將來驗把說說了這個之後把這個作為將來一切模式終身修的眼目然後被眼睛一樣讓我們照亮前面這個路才知道怎麼走作是於以無題投地如是三全中而復始二十是尊高盡主業長庫砸眼現在善在善難子如登賴人為主大眾經過是終身自問如來如是方便如今的聽單為如說是盡主業長庫砸奉教喚喜記住大眾莫然而聽主要這個經道這裡已經接近衛生了佛在這個地方所講的都是可以講是針對一些修行有得的人尤其是一些自己修得過程當中覺得自己已經見到了實相的人那麼你要想一想見到實相你應當有所得有所臣那麼我們自己現在是什麼樣子自己應該清楚那為什麼沒有有所真那麼這個地方就要好好看伏的開始善難子告訴你一切終身從無史來望想只有我人終身急於受命因為望想而執著有我下人下終身下受命下受命下就是受者下緊張緊說認死顛倒把這四個顛倒的為實我體覺得這個當然是我有此變身曾愛而盡於希望體重止虛化因為只有我人終身受者在死下以為這個是我所以就剩出來曾和愛那有有恨的有喜歡的與對於本來就虛望的這個模體又更加增加你的執著執著虛望執著什麼的執著又更有愛二望相依剩望也倒牛望夜故望見流轉因為夜裡不停所以你流轉不能停驗流轉者又你在流轉當中你又驗氣流轉你說為什麼要流轉望見列盤你又以為有一個列盤在這樣就亂了牛死不能入親警覺因為這樣所以你進入不了那個親警的覺醒當中你還是在流轉裡面走非決為劇朱蘭入者並不是那個覺醒抗拒你不讓你進去有朱蘭入非決入故你就算能入到這個覺醒當中這樣的人是不是覺識你進入的呢也不是覺識你進入的什麼意思那個覺本來也是望見你以為又個覺所以你能進入這個親警覺不是那個望見的親警覺讓你進入的你不能進入也不是他擋住你你有辦法過不去不你本來就在裡面事故動念機於系列統統都歸到秘密裡面去了這副總的開始合一故由有無時本期無名為己主宰你把這個望見的這個我以為是我的主宰一切眾神生無惠目一切眾神身來沒有那個大的知悔的眼睛一下子就進去沒有的你怎麼會有知識身心擔心解釋無名譬如有人不自斷命好比有人不會自己斷掉自己的命這個比喻我們知道什麼呢事故當之又愛我者我與隨順非隨順者變神增遠好像你把這個我像這個望見的這個我一抓住之後對我這個好的我就隨順他對我這不好的我就抵觸他為正愛心仰無名故因為你這個正愛的這個心愛你更加自養你那個無名你陳佛是為什麼為什麼要成就就為了除無名你這樣修的話你跟增長你的無名相序求到你還這樣去求借個成就你越來你的原原求知欲生使知於緣這是否總的假版那麼有的朋友看到這你會說那我沒有我很偷徹我沒有我人眾神守著我都知道他們是忘的那我們接著往下看善男子雲和我下什麼叫我下呢告訴你為祖眾神心所振著你在修的過程當中也還以為有一個所振所振誰是能振的能振是我嗎好佛的性節有沒有一個所振的振到佛國你修修到喜路不動於心有沒有一個所振的所振是這個境界你心裡到底有沒有這個境界你一定有誰是能振就是我嗎你沒有能拿來的所能夠振的那個人那個東西那就是我下這是粗前的我下善男子譬如有人擺害條世呼吹我身他舉個例子說你為什麼沒有認識到那個東西是我那個就是我下就是你的無名根本的告訴你好比有一個人身體非常舒服身體非常舒服他沒有想到我身體有多麼雷綴是的老子說無知有大患在無有身幾乎無善無有何患我常常開玩笑講我什麼時候體會這句話最深的無知有大患在無有身我身病的時候是我不身病的時候我身體幾耳目之餘不管是一個人獨處到高山上零峰效異或者是去深色圈也都很舒服根本想不到對不對所以呢百害條世呼吹我身四之閒緩但是如果你有一天涉養歸方威家正愛即是有我那一天你照顧自己不周到身病了這時候給你上藥給你吃藥然後你身體也很不舒服即使有我你這時候知道有過我想了好比我們平常沒事的時候在休我沒有我想我這個非常平等對沒錯那因為你四之閒緩因為百害條世佔遇到一個事情來的時候你那個冷震你那個所震的境界被打破的時候就很討厭這個討厭是誰討厭我像就出現了有我事故佔取防止我體因為你有一個正的這種曲這個曲子用得很好佛經的曲子你取就抓一個東西起來吧因為你抓了這個東西向外去找這個東西一抓我才出現你才能看到在這個地方就看到那個窩汁善男子其心來自正於如來你哪怕你能夠震到如來境界畢竟了之親近獵盤能震到佛德了個獵盤解釋我像你同同是無名大家都嘛善男子雲和人像什麼叫人像人像也是我像英國像而有人像為豬種身心物震者什麼叫人像呢在跟我就對立因為有我才有人所以其實人像是什麼還是我像還是我像心物震者你以為我誤到了一個什麼東西就這個誤就這個誤這個誤就是人像去被我誤我誤到這個誤就人像善男子物有我者不負任我這幾個我字所誤非我物有如是這幾個我字他不是一個意思那意思不通物有我者誤到了有一個我他覺得有一個親近的自我自心自信如來列盤如來的親近平等的這個境界這才是爭過他誤到了這個你說他誤沒誤到他是誤到了誤到了這是什麼這個誤是什麼是人像也是我像對不對還是誤命他以為他誤到了還有驅著如來的境界是沒有驅著的那他還有驅著不負任我他得到了這個境界之後他當然知道出錢的我我的色身我的思維他都知道不是我的為什麼他有一個更高名的虛忘境界出現他就不要這個粗的境界了這不是我所誤非我但是我告訴你你所誤到的親近不得了這樣的境界還不是那個真的不是那個真的誤意如是你冷誤的那個誤也一樣統統都是誤命那不是真的你誤意超過一切戰者你哪怕誤我誤到了超過了一切成就的人你這個誤這麼大這是極嚴之這麼大都是人像還是誤命下男子齊興來自原物裂盤只是我者告訴你還是誤命心存少惡背彈陣裡皆名人像背彈陣裡彈就是就是盡就是盡量的那個盡一切修正的道理你統統都懂了背彈陣裡皆名人家還是人家還是我還是誤命不能解脫上男子雲和重生下什麼叫重生下為主重生心自正物所不及者剛才前面講了人像我像和人像我和人以外的你覺得還有個東西那所有的東西統統都屬於叫重生下上男子譬如有人做如事業我是重生好比有一個人說我是重生則之比人說重生著我們聽到這個人說我是重生那就知道了他說的這個重生不是他也不是我為什麼說不是他呢因為他說的是重生跟他有什麼關係呢雖然他說我是重生但是他說的那個重生不完全是他他說他是重生不說他就是重生當然也不是我為什麼他說的是重生跟我有什麼關係那麼我們在休的時候我們講重生可憐命重生無名置身大家一聽對重生真可憐命重生確實無名置身根本就不會拉到自己身上想一下為什麼呢重生下不是我也不是人下那個重生下重生下是什麼還是我你沒有我拉來的人沒有我人拉來的重生還是我像所以假則之必然說重生者非我非比雲何非我我是重生則非是我雲何非比我是重生非比我故善男子但主重生兩陣兩物皆為我人而我人下所不及者存有所謂名重生下一切中一切理所認為的有一個震盪的誤盪的我像和人像都不在這個範圍類的都不在我像和人像的範圍類的那個東西外面的那個東西那就重生下你以為重生下還有一個什麼所振比如說我們家所有沒有所振住大部才有沒有所振當然有所振告訴你存有所謂你以為他們了的他們成就了他們有所振名種生下還是你那個我像在善男子雲何受命下什麼叫受責相呢為主重生心照親近角所聊者一切業制所不自介由如命根什麼叫重生相呢就是一切重生他們去修他們覺得有一個親近覺了之了一切世界的根本就在這個原決的自信上面了之了懂了一切業制所不自信可告訴你你一切的智慧都不會知道什麼呢就你這個以為自己知道了這個以為我因為你是你知道嗎這個東西好像命根一樣由如命根好像你的命根一樣現在跟你講就不是好像你的命根一樣這個東西就是你的命根就是你這個生命的根一切重生我們求剛出使求休息實際上為什麼大家看過稀優劑嘛稀優劑最後那個老遠就叫唐森去稀田起金的時候把它問壽屬對不對大師依賴了最後一賴因為唐森沒有問了一個壽屬那老遠馬上就急了把唐森他們就就搞了就碰到水裡面去了大家肯定都看過這個故事了這表示什麼稀優劑是一本真正講秀到的屬告訴你人的最後一步這個命根重生相而壽命相永遠出不掉永遠想多活長一點霸持這個命根這個命根是怎麼來的還是我像嗎如果你都沒有我來拿來壽命相那大家在這個地方就能自己看厭一下自己控制這樣招文道稀死可以這是真正沒有壽命相你現在讓你招文捏盤你叫你稀死敢不敢去死你肯定做不到什麼緣故的壽命相當然我不是說大家真的誤會了馬上就要什麼也肯定是不對的但是在那個時候你就沒有這個掛愛了他不擋著你了這就處掉壽命相下單子若心照見一切絕者皆為成購哪怕你的心照到了一切絕物能夠照見能夠凍見到一切絕物皆為成購你知道那些東西都是成購了絕所絕者不離成購你那個男絕和所絕所絕是那個一切絕男絕的還是成購不離成購如湯消病好比呀用開水焦在冰上面那冰就變成水了無邊有冰只冰焦者你開水焦在冰上面冰變成什麼冰還是變成水對不對你用來焦的是什麼也是水你以為輕輕了以為空掉了以為什麼都沒有了還是有只不過他從冰變成了水而已還是再來一個地方那麼你在這個地方再起一個念頭你看讓我這個絕不能丟掉我這個圓絕這個東西不能丟掉你把那個水再製作住還是水還是無名你只說他幹什麼存我覺得我一副如實也是這樣善難自莫失重生不了思想因為莫失的重生不能夠了解這思想不能夠自己我現在說了不是就了解了大家真的反覆去探驗尤其是修行了長時間的人一定要回過頭來自己去探驗自己這個地方不了掉你還想著成就嗎最近多節不是一連兩連寄生掉多節辛苦修到擔名有為還是有違法總不能承擔一切甚過是顧名為振法莫失所以這才叫莫法是代價何以顧你認一切我為立盤顧你把那些無名的那些我向人向重生向手著向這四個我一切我以為那個是立盤有戰有誤名成就顧你以為有戰有誤才叫成就嗎譬如有人認賊為子其家財保重不成就你把這個東西認成是成就你好像認賊為子你家你怎麼怎麼聚得了才能你這邊存了錢你兒子你那個賊這假兒子就把他提走了何以顧有愛我這有我愛這個意愛立盤因為有我所以你愛我那麼你愛愛這個我向的你愛這個立盤因為你覺得立盤是好東西吧服我愛更為立盤向你以為服了我這個我愛的這個根就是立盤了有增握這一增生死因為有愛就有增你愛立盤就增生死不知愛著震生死孤你不知道你那個愛立盤愛在在震生死那個愛那個才是真正的生死別增生死明不解脫你說這生死流轉真不好我休息大家休息為甚麼療症脫死除六道輪灰告訴你你那個愛立盤業務生死那個東西才是真正的生死雲何當之法不解脫善難子比莫是眾生習普地者一己危陣為子親近有為冷靜我想跟本你用自己的那一點小小的陣界有的人真的有所正不能說不能說這個時代這天下無英雄又的真的有所正而且很辛苦確實有所正就我所遇見就很多但是他有所正的以為這個是真正的自行親近了還不能盡我想跟本若富有人讚嘆比法寂寞歡喜寂寞歡喜便於基督要有人讚嘆他老師你這個講得太好了你這個真好我要跟你學或者有人讚嘆的但是他沒說跟你學我的心裡面已經想到我要去度他他呀見弟他他很好就見弟或者這樣休息還沒還沒走到正路我要來幫他一把馬上這個後悔人士的心就出來了便於基督而就是有人若富肺瘋比所得者變身稱恨要有人肺瘋他所謂肺瘋就見罵他說你這個不對你這個還沒見到呢你這個物的不對你這個修打不再贈作上一聽這個話呀馬上生成恨因為他愛他的一個法馬上就生成恨則之我向艱固之恥潛伏葬實葬實就阿雷也實就是一切種子一切時間的種子的寒藏的地方就在那個東西這個阿雷壓實這講到為時又很複雜了我們以後再說了大家可以理解就是潛伏在那個心裡面那個人身子流轉的那個東西裡面遊戲珠根但不簡短從來沒斷過告訴你也還是我想見過大家自己想一想自己平常是不是我想見過之恥善男子必修道者不出我下事故不能入情境局永遠進不到裡面去永永在汙名當中抓善男子弱之我空你要是內務啊真的空掉了你要是真的把我先空掉了無悔握著世界上所有人都會幫你你都不會知道真的有人會幫你你心是空的有我說法你還以為有我再說法我為斷故沒有斷掉眾神首名一副如始眾神像人像首名像都是長善男子墨世眾神說病違法你把那個污名把他認成是真正的大法是故名為克聯名者所以眾神克聯名就在這裡所以情境境你哪怕再用經境地再去修藏意逐病吃苦不能如情境絕你越增淨你這個病因為你以為這病是法吧善男子墨世眾神不了四下以如來解及所行庫為自修行種不成就你不用這個見解我的決定的這個無上的見解不把不真正的見到如來的解這個見地你不了解這個四下因為有我向的告你你這樣去修種不成就你永遠不得成就或有眾神為得為得為正為正見善進者興神既度由比眾神為斷國愛是故不能如情境絕還有一些眾神啊更好玩了沒有得到他說自己得到了騙自己沒有正道說自己正道了騙自己然後呢再看到別人修得不錯那兄弟馬上生既度了為什麼是他生既度之後呢他更加為得為得為正為正他說其實我也得到我比他還是好一點吧由比眾神為斷國愛沒有斷掉這個我愛啊是故不能如情境絕那怎麼樣斷掉國愛呢哪有什麼經濟與不經濟呢通體平等吧你敢不敢這樣想那麼你說通體平等那我的這個翻牢還是解脫不了了你還是不懂通體平等還是沒有斷掉這個我人眾神手上下的這個地方好好用功山南字墨石眾神希望成道無令求物為意多文增長我借告訴你墨石眾神最可悲哀的地方就是他們都想成道但是呢統統啊都在求一個物或者呢多聽一些經多聽一些說法或者多看一點書多文增長我借統統才增加你這個負擔好比一個人掉在水裡面去了你不把它救上來你先趕快把甘衣服把這個糧食什麼東西都丟到水裡面丟到他身上去你說愛你是衣服施辣趕快穿甘衣服吧那人還在水裡面呢你越丟東西他不越重越死的快嗎你趕快把它救上來這救上來怎麼救趕快現在肩體上求真修是成起來那麼你墨石眾神如果希望成道的話怎麼辦呢但當精情祥福凡老七大擁夢未得令德未斷令斷告訴你趕快精進的七個大擁夢的心祥福一切凡老你說如來說的這個間結的境界我沒有得到對是沒有得到你不要未得就說自己得到了說自己得到是假的沒有用你自己心裡也知道是假的有什麼用的沒有得到怎麼辦前面說的法門趕快拒休令德我偏要讓他得到未斷一切凡老沒有斷我偏要讓他斷掉這是大丈夫起一個大擁夢的心貪丞愛慢貪育撐住這個貪愛滿交殘取季度殘取逃後邊去說話不說真的不以直行做到場我說的都是取責的季度對於盡不生比我恩愛一切靜明聊到他念到這樣對於盡不生比我恩愛一切靜蔽那麼你對盡生的時候對盡生的時候你自己心裡要知道靜醒靜醒怎麼辦提起來前面講的這換句裡不做方便你換句句也無見識趕快提起來那麼你平常的時候平常的時候前面講25種清晶盾輪選擇一法趕快拒休否說是人見識成就你要能這樣做我告訴你你雖然在沒法時代我說你見識成就求善知識不躲寫見若於所求別生正愛則不能如清晶決愛你如果對所求又起了一個正愛的行為又掉到悟明的苦容裡面去了你進不來二事事故於重宣自於二所寂言說一個寂寂盡業如當之一切住眾生皆由職物愛無使望流轉這個我人重生受責統統都是我來的都是這個我愛來的未除四種相你不把這個我相除掉不得成不提愛曾深於心殘取存諸戀而這文字寫得幾好愛曾深於心殘取存諸戀事故多迷悶不能如絕成若能歸誤差先取貪稱吃法愛不存心見刺見見了就可以成就我身本不由你這個四山有嗎你這個思維的意識流有統統都是空的殘愛和有神你要意識到這個東西是空殘愛才不起來自然求善有重不多協見所求別身心為什麼要求善有呢那麼你在秀的過程當中你藍面見底上你的力量沒有那麼強一偷偷過去那麼你要用朋友你沒有見到的地方或許你朋友見到他告訴你他幫助你幫助你不騙取在這方面我跟朋友的幫助就非常著多所以朋友是必要的波熱波熱有一種波熱六種波熱有一種波熱叫捲屬波熱一切的法法門一切的修法一切的戒律統統都是捲屬還有什麼是捲屬呢的朋友一切跟你有關系的人之前講過了都是你的捲屬捲屬也要有智慧需求也要有智慧需得也要有智慧需相處捲屬波熱此人求善有重不多協見所求別身心你對於所求又另外的伸出來一個心哎呀這個又是我所求求到我就歡喜不求到我就覺得不舒服究竟肥沉究你還是沉究不了這是否檢除我們在修的時候的根本過化實際上這個和否則前面普嫻普薩普嫻普薩的提問這都是通起來的前後就串年起來了大家聽到這裏呢可以往回去看一下那我們今天盡著業長普薩的這個最強的證明"
+}

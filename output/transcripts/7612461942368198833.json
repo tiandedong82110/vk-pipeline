@@ -1,0 +1,366 @@
+{
+  "video_id": "7612461942368198833",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 424,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.96,
+      "text": "黑龙江最不知的選的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 1.96,
+      "end": 4.64,
+      "text": "往宏大學東北林大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 4.64,
+      "end": 7.28,
+      "text": "東北林大學保安率22特別高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 7.28,
+      "end": 8.12,
+      "text": "特別高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 8.12,
+      "end": 9.48,
+      "text": "比很多2.2要多高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 9.48,
+      "end": 11.08,
+      "text": "但是不得選",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.08,
+      "end": 12.68,
+      "text": "比如我們看他的保炎數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.68,
+      "end": 15.52,
+      "text": "確實將近每年有一半的孩子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 15.52,
+      "end": 17.16,
+      "text": "能保炎到別的92%上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.16,
+      "end": 18.32,
+      "text": "確實很不錯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.32,
+      "end": 22.16,
+      "text": "但是還有50%的孩子保安的本校嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 22.16,
+      "end": 25.16,
+      "text": "這20個裡面有一半去92",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.16,
+      "end": 26.64,
+      "text": "另外一半保本校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 26.64,
+      "end": 27.76,
+      "text": "相當於這個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.76,
+      "end": 30.48,
+      "text": "百分之八九十都考上別的92",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.48,
+      "end": 33.84,
+      "text": "那你東北林大學有什麼就業嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.84,
+      "end": 35.88,
+      "text": "你東北林大學電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.88,
+      "end": 39.12,
+      "text": "電子計算機有什麼好的就業嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.12,
+      "end": 40.52,
+      "text": "沒有吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.52,
+      "end": 41.04,
+      "text": "沒有吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.04,
+      "end": 42.04,
+      "text": "就是破就業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 42.04,
+      "end": 43.72,
+      "text": "你在看一下重究電",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.72,
+      "end": 46.16,
+      "text": "重究電大學確實保安率",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 46.16,
+      "end": 47.4,
+      "text": "升學率比較低",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.4,
+      "end": 49.08,
+      "text": "比如他保安率只有4%",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.08,
+      "end": 50.28,
+      "text": "升率129",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.28,
+      "end": 51.92,
+      "text": "但是就算我在笨點",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 51.92,
+      "end": 54.6,
+      "text": "我這些29個人我都升到本校行不行",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 54.6,
+      "end": 56.08,
+      "text": "你去看一下重究電",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.08,
+      "end": 59.32,
+      "text": "22年23年24年的就業距像",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 59.32,
+      "end": 60.68,
+      "text": "那怕我到本校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.68,
+      "end": 61.64,
+      "text": "我還能去華為",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.64,
+      "end": 62.4,
+      "text": "去中興",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 62.4,
+      "end": 63.04,
+      "text": "去中兵",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.04,
+      "end": 63.68,
+      "text": "去聯中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.68,
+      "end": 65.32,
+      "text": "去傳遣很多的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 65.32,
+      "end": 67.08,
+      "text": "甚至我在本校我考不上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.08,
+      "end": 68.92,
+      "text": "我只能本科畢業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 68.92,
+      "end": 70.96,
+      "text": "重慶遊練大學本科畢業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.96,
+      "end": 72.2,
+      "text": "就業都超級好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 72.2,
+      "end": 74.36,
+      "text": "所以先不要過看什麼保炎率",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.36,
+      "end": 74.92,
+      "text": "升學率",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.92,
+      "end": 76.08,
+      "text": "那個次要的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 76.08,
+      "end": 78.4,
+      "text": "先過看這個大學的就業數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.4,
+      "end": 79.32,
+      "text": "這個大學畢業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.32,
+      "end": 81.36,
+      "text": "能去什麼企業去的多不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.36,
+      "end": 82.72,
+      "text": "就業數據同樣好了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.72,
+      "end": 84.6,
+      "text": "前提一下我在對比時的保安率",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.6,
+      "end": 85.8,
+      "text": "升率高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 85.8,
+      "end": 88.6,
+      "text": "每個省的每個大學都業數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 88.6,
+      "end": 89.8,
+      "text": "你想知道那個大學",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "黑龙江最不知的選的往宏大學東北林大學東北林大學保安率22特別高特別高比很多2.2要多高但是不得選比如我們看他的保炎數據確實將近每年有一半的孩子能保炎到別的92%上確實很不錯但是還有50%的孩子保安的本校嗎這20個裡面有一半去92另外一半保本校相當於這個大學百分之八九十都考上別的92那你東北林大學有什麼就業嗎你東北林大學電器電子計算機有什麼好的就業嗎沒有吧沒有吧就是破就業你在看一下重究電重究電大學確實保安率升學率比較低比如他保安率只有4%升率129但是就算我在笨點我這些29個人我都升到本校行不行你去看一下重究電22年23年24年的就業距像那怕我到本校我還能去華為去中興去中兵去聯中去傳遣很多的甚至我在本校我考不上我只能本科畢業重慶遊練大學本科畢業就業都超級好所以先不要過看什麼保炎率升學率那個次要的先過看這個大學的就業數據這個大學畢業能去什麼企業去的多不多就業數據同樣好了前提一下我在對比時的保安率升率高每個省的每個大學都業數據你想知道那個大學"
+}

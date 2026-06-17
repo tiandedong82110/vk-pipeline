@@ -1,0 +1,2746 @@
+{
+  "video_id": "7609707532457741603",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 2637,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.08,
+      "text": "大家不要再往上再下买了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 3.08,
+      "end": 5.32,
+      "text": "朋友们我又来内蒙了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 5.32,
+      "end": 7.92,
+      "text": "今天这家是两年前我第一次来内蒙",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 7.92,
+      "end": 10.52,
+      "text": "寻私推荐的菇和号特扎娜家",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.52,
+      "end": 13.0,
+      "text": "以织尼后来我每次来都有预议大代的会呗中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.0,
+      "end": 14.52,
+      "text": "今天小贝德带大家看看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.52,
+      "end": 17.6,
+      "text": "他们家和网上那些内蒙来时用身杂边",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 19.6,
+      "end": 21.0,
+      "text": "可以啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.0,
+      "end": 22.0,
+      "text": "那就拿两块",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 22.0,
+      "end": 23.08,
+      "text": "拿两块够吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.08,
+      "end": 24.08,
+      "text": "就这种网够",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.08,
+      "end": 26.16,
+      "text": "好 三奶子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 26.16,
+      "end": 27.0,
+      "text": "来一看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.0,
+      "end": 32.44,
+      "text": "今天小包炒肉白",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 32.44,
+      "end": 34.44,
+      "text": "你只能说烤也跟进口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.44,
+      "end": 36.24,
+      "text": "很香",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.6,
+      "end": 38.84,
+      "text": "还给蓝热一道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.32,
+      "end": 40.8,
+      "text": "我现在已经后面了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.8,
+      "end": 42.12,
+      "text": "自来的五日后方位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.12,
+      "end": 45.08,
+      "text": "这是小包吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.08,
+      "end": 45.64,
+      "text": "对对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.64,
+      "end": 46.48,
+      "text": "对四了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.28,
+      "end": 48.0,
+      "text": "谢谢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.48,
+      "end": 49.28,
+      "text": "拜拜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.28,
+      "end": 50.0,
+      "text": "拜拜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.0,
+      "end": 50.44,
+      "text": "下次见",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.44,
+      "end": 51.24,
+      "text": "拜拜 下次见",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 51.56,
+      "end": 53.88,
+      "text": "我们俩特意控着兄弟相来的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 54.4,
+      "end": 55.68,
+      "text": "今天带一箱回去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 55.68,
+      "end": 57.52,
+      "text": "然后酒店就定在了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.76,
+      "end": 59.04,
+      "text": "下达家在那",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 59.08,
+      "end": 61.16,
+      "text": "就为吃这口热乎的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.16,
+      "end": 62.84,
+      "text": "我们买了一大堆",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 62.84,
+      "end": 65.24,
+      "text": "总工消费460块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 65.24,
+      "end": 67.92,
+      "text": "然后我由于对老板太手太送了我一个一堆东西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.92,
+      "end": 69.76,
+      "text": "首先这肯定不是个果",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 69.76,
+      "end": 72.24,
+      "text": "因为他们家在本地非常非常有名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 72.24,
+      "end": 74.36,
+      "text": "而且很多东西量非常小",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.36,
+      "end": 76.04,
+      "text": "本地人都可能顾不上了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 76.04,
+      "end": 77.16,
+      "text": "往上有鸡肿不卖",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 77.16,
+      "end": 78.36,
+      "text": "咱们先吃热的吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.36,
+      "end": 79.68,
+      "text": "一会儿凉了不拉三日的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.68,
+      "end": 82.16,
+      "text": "买回来他们家吃的东西都不一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.68,
+      "end": 85.56,
+      "text": "首先是加拿家的奶皮子并有6块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 85.56,
+      "end": 86.64,
+      "text": "这里也没吃过",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 86.64,
+      "end": 87.44,
+      "text": "四盛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 88.4,
+      "end": 90.4,
+      "text": "我刚才让他给我热了一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 90.4,
+      "end": 92.12,
+      "text": "但是我感觉现在还是有点凉了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 92.12,
+      "end": 93.2,
+      "text": "看能不能拉三",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 94.6,
+      "end": 95.4,
+      "text": "拉漂亮",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 98.4,
+      "end": 99.92,
+      "text": "这笔里面越笔很好吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.24,
+      "end": 102.12,
+      "text": "6块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 102.12,
+      "end": 103.68,
+      "text": "有一点点发酵酸味",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 103.68,
+      "end": 104.96,
+      "text": "但是非常热的笔",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 104.96,
+      "end": 105.88,
+      "text": "非常非常热",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 105.88,
+      "end": 107.84,
+      "text": "我笔里面这个笔里面也有奶了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.84,
+      "end": 108.76,
+      "text": "要不然不会这么冷",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 108.76,
+      "end": 110.6,
+      "text": "里面加了一块胡老胡老",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 110.6,
+      "end": 112.48,
+      "text": "后那种非常品质非常好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 112.48,
+      "end": 114.68,
+      "text": "你以后下去那种奶味就爆出来了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 114.68,
+      "end": 116.6,
+      "text": "奶皮子自带的那个甜度",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 116.64,
+      "end": 117.88,
+      "text": "这不给猫想",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 117.88,
+      "end": 118.72,
+      "text": "6块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 118.72,
+      "end": 119.76,
+      "text": "我是好久不吃了吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 119.76,
+      "end": 120.88,
+      "text": "怎么这么好吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 120.88,
+      "end": 121.12,
+      "text": "对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 121.12,
+      "end": 121.84,
+      "text": "真的香",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 121.84,
+      "end": 123.32,
+      "text": "和第一个品财合适",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 124.04,
+      "end": 125.24,
+      "text": "它也是发酵酸味",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 125.24,
+      "end": 125.84,
+      "text": "发酵酸",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 125.84,
+      "end": 127.64,
+      "text": "能吃到那种发酵酸味",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 127.64,
+      "end": 128.72,
+      "text": "咱们出的那一毛",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 128.72,
+      "end": 132.2,
+      "text": "就买不到像他们家这样的奶皮子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 132.2,
+      "end": 133.32,
+      "text": "就算是在网上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 133.32,
+      "end": 136.04,
+      "text": "也只能买到宽香的那种品质的奶皮子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 136.04,
+      "end": 136.68,
+      "text": "快好吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 136.68,
+      "end": 138.12,
+      "text": "奶皮子酸奶9块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 138.12,
+      "end": 139.52,
+      "text": "这个不满大家说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 139.52,
+      "end": 141.0,
+      "text": "可可不可以买过",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 141.0,
+      "end": 142.2,
+      "text": "这个可以往后",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 151.64,
+      "end": 152.76,
+      "text": "你粉丝看了买",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 152.76,
+      "end": 153.72,
+      "text": "别多几个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.92,
+      "end": 155.68,
+      "text": "你怎么卖的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 155.68,
+      "end": 156.64,
+      "text": "两太小",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 156.64,
+      "end": 158.32,
+      "text": "他们家属于精群手作的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 158.32,
+      "end": 160.2,
+      "text": "两本地人可能都不够分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 160.2,
+      "end": 164.48,
+      "text": "这个比我两年前在宽香的喝那个麻鱼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 164.48,
+      "end": 166.04,
+      "text": "就是第一次被增业到哪",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 166.04,
+      "end": 167.64,
+      "text": "比如说哪还要好喝",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 167.68,
+      "end": 170.44,
+      "text": "人这个才叫真正的奶皮子酸奶",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 170.44,
+      "end": 171.6,
+      "text": "奶皮的放里面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 171.6,
+      "end": 174.0,
+      "text": "哥哥说品质非常好跟奶酵种",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 174.0,
+      "end": 175.28,
+      "text": "然后一起发酵",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 175.28,
+      "end": 177.24,
+      "text": "大家看我刚刚快下去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 177.24,
+      "end": 178.4,
+      "text": "这一少了状态",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 178.4,
+      "end": 180.72,
+      "text": "咱们现在你直接上网上去搜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 180.72,
+      "end": 181.8,
+      "text": "买皮子酸奶",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 181.8,
+      "end": 183.56,
+      "text": "就是这种真奶皮子酸奶的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 183.56,
+      "end": 185.44,
+      "text": "它宣传涂涂开不出来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 185.44,
+      "end": 186.72,
+      "text": "不水跟奶皮子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 186.72,
+      "end": 187.4,
+      "text": "真的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 187.4,
+      "end": 189.04,
+      "text": "它宣传涂涂开不出来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 189.04,
+      "end": 190.0,
+      "text": "比我的多疼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 190.0,
+      "end": 191.6,
+      "text": "奶汤原来我也不要多少钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 191.6,
+      "end": 192.96,
+      "text": "他们那主人给我捞了两",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 192.96,
+      "end": 193.6,
+      "text": "这也有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 193.6,
+      "end": 194.32,
+      "text": "这送的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 194.32,
+      "end": 195.2,
+      "text": "大家在没买",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 195.2,
+      "end": 196.04,
+      "text": "送在你那儿",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 196.04,
+      "end": 197.04,
+      "text": "好费了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 197.76,
+      "end": 199.4,
+      "text": "满亭都是亏钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 199.4,
+      "end": 201.08,
+      "text": "咱们什么时候要接来这事",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 205.24,
+      "end": 206.68,
+      "text": "买这瓶小炸蛋",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 206.68,
+      "end": 207.4,
+      "text": "你也没吃过",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 207.4,
+      "end": 208.24,
+      "text": "买药专买吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 208.24,
+      "end": 209.56,
+      "text": "我看这里面不买皮子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 209.56,
+      "end": 210.48,
+      "text": "买豆腐传油",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 210.48,
+      "end": 212.72,
+      "text": "就各种口感的买味炸蛋",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 212.72,
+      "end": 213.28,
+      "text": "肥炸",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 213.28,
+      "end": 214.32,
+      "text": "而且它没那么起碼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 214.32,
+      "end": 215.16,
+      "text": "它就是那个汙汁",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 215.16,
+      "end": 215.6,
+      "text": "又甜了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 215.6,
+      "end": 216.88,
+      "text": "我这个叫做钢骨头",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 216.88,
+      "end": 217.68,
+      "text": "就是趁热",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 217.68,
+      "end": 218.68,
+      "text": "锅肉的那口吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 218.68,
+      "end": 219.6,
+      "text": "牛腥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 219.6,
+      "end": 221.28,
+      "text": "然后那一碗的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 221.28,
+      "end": 222.44,
+      "text": "萌骨奶油",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 222.44,
+      "end": 224.04,
+      "text": "饺客12块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 224.04,
+      "end": 225.8,
+      "text": "这一带是250克",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 225.8,
+      "end": 226.36,
+      "text": "半斤",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 226.36,
+      "end": 228.36,
+      "text": "做红味的朋友可以比皮件啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 228.36,
+      "end": 230.52,
+      "text": "一会儿我跟做红味的朋友说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 230.52,
+      "end": 231.56,
+      "text": "这个到底是什么",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 231.56,
+      "end": 232.76,
+      "text": "不就是奶油了吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 232.76,
+      "end": 233.76,
+      "text": "哎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 233.76,
+      "end": 234.56,
+      "text": "错",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 234.56,
+      "end": 236.0,
+      "text": "它还不是纯奶油",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 236.0,
+      "end": 236.8,
+      "text": "太挺有名了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 236.8,
+      "end": 237.8,
+      "text": "酸奶油",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 237.8,
+      "end": 238.8,
+      "text": "我先买一口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 242.8,
+      "end": 243.76,
+      "text": "饺客怎么做的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 243.76,
+      "end": 245.12,
+      "text": "操场上牛奶",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 245.12,
+      "end": 245.92,
+      "text": "挤出来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 245.92,
+      "end": 247.32,
+      "text": "放一大桶里",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.32,
+      "end": 248.56,
+      "text": "自然发酵",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 248.56,
+      "end": 250.16,
+      "text": "置防上湖",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 250.16,
+      "end": 251.08,
+      "text": "湖中的这层",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 251.08,
+      "end": 251.64,
+      "text": "就是饺客",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 251.64,
+      "end": 252.44,
+      "text": "他们叫奶油",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 252.44,
+      "end": 254.24,
+      "text": "其实它是酸奶也味道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 254.24,
+      "end": 255.12,
+      "text": "區指几厚",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 255.12,
+      "end": 256.32,
+      "text": "准内蒙奶也挺豆的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 256.32,
+      "end": 258.04,
+      "text": "内蒙的奶油骨牛肉味",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 258.04,
+      "end": 259.08,
+      "text": "内蒙的牛肉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 259.08,
+      "end": 260.08,
+      "text": "油骨牛奶味",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 260.08,
+      "end": 262.4,
+      "text": "这就是那种抱着牛肯的感觉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 262.4,
+      "end": 263.2,
+      "text": "特别的香",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 263.2,
+      "end": 265.8,
+      "text": "然后带着那种天然发酵清甜的酸",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 265.8,
+      "end": 268.0,
+      "text": "这个我觉得比国外进口的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 268.0,
+      "end": 269.16,
+      "text": "一些酸奶油好吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 269.16,
+      "end": 270.8,
+      "text": "而且它的售价",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 270.8,
+      "end": 271.92,
+      "text": "应该是它的一半",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 271.92,
+      "end": 272.68,
+      "text": "内蒙有很多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 272.68,
+      "end": 273.44,
+      "text": "可能这样的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 273.44,
+      "end": 273.88,
+      "text": "不用",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 274.88,
+      "end": 275.88,
+      "text": "咱们内蒙黄",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 275.88,
+      "end": 276.6,
+      "text": "不用进口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 276.6,
+      "end": 277.52,
+      "text": "腦好吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 277.52,
+      "end": 278.76,
+      "text": "那我现在特别的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 278.76,
+      "end": 280.6,
+      "text": "不喜欢看那些面包店",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 280.6,
+      "end": 281.48,
+      "text": "或者蛋糕店",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 281.48,
+      "end": 282.76,
+      "text": "弄点酸奶油",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 282.76,
+      "end": 284.56,
+      "text": "然后我这里面加酸奶油了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 284.56,
+      "end": 286.36,
+      "text": "把它拔拔拔拔",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 286.36,
+      "end": 287.0,
+      "text": "多少钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 287.0,
+      "end": 287.88,
+      "text": "酸奶油多少钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 287.88,
+      "end": 289.12,
+      "text": "你试试内蒙的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 289.12,
+      "end": 290.32,
+      "text": "你看你能做到多少钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 290.32,
+      "end": 293.48,
+      "text": "看我们家我最爱的牛肉的部位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 293.48,
+      "end": 294.56,
+      "text": "炭烤牛胸口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 294.56,
+      "end": 295.64,
+      "text": "我让它过加热骨",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 295.64,
+      "end": 297.84,
+      "text": "125克35块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 300.04,
+      "end": 301.0,
+      "text": "我就说吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 301.0,
+      "end": 302.04,
+      "text": "内蒙的牛肉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 302.04,
+      "end": 302.92,
+      "text": "都有奶味",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 302.92,
+      "end": 303.88,
+      "text": "用在北京买的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 303.88,
+      "end": 305.2,
+      "text": "上上次买的都要香",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 305.2,
+      "end": 305.96,
+      "text": "因为这个月份",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 305.96,
+      "end": 306.48,
+      "text": "整好时",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 306.48,
+      "end": 307.8,
+      "text": "他们内蒙牛肯最肥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 307.8,
+      "end": 308.96,
+      "text": "在牛载扬的剧节",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 308.96,
+      "end": 310.32,
+      "text": "这就是那款标肉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 310.32,
+      "end": 310.72,
+      "text": "嗯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 310.72,
+      "end": 311.92,
+      "text": "而且这个是牛胸口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 311.92,
+      "end": 313.92,
+      "text": "一个牛身上只有一条胸口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 313.96,
+      "end": 314.68,
+      "text": "鸡鱼香",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 314.68,
+      "end": 316.08,
+      "text": "就我刚才不是咬一块肥的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 316.08,
+      "end": 317.08,
+      "text": "你看的是肥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 317.08,
+      "end": 317.56,
+      "text": "又不是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 317.56,
+      "end": 318.72,
+      "text": "这种紧牛胸口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 318.72,
+      "end": 319.48,
+      "text": "它都是肢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 319.48,
+      "end": 320.68,
+      "text": "就是那个肥肉吃进去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 320.68,
+      "end": 322.0,
+      "text": "这都是肉肢的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 322.0,
+      "end": 322.8,
+      "text": "脆的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 322.8,
+      "end": 323.2,
+      "text": "对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 323.2,
+      "end": 323.84,
+      "text": "脆脆的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 323.84,
+      "end": 324.6,
+      "text": "一点都不膩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 324.6,
+      "end": 325.68,
+      "text": "这之前跟我从前",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 325.68,
+      "end": 326.88,
+      "text": "炸奶家的粉丝",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 326.88,
+      "end": 328.6,
+      "text": "老板这给他们家孩子出",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 328.6,
+      "end": 329.88,
+      "text": "就是人家小孩出售",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 329.88,
+      "end": 331.08,
+      "text": "小吃瘦肉我不差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 331.08,
+      "end": 331.8,
+      "text": "两个都不差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 331.8,
+      "end": 333.12,
+      "text": "那我们看一个真实",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 333.12,
+      "end": 334.56,
+      "text": "这是上回带我去玩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 334.56,
+      "end": 335.4,
+      "text": "请到给我记得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 335.4,
+      "end": 336.56,
+      "text": "请到特差的姐妹",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 336.56,
+      "end": 337.36,
+      "text": "带家粉丝",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 337.36,
+      "end": 338.12,
+      "text": "我给她记得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 338.12,
+      "end": 339.84,
+      "text": "你和炸奶家作为回礼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 339.84,
+      "end": 340.32,
+      "text": "相逢了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 340.32,
+      "end": 341.36,
+      "text": "前两天又买了一次",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 344.92,
+      "end": 346.4,
+      "text": "爱吃奶粉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 346.4,
+      "end": 346.92,
+      "text": "卡出来的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 346.92,
+      "end": 347.92,
+      "text": "像蛋白糖一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 350.92,
+      "end": 352.92,
+      "text": "我在网上从来不买这种东西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 352.92,
+      "end": 353.92,
+      "text": "从来没有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 353.92,
+      "end": 354.92,
+      "text": "四年了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 354.92,
+      "end": 356.92,
+      "text": "我当年册平都没册平过这种东西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 356.92,
+      "end": 357.92,
+      "text": "因为网上很多种东西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 357.92,
+      "end": 358.92,
+      "text": "都是拿奶粉做的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 358.92,
+      "end": 359.92,
+      "text": "然后她配料表上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 359.92,
+      "end": 360.92,
+      "text": "给你标一个奶粉的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 360.92,
+      "end": 361.92,
+      "text": "不知道那种奶粉是什么东西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 361.92,
+      "end": 363.92,
+      "text": "但只有你吃过",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 363.92,
+      "end": 364.92,
+      "text": "内蒙的烙蝶蝶",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 364.92,
+      "end": 365.92,
+      "text": "就是内蒙奶粉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 365.92,
+      "end": 366.92,
+      "text": "做出来烙蝶蝶之火",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 366.92,
+      "end": 367.92,
+      "text": "你在这儿什么时候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 367.92,
+      "end": 369.92,
+      "text": "不是说奶粉就都差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 369.92,
+      "end": 370.92,
+      "text": "而是说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 370.92,
+      "end": 371.92,
+      "text": "很多人去做烈质奶粉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 371.92,
+      "end": 372.92,
+      "text": "但是真的有好东西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 372.92,
+      "end": 373.92,
+      "text": "但是真的有好奶粉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 373.92,
+      "end": 374.92,
+      "text": "就像宝宝吃了奶粉的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 374.92,
+      "end": 375.92,
+      "text": "内蒙奶粉就是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 375.92,
+      "end": 376.92,
+      "text": "你先找个里面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 376.92,
+      "end": 377.92,
+      "text": "有织制默尔都不可能",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 377.92,
+      "end": 379.92,
+      "text": "然后这个糖我要跟买大家安立一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 379.92,
+      "end": 380.92,
+      "text": "它叫奶皮子糖",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 380.92,
+      "end": 381.92,
+      "text": "15块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 386.92,
+      "end": 387.92,
+      "text": "你看这种外包装的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 387.92,
+      "end": 388.92,
+      "text": "你觉得就是那种",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 389.92,
+      "end": 390.92,
+      "text": "菜式场货",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 390.92,
+      "end": 391.92,
+      "text": "不太好看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 391.92,
+      "end": 392.92,
+      "text": "不知钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 392.92,
+      "end": 393.92,
+      "text": "你吃一口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 393.92,
+      "end": 394.92,
+      "text": "是你完全没有吃过的味道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 394.92,
+      "end": 395.92,
+      "text": "它的口感",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 395.92,
+      "end": 396.92,
+      "text": "特别像稍微偏用有的生气",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 396.92,
+      "end": 398.92,
+      "text": "但它不是用奶粉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 398.92,
+      "end": 399.92,
+      "text": "你只要一般",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 399.92,
+      "end": 400.92,
+      "text": "奶糖好一点",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 400.92,
+      "end": 401.92,
+      "text": "人用奶油奶",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 401.92,
+      "end": 403.92,
+      "text": "奶油奶然后加奶粉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 403.92,
+      "end": 404.92,
+      "text": "它这是纯奶奶皮脑的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 404.92,
+      "end": 406.92,
+      "text": "整体能够口感就更硬生巧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 406.92,
+      "end": 407.92,
+      "text": "一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 407.92,
+      "end": 408.92,
+      "text": "里面加了它酥的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 408.92,
+      "end": 409.92,
+      "text": "紫酥的种子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 409.92,
+      "end": 410.92,
+      "text": "都脆脆的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 410.92,
+      "end": 412.92,
+      "text": "然后带的那股酥的轻香",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 412.92,
+      "end": 414.92,
+      "text": "但没有酥的烟内味那么错",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 414.92,
+      "end": 415.92,
+      "text": "整体都是解腻的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 415.92,
+      "end": 416.92,
+      "text": "这糖剧好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 416.92,
+      "end": 417.92,
+      "text": "除了安立点好多粉丝",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 417.92,
+      "end": 418.92,
+      "text": "没有一个差品",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 418.92,
+      "end": 419.92,
+      "text": "剧好吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 424.92,
+      "end": 425.92,
+      "text": "我压不完",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 425.92,
+      "end": 426.92,
+      "text": "准备把这个品过掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 426.92,
+      "end": 427.92,
+      "text": "就整个特色好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 427.92,
+      "end": 428.92,
+      "text": "好吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 428.92,
+      "end": 429.92,
+      "text": "我吃过不了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 429.92,
+      "end": 430.92,
+      "text": "最过不了点",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 430.92,
+      "end": 431.92,
+      "text": "什么",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 431.92,
+      "end": 432.92,
+      "text": "这太特色好吃了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 432.92,
+      "end": 434.92,
+      "text": "这品不知道大家记不记得",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 434.92,
+      "end": 435.92,
+      "text": "是北京先活去来的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 435.92,
+      "end": 436.92,
+      "text": "有一个排钥骨的猫铃吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 436.92,
+      "end": 438.92,
+      "text": "这把就是用你从乃皮的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 438.92,
+      "end": 439.92,
+      "text": "让中间过山渣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 439.92,
+      "end": 440.92,
+      "text": "我听了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 440.92,
+      "end": 441.92,
+      "text": "我建议你们就是那个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 441.92,
+      "end": 442.92,
+      "text": "店的主理人来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 442.92,
+      "end": 443.92,
+      "text": "那么尝试他们家这个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 443.92,
+      "end": 444.92,
+      "text": "好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 444.92,
+      "end": 445.92,
+      "text": "怎么会有这么好生的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 445.92,
+      "end": 446.92,
+      "text": "首先在乃皮",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 446.92,
+      "end": 447.92,
+      "text": "它非常厚",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 447.92,
+      "end": 449.92,
+      "text": "品质就要给你在北京买到的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 449.92,
+      "end": 450.92,
+      "text": "要好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 450.92,
+      "end": 451.92,
+      "text": "乃味也很浓",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 451.92,
+      "end": 452.92,
+      "text": "观点是它中间的山渣钩",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 452.92,
+      "end": 453.92,
+      "text": "面糊糊的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 453.92,
+      "end": 454.92,
+      "text": "真的是高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 454.92,
+      "end": 455.92,
+      "text": "特别浓",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 455.92,
+      "end": 456.92,
+      "text": "特别浓的山渣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 456.92,
+      "end": 457.92,
+      "text": "烫人心皮的酸甜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 457.92,
+      "end": 458.92,
+      "text": "我那个口感",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 458.92,
+      "end": 460.92,
+      "text": "这不咬得住",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 460.92,
+      "end": 461.92,
+      "text": "好甜的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 461.92,
+      "end": 462.92,
+      "text": "怎么这么好吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 462.92,
+      "end": 463.92,
+      "text": "口感真不一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 463.92,
+      "end": 465.92,
+      "text": "咱们北京吃着一个乃皮",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 465.92,
+      "end": 466.92,
+      "text": "是乃皮的山渣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 466.92,
+      "end": 467.92,
+      "text": "对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 467.92,
+      "end": 468.92,
+      "text": "他们家这个两东西是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 468.92,
+      "end": 469.92,
+      "text": "一个口感",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 469.92,
+      "end": 470.92,
+      "text": "特别接近的口感",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 470.92,
+      "end": 472.92,
+      "text": "现在皮子25块钱",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 476.92,
+      "end": 478.92,
+      "text": "大家应该能看不到的状态",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 478.92,
+      "end": 479.92,
+      "text": "我都有点愣暖",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 479.92,
+      "end": 481.92,
+      "text": "我前面吃太多鱼之屁的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 481.92,
+      "end": 483.92,
+      "text": "现在如果淡淡一个烛一点",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 483.92,
+      "end": 484.92,
+      "text": "在我这里是美味的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 484.92,
+      "end": 485.92,
+      "text": "那么吃一口这种",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 485.92,
+      "end": 487.92,
+      "text": "还是像第一个产品一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 487.92,
+      "end": 489.92,
+      "text": "就是没有吃这鱼之屁的产品一样",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 489.92,
+      "end": 490.92,
+      "text": "乃娃报说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 490.92,
+      "end": 492.92,
+      "text": "怎么能这么弄",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 492.92,
+      "end": 493.92,
+      "text": "我跟老爷问我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 493.92,
+      "end": 494.92,
+      "text": "到底内门的奶盒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 494.92,
+      "end": 496.92,
+      "text": "咱们在外面哪有什么区别",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 496.92,
+      "end": 497.92,
+      "text": "就一个在弄",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 497.92,
+      "end": 498.92,
+      "text": "两字",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 498.92,
+      "end": 500.92,
+      "text": "农歇又农又厚",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 500.92,
+      "end": 501.92,
+      "text": "其实你就是说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 501.92,
+      "end": 503.92,
+      "text": "你在这边买一个大盒的酸奶",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 503.92,
+      "end": 504.92,
+      "text": "然后你擺烧这个",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 504.92,
+      "end": 505.92,
+      "text": "我上一放",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 505.92,
+      "end": 506.92,
+      "text": "就是秒差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 506.92,
+      "end": 509.92,
+      "text": "秒差全国各地所有哪些的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 509.92,
+      "end": 510.92,
+      "text": "那那门好多东西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 510.92,
+      "end": 512.92,
+      "text": "它其实没有什么",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 512.92,
+      "end": 513.92,
+      "text": "特别复杂的家庭方式",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 513.92,
+      "end": 514.92,
+      "text": "就是实财好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 514.92,
+      "end": 515.92,
+      "text": "出生再多吗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 515.92,
+      "end": 516.92,
+      "text": "就是在乃娃的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 516.92,
+      "end": 518.92,
+      "text": "乃娃的那门上很快",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 518.92,
+      "end": 519.92,
+      "text": "就是农",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 519.92,
+      "end": 520.92,
+      "text": "先了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 520.92,
+      "end": 521.92,
+      "text": "然后它没有新味",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 521.92,
+      "end": 522.92,
+      "text": "对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 522.92,
+      "end": 523.92,
+      "text": "不臭",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 523.92,
+      "end": 524.92,
+      "text": "吃完味噌",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 526.92,
+      "end": 527.92,
+      "text": "上次来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 527.92,
+      "end": 529.92,
+      "text": "我老爷一个主堂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 529.92,
+      "end": 530.92,
+      "text": "没有主堂过来的时候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 530.92,
+      "end": 531.92,
+      "text": "我人都是吃主堂",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 531.92,
+      "end": 532.92,
+      "text": "对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 532.92,
+      "end": 533.92,
+      "text": "吃味噌了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 533.92,
+      "end": 534.92,
+      "text": "今天孤的又有点疼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 534.92,
+      "end": 536.92,
+      "text": "我的味就现在一夜",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 536.92,
+      "end": 537.92,
+      "text": "有点营允",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 537.92,
+      "end": 538.92,
+      "text": "在孤的孤的孤的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 538.92,
+      "end": 539.92,
+      "text": "剩下的吃不了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 539.92,
+      "end": 540.92,
+      "text": "我就全打包蛋回家了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 540.92,
+      "end": 541.92,
+      "text": "今天的总结",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 541.92,
+      "end": 542.92,
+      "text": "想跟两部分人说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 542.92,
+      "end": 544.92,
+      "text": "首先是我的粉丝",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 544.92,
+      "end": 547.92,
+      "text": "大家不要再往上在下买了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 547.92,
+      "end": 548.92,
+      "text": "女性买那些",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 548.92,
+      "end": 549.92,
+      "text": "拿着我视频",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 549.92,
+      "end": 550.92,
+      "text": "挂羊头脉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 550.92,
+      "end": 552.92,
+      "text": "肉坑蒙鬼片的烈质奶食",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 552.92,
+      "end": 554.92,
+      "text": "咱们大家不忍一忍",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 554.92,
+      "end": 556.92,
+      "text": "你等春天夏天来内蒙长一长",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 556.92,
+      "end": 557.92,
+      "text": "什么时候",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 557.92,
+      "end": 558.92,
+      "text": "真正的好吃了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 558.92,
+      "end": 560.92,
+      "text": "你相信我一定不会后悔的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 560.92,
+      "end": 561.92,
+      "text": "第二部分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 561.92,
+      "end": 562.92,
+      "text": "想跟所有内蒙",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 562.92,
+      "end": 564.92,
+      "text": "再做精致奶食店的老板说",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 564.92,
+      "end": 565.92,
+      "text": "咱们一起努力",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 565.92,
+      "end": 567.92,
+      "text": "把这些真正属于内蒙的味道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 567.92,
+      "end": 568.92,
+      "text": "内蒙的奶食",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 568.92,
+      "end": 569.92,
+      "text": "带出内蒙",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 569.92,
+      "end": 570.92,
+      "text": "甚至带向古外",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 570.92,
+      "end": 571.92,
+      "text": "不然这么好的东西",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 571.92,
+      "end": 572.92,
+      "text": "真糟的了",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "大家不要再往上再下买了朋友们我又来内蒙了今天这家是两年前我第一次来内蒙寻私推荐的菇和号特扎娜家以织尼后来我每次来都有预议大代的会呗中今天小贝德带大家看看他们家和网上那些内蒙来时用身杂边可以啊那就拿两块拿两块够吗就这种网够好 三奶子来一看今天小包炒肉白你只能说烤也跟进口很香还给蓝热一道我现在已经后面了自来的五日后方位这是小包吧对对对四了谢谢拜拜拜拜下次见拜拜 下次见我们俩特意控着兄弟相来的今天带一箱回去然后酒店就定在了下达家在那就为吃这口热乎的我们买了一大堆总工消费460块钱然后我由于对老板太手太送了我一个一堆东西首先这肯定不是个果因为他们家在本地非常非常有名而且很多东西量非常小本地人都可能顾不上了往上有鸡肿不卖咱们先吃热的吧一会儿凉了不拉三日的买回来他们家吃的东西都不一样首先是加拿家的奶皮子并有6块钱这里也没吃过四盛我刚才让他给我热了一下但是我感觉现在还是有点凉了看能不能拉三拉漂亮这笔里面越笔很好吃6块钱有一点点发酵酸味但是非常热的笔非常非常热我笔里面这个笔里面也有奶了要不然不会这么冷里面加了一块胡老胡老后那种非常品质非常好你以后下去那种奶味就爆出来了奶皮子自带的那个甜度这不给猫想6块钱我是好久不吃了吗怎么这么好吃对真的香和第一个品财合适它也是发酵酸味发酵酸能吃到那种发酵酸味咱们出的那一毛就买不到像他们家这样的奶皮子就算是在网上也只能买到宽香的那种品质的奶皮子快好吃奶皮子酸奶9块钱这个不满大家说可可不可以买过这个可以往后你粉丝看了买别多几个你怎么卖的两太小他们家属于精群手作的两本地人可能都不够分这个比我两年前在宽香的喝那个麻鱼就是第一次被增业到哪比如说哪还要好喝人这个才叫真正的奶皮子酸奶奶皮的放里面哥哥说品质非常好跟奶酵种然后一起发酵大家看我刚刚快下去这一少了状态咱们现在你直接上网上去搜买皮子酸奶就是这种真奶皮子酸奶的它宣传涂涂开不出来不水跟奶皮子真的它宣传涂涂开不出来比我的多疼奶汤原来我也不要多少钱他们那主人给我捞了两这也有这送的大家在没买送在你那儿好费了满亭都是亏钱咱们什么时候要接来这事买这瓶小炸蛋你也没吃过买药专买吃我看这里面不买皮子买豆腐传油就各种口感的买味炸蛋肥炸而且它没那么起碼它就是那个汙汁又甜了我这个叫做钢骨头就是趁热锅肉的那口吃牛腥然后那一碗的萌骨奶油饺客12块钱这一带是250克半斤做红味的朋友可以比皮件啊一会儿我跟做红味的朋友说这个到底是什么不就是奶油了吗哎错它还不是纯奶油太挺有名了酸奶油我先买一口饺客怎么做的操场上牛奶挤出来放一大桶里自然发酵置防上湖湖中的这层就是饺客他们叫奶油其实它是酸奶也味道區指几厚准内蒙奶也挺豆的内蒙的奶油骨牛肉味内蒙的牛肉油骨牛奶味这就是那种抱着牛肯的感觉特别的香然后带着那种天然发酵清甜的酸这个我觉得比国外进口的一些酸奶油好吃而且它的售价应该是它的一半内蒙有很多可能这样的不用咱们内蒙黄不用进口腦好吃那我现在特别的不喜欢看那些面包店或者蛋糕店弄点酸奶油然后我这里面加酸奶油了把它拔拔拔拔多少钱酸奶油多少钱你试试内蒙的你看你能做到多少钱看我们家我最爱的牛肉的部位炭烤牛胸口我让它过加热骨125克35块钱我就说吧内蒙的牛肉都有奶味用在北京买的上上次买的都要香因为这个月份整好时他们内蒙牛肯最肥在牛载扬的剧节这就是那款标肉嗯而且这个是牛胸口一个牛身上只有一条胸口鸡鱼香就我刚才不是咬一块肥的你看的是肥又不是这种紧牛胸口它都是肢就是那个肥肉吃进去这都是肉肢的脆的对脆脆的一点都不膩这之前跟我从前炸奶家的粉丝老板这给他们家孩子出就是人家小孩出售小吃瘦肉我不差两个都不差那我们看一个真实这是上回带我去玩请到给我记得请到特差的姐妹带家粉丝我给她记得你和炸奶家作为回礼相逢了前两天又买了一次爱吃奶粉卡出来的像蛋白糖一样我在网上从来不买这种东西从来没有四年了我当年册平都没册平过这种东西因为网上很多种东西都是拿奶粉做的然后她配料表上给你标一个奶粉的不知道那种奶粉是什么东西但只有你吃过内蒙的烙蝶蝶就是内蒙奶粉做出来烙蝶蝶之火你在这儿什么时候不是说奶粉就都差而是说很多人去做烈质奶粉但是真的有好东西但是真的有好奶粉就像宝宝吃了奶粉的内蒙奶粉就是你先找个里面有织制默尔都不可能然后这个糖我要跟买大家安立一下它叫奶皮子糖15块钱你看这种外包装的你觉得就是那种菜式场货不太好看不知钱你吃一口是你完全没有吃过的味道它的口感特别像稍微偏用有的生气但它不是用奶粉你只要一般奶糖好一点人用奶油奶奶油奶然后加奶粉它这是纯奶奶皮脑的整体能够口感就更硬生巧一样里面加了它酥的紫酥的种子都脆脆的然后带的那股酥的轻香但没有酥的烟内味那么错整体都是解腻的这糖剧好除了安立点好多粉丝没有一个差品剧好吃我压不完准备把这个品过掉就整个特色好好吗我吃过不了最过不了点什么这太特色好吃了这品不知道大家记不记得是北京先活去来的有一个排钥骨的猫铃吧这把就是用你从乃皮的让中间过山渣我听了我建议你们就是那个店的主理人来那么尝试他们家这个好怎么会有这么好生的首先在乃皮它非常厚品质就要给你在北京买到的要好乃味也很浓观点是它中间的山渣钩面糊糊的真的是高特别浓特别浓的山渣烫人心皮的酸甜我那个口感这不咬得住好甜的怎么这么好吃口感真不一样咱们北京吃着一个乃皮是乃皮的山渣对他们家这个两东西是一个口感特别接近的口感现在皮子25块钱大家应该能看不到的状态我都有点愣暖我前面吃太多鱼之屁的现在如果淡淡一个烛一点在我这里是美味的那么吃一口这种还是像第一个产品一样就是没有吃这鱼之屁的产品一样乃娃报说怎么能这么弄我跟老爷问我到底内门的奶盒咱们在外面哪有什么区别就一个在弄两字农歇又农又厚其实你就是说你在这边买一个大盒的酸奶然后你擺烧这个我上一放就是秒差秒差全国各地所有哪些的那那门好多东西它其实没有什么特别复杂的家庭方式就是实财好出生再多吗就是在乃娃的乃娃的那门上很快就是农先了然后它没有新味对不臭吃完味噌上次来我老爷一个主堂没有主堂过来的时候我人都是吃主堂对吃味噌了今天孤的又有点疼我的味就现在一夜有点营允在孤的孤的孤的剩下的吃不了我就全打包蛋回家了今天的总结想跟两部分人说首先是我的粉丝大家不要再往上在下买了女性买那些拿着我视频挂羊头脉肉坑蒙鬼片的烈质奶食咱们大家不忍一忍你等春天夏天来内蒙长一长什么时候真正的好吃了你相信我一定不会后悔的第二部分想跟所有内蒙再做精致奶食店的老板说咱们一起努力把这些真正属于内蒙的味道内蒙的奶食带出内蒙甚至带向古外不然这么好的东西真糟的了"
+}

@@ -1,0 +1,401 @@
+{
+  "video_id": "7600588618209761913",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 378,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "江苏最不值得選的大學之一",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2.8,
+      "end": 4.24,
+      "text": "南京信息",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 4.24,
+      "end": 5.12,
+      "text": "公開拿學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 5.12,
+      "end": 6.96,
+      "text": "南性大不管是分數",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 6.96,
+      "end": 8.4,
+      "text": "還是明體都特別大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 8.4,
+      "end": 10.56,
+      "text": "甚至快趕上南游的粉了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.08,
+      "end": 12.64,
+      "text": "甚至在很多省",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.64,
+      "end": 14.0,
+      "text": "他跟南游一個粉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.0,
+      "end": 15.96,
+      "text": "他的王牌是大氣類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 15.96,
+      "end": 17.16,
+      "text": "計算機類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.16,
+      "end": 18.32,
+      "text": "電子信息類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.32,
+      "end": 20.08,
+      "text": "確實他的大氣專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.08,
+      "end": 21.44,
+      "text": "每年進到七項局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.44,
+      "end": 23.04,
+      "text": "確實排名全國第一",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.04,
+      "end": 24.6,
+      "text": "但是千項局能給多少錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 24.6,
+      "end": 26.96,
+      "text": "千項局這種事業編制能給多少錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 26.96,
+      "end": 29.0,
+      "text": "在江苏這江上海裡邊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 29.0,
+      "end": 30.2,
+      "text": "公司確實高點",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.2,
+      "end": 31.12,
+      "text": "但千萬錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.12,
+      "end": 31.96,
+      "text": "但你在北方",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 31.96,
+      "end": 33.0,
+      "text": "你在河北河南",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.0,
+      "end": 34.12,
+      "text": "山東能給多少錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 34.12,
+      "end": 35.64,
+      "text": "四五千萬錢到頭了吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.64,
+      "end": 36.56,
+      "text": "對就這樣嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.44,
+      "end": 39.36,
+      "text": "而他的計算機電子信息類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.36,
+      "end": 41.08,
+      "text": "你覺得會有哪個大廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.08,
+      "end": 41.96,
+      "text": "來這個學校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.96,
+      "end": 43.2,
+      "text": "招計算機電子嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.2,
+      "end": 44.08,
+      "text": "你都會有嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.08,
+      "end": 44.84,
+      "text": "會有嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.6,
+      "end": 46.8,
+      "text": "基本上沒有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 46.8,
+      "end": 47.72,
+      "text": "包括華為",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.72,
+      "end": 48.24,
+      "text": "騰訊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.24,
+      "end": 48.76,
+      "text": "小米",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.76,
+      "end": 49.28,
+      "text": "阿里",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.28,
+      "end": 49.8,
+      "text": "美團",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.8,
+      "end": 50.36,
+      "text": "抖音",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.36,
+      "end": 52.44,
+      "text": "你覺得哪個大廠會來招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 52.44,
+      "end": 53.24,
+      "text": "每個大廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 53.24,
+      "end": 55.08,
+      "text": "每年去哪些大學招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 55.08,
+      "end": 56.56,
+      "text": "甚至每個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.56,
+      "end": 58.4,
+      "text": "進這個企業的人數都能告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.4,
+      "end": 60.0,
+      "text": "哪個企業去那學校招的多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.0,
+      "end": 60.6,
+      "text": "有嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.6,
+      "end": 61.48,
+      "text": "沒有吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.48,
+      "end": 63.52,
+      "text": "所以不要覺得名氣大學就得選",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.52,
+      "end": 64.28,
+      "text": "不要聽別人說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 64.28,
+      "end": 65.68,
+      "text": "什麼男性大的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 65.68,
+      "end": 67.28,
+      "text": "這個大計跟清華一個檔次",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.28,
+      "end": 68.44,
+      "text": "純扯檔的那是",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 68.44,
+      "end": 70.0,
+      "text": "所以選大學別看這個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.0,
+      "end": 71.68,
+      "text": "每個省的每個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 71.68,
+      "end": 73.16,
+      "text": "畢業有什麼好企業招品",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 73.16,
+      "end": 73.8,
+      "text": "招的多不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 73.8,
+      "end": 74.96,
+      "text": "我都想告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.96,
+      "end": 76.2,
+      "text": "你想知道那個大學",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "江苏最不值得選的大學之一南京信息公開拿學南性大不管是分數還是明體都特別大甚至快趕上南游的粉了甚至在很多省他跟南游一個粉他的王牌是大氣類計算機類電子信息類確實他的大氣專業每年進到七項局確實排名全國第一但是千項局能給多少錢千項局這種事業編制能給多少錢在江苏這江上海裡邊公司確實高點但千萬錢但你在北方你在河北河南山東能給多少錢四五千萬錢到頭了吧對就這樣嗎而他的計算機電子信息類你覺得會有哪個大廠來這個學校招計算機電子嗎你都會有嗎會有嗎基本上沒有包括華為騰訊小米阿里美團抖音你覺得哪個大廠會來招每個大廠每年去哪些大學招甚至每個大學進這個企業的人數都能告訴你哪個企業去那學校招的多有嗎沒有吧所以不要覺得名氣大學就得選不要聽別人說什麼男性大的這個大計跟清華一個檔次純扯檔的那是所以選大學別看這個每個省的每個大學畢業有什麼好企業招品招的多不多我都想告訴你你想知道那個大學"
+}

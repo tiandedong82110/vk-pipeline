@@ -1,0 +1,1472 @@
+{
+  "video_id": "7645140894844487281_河南一本大学分析",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 1639,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.52,
+      "text": "河南省除了華北屬於水平大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 3.52,
+      "end": 5.04,
+      "text": "還有河南理工",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 5.04,
+      "end": 7.92,
+      "text": "再加半個河南科技大學以外",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 7.92,
+      "end": 10.92,
+      "text": "河南的其他一本都不太哲學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.92,
+      "end": 13.52,
+      "text": "華水就業好 華水就業超級好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.52,
+      "end": 16.28,
+      "text": "這需要在很多省份55656567",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 16.28,
+      "end": 17.92,
+      "text": "甚至中央合作500億",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.92,
+      "end": 18.76,
+      "text": "可以這麼跟你說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.76,
+      "end": 20.52,
+      "text": "他絕對不比600%借差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.52,
+      "end": 23.36,
+      "text": "還有河南理工大學就業好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 23.36,
+      "end": 25.36,
+      "text": "河南理工不管是電網",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.36,
+      "end": 27.92,
+      "text": "還是發電揚器 都超級正可",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.96,
+      "end": 29.4,
+      "text": "還有行業 沒探行業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 29.4,
+      "end": 30.28,
+      "text": "進的超級多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.28,
+      "end": 33.32,
+      "text": "比如進的神華 進的神文源的超渡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.32,
+      "end": 34.08,
+      "text": "除此之外",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 34.08,
+      "end": 35.96,
+      "text": "河南科大學也還行",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.96,
+      "end": 39.08,
+      "text": "一對選校走成借的黃武軍校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.08,
+      "end": 40.92,
+      "text": "只能說也還行",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.92,
+      "end": 41.96,
+      "text": "比如他們年紀的表多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.96,
+      "end": 43.48,
+      "text": "像綠州 綠州 哈州",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 43.48,
+      "end": 45.0,
+      "text": "人們們向都來招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.0,
+      "end": 47.68,
+      "text": "包括他的招聘會 專長招聘會",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.68,
+      "end": 49.84,
+      "text": "全國走上起都來招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.84,
+      "end": 52.92,
+      "text": "但是福利貸愈確實不是特別高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 52.92,
+      "end": 55.56,
+      "text": "這種傳統的裝備知道也雖然陽光起",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 55.56,
+      "end": 57.56,
+      "text": "但是福利貸愈跟電力鐵路捨比",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.56,
+      "end": 58.76,
+      "text": "確實比不過",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.76,
+      "end": 61.36,
+      "text": "包括洛州 洛州是中國最大的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.36,
+      "end": 62.6,
+      "text": "州城企業 對不對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 62.6,
+      "end": 64.36,
+      "text": "來著招聘特別度",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 64.36,
+      "end": 66.56,
+      "text": "但是福利貸愈確實一般般",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 66.56,
+      "end": 68.76,
+      "text": "本科大概四五千塊錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 68.76,
+      "end": 70.12,
+      "text": "碩士大概六千塊錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.12,
+      "end": 71.44,
+      "text": "當然洛州也招研發港",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 71.44,
+      "end": 74.52,
+      "text": "洛州招研發港了下線河北工業大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.52,
+      "end": 76.84,
+      "text": "普通的一本大學只能幹生產",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 76.84,
+      "end": 78.96,
+      "text": "更為修 更基層的技術港",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.96,
+      "end": 81.0,
+      "text": "有興趣的可以給洛州的人事",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.0,
+      "end": 82.8,
+      "text": "打電話也認為知道了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.8,
+      "end": 84.36,
+      "text": "全國走上起當然都來招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.36,
+      "end": 84.88,
+      "text": "都來招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.88,
+      "end": 86.88,
+      "text": "但是工資確實一般般",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 86.92,
+      "end": 88.24,
+      "text": "端南的其他一本大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 88.24,
+      "end": 89.52,
+      "text": "就不太值得選了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 89.52,
+      "end": 90.88,
+      "text": "比如河南大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 90.88,
+      "end": 94.04,
+      "text": "河南大學雖然說點還是挺多的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 94.04,
+      "end": 96.32,
+      "text": "包括河南大學考工業的也",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 96.32,
+      "end": 98.0,
+      "text": "比如河南工業考試",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 98.0,
+      "end": 99.96,
+      "text": "他排全省第三",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.96,
+      "end": 101.8,
+      "text": "但是具體來招聘的別的專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.8,
+      "end": 104.16,
+      "text": "像電器機械子動畫 旋旋電子的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 104.16,
+      "end": 106.12,
+      "text": "基本上就沒啥好起來招聘了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 106.12,
+      "end": 108.68,
+      "text": "來招了比如福島班的呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 108.68,
+      "end": 110.08,
+      "text": "或者是信箱狀學的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 110.08,
+      "end": 111.72,
+      "text": "或者福島班的呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 111.72,
+      "end": 113.32,
+      "text": "基本上工客們也很容易",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 113.32,
+      "end": 116.04,
+      "text": "河南貴大學糧式不高校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 116.04,
+      "end": 117.68,
+      "text": "王牌瑞也是食品",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 117.68,
+      "end": 118.8,
+      "text": "算是糧式不高校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 118.8,
+      "end": 121.16,
+      "text": "但是你去看一下中糧 中處糧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 121.16,
+      "end": 123.52,
+      "text": "美麗校招能進的人很少很少",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 123.52,
+      "end": 124.84,
+      "text": "只有幾個拔家的能進去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 124.84,
+      "end": 126.2,
+      "text": "大部分去不了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 126.2,
+      "end": 127.76,
+      "text": "大部分孩子進個食品廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 127.76,
+      "end": 130.04,
+      "text": "什麼普羅興店分廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 130.04,
+      "end": 131.72,
+      "text": "什麼製藥廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 131.72,
+      "end": 133.32,
+      "text": "的醬油廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 133.32,
+      "end": 134.8,
+      "text": "什麼糧食廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 134.8,
+      "end": 135.8,
+      "text": "方便面廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 135.8,
+      "end": 137.36,
+      "text": "養豬廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 137.36,
+      "end": 138.92,
+      "text": "或者是白酒廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 138.92,
+      "end": 140.44,
+      "text": "或者是麵粉廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 140.44,
+      "end": 141.76,
+      "text": "什麼暗激酵母廠啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 141.76,
+      "end": 143.4,
+      "text": "大多的去種層單位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 143.4,
+      "end": 145.36,
+      "text": "鄭州清貴大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 145.36,
+      "end": 147.04,
+      "text": "跟河南農大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 147.04,
+      "end": 149.48,
+      "text": "這兩個院校是淹草高校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 149.48,
+      "end": 151.56,
+      "text": "這一日就是他們的淹草專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 151.56,
+      "end": 153.28,
+      "text": "進到淹草的比例",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 153.28,
+      "end": 155.04,
+      "text": "確實將近一半的孩子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 155.04,
+      "end": 157.28,
+      "text": "能進中淹工業全廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 157.28,
+      "end": 158.72,
+      "text": "但是盡量不要選",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 158.72,
+      "end": 159.84,
+      "text": "因為他淹草專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 159.84,
+      "end": 161.88,
+      "text": "他不像電氣積極的棕化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 161.88,
+      "end": 163.08,
+      "text": "電氣積極的棕化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 163.08,
+      "end": 163.84,
+      "text": "你這個行業不要",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 163.84,
+      "end": 164.48,
+      "text": "我去那個行業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 164.48,
+      "end": 165.84,
+      "text": "那個行業不要我去那個行業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 165.84,
+      "end": 167.04,
+      "text": "但是淹草專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 167.04,
+      "end": 168.36,
+      "text": "你只要進不了中淹",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 168.36,
+      "end": 169.16,
+      "text": "你沒退入",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 169.16,
+      "end": 170.12,
+      "text": "他沒有退入",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 170.12,
+      "end": 171.72,
+      "text": "而且有興趣你可以看看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 171.72,
+      "end": 172.76,
+      "text": "因為每個央國企",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 172.76,
+      "end": 174.36,
+      "text": "每年去哪兒帶來州",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 174.36,
+      "end": 175.8,
+      "text": "每個大學找幾個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 175.8,
+      "end": 176.52,
+      "text": "每個專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 176.52,
+      "end": 177.68,
+      "text": "找幾人都有數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 177.68,
+      "end": 178.28,
+      "text": "我告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 178.28,
+      "end": 179.84,
+      "text": "就連中淹工業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 179.84,
+      "end": 180.96,
+      "text": "每年招的比較多的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 180.96,
+      "end": 182.6,
+      "text": "都是電氣積極限棕化的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 182.6,
+      "end": 183.56,
+      "text": "不是淹草的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 183.56,
+      "end": 185.72,
+      "text": "這就是河南的一本大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 185.72,
+      "end": 186.84,
+      "text": "河南有幾個二本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 186.84,
+      "end": 188.0,
+      "text": "比如鄭州航",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 188.0,
+      "end": 189.28,
+      "text": "州州航就要超級好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 189.28,
+      "end": 191.24,
+      "text": "這需要在河南村高點",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 191.24,
+      "end": 192.6,
+      "text": "有5456",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 192.6,
+      "end": 193.32,
+      "text": "別的這種分析",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 193.32,
+      "end": 194.8,
+      "text": "別的地方大概在500分左右",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 194.8,
+      "end": 196.96,
+      "text": "就業絕對不贏559差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 196.96,
+      "end": 197.76,
+      "text": "鄭州航",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 197.76,
+      "end": 198.6,
+      "text": "你們可以看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 198.6,
+      "end": 200.48,
+      "text": "他聚集的聚集數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 200.48,
+      "end": 201.84,
+      "text": "全國氛圍內",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 201.84,
+      "end": 203.84,
+      "text": "一共有那麼七八個二本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 203.84,
+      "end": 204.96,
+      "text": "別看那麼500分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 204.96,
+      "end": 206.28,
+      "text": "就業絕對不贏",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 206.28,
+      "end": 207.64,
+      "text": "白酒茶會說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 207.64,
+      "end": 210.16,
+      "text": "還有一個叫河南工學院的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 210.16,
+      "end": 211.16,
+      "text": "你看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 211.16,
+      "end": 212.76,
+      "text": "這個需要的招兵會",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 212.76,
+      "end": 214.12,
+      "text": "20年秋招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 214.12,
+      "end": 216.2,
+      "text": "這學校98個比也生",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 216.2,
+      "end": 217.48,
+      "text": "有9這個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 217.48,
+      "end": 219.24,
+      "text": "只是去到電欄企業了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 219.24,
+      "end": 220.84,
+      "text": "去的確是距離超級高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 220.84,
+      "end": 223.08,
+      "text": "但是電欄企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 223.08,
+      "end": 224.04,
+      "text": "他不像別的企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 224.04,
+      "end": 225.2,
+      "text": "像護臉王企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 225.2,
+      "end": 226.28,
+      "text": "新年人企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 226.28,
+      "end": 227.68,
+      "text": "或者是手機行業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 227.68,
+      "end": 229.8,
+      "text": "要把他們可能照研發港比較多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 229.8,
+      "end": 230.88,
+      "text": "但是這種電欄企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 230.88,
+      "end": 231.76,
+      "text": "大多照的什麼",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 231.76,
+      "end": 233.12,
+      "text": "大多照的是生產",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 233.16,
+      "end": 235.16,
+      "text": "至少銷售比較多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 235.16,
+      "end": 236.48,
+      "text": "包括看招兵會",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 236.48,
+      "end": 237.72,
+      "text": "什麼湖北的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 237.72,
+      "end": 239.2,
+      "text": "湖南的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 239.2,
+      "end": 242.24,
+      "text": "包括江蘇大廣東的電欄企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 242.24,
+      "end": 242.92,
+      "text": "都來招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 242.92,
+      "end": 243.48,
+      "text": "都來招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 243.48,
+      "end": 244.28,
+      "text": "而大部分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 244.28,
+      "end": 245.28,
+      "text": "招在這工藝",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 245.28,
+      "end": 246.44,
+      "text": "招在這銷售",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 246.44,
+      "end": 247.4,
+      "text": "招在生產",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.4,
+      "end": 248.6,
+      "text": "招激增崗位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 248.6,
+      "end": 249.92,
+      "text": "又不是這麼好揚國企",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 249.92,
+      "end": 250.56,
+      "text": "揚國企的話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 250.56,
+      "end": 251.4,
+      "text": "有活力帶領",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 251.4,
+      "end": 252.68,
+      "text": "五重普通明起",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 252.68,
+      "end": 254.2,
+      "text": "又沒什麼太高的活力帶領",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 254.2,
+      "end": 255.0,
+      "text": "大部分呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 255.0,
+      "end": 255.6,
+      "text": "就四千塊錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 255.6,
+      "end": 256.32,
+      "text": "五千塊錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 256.32,
+      "end": 257.16,
+      "text": "對不對",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 257.16,
+      "end": 258.76,
+      "text": "所以找工作去容易",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 258.76,
+      "end": 260.52,
+      "text": "但是他所有的行業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 260.52,
+      "end": 261.56,
+      "text": "未來推薦",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 261.56,
+      "end": 263.0,
+      "text": "甚至你去看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 263.04,
+      "end": 264.68,
+      "text": "電欄界的黃母軍校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 264.68,
+      "end": 266.12,
+      "text": "哈爾濱利用大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 266.12,
+      "end": 267.88,
+      "text": "電欄界的黃母軍校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 267.88,
+      "end": 269.36,
+      "text": "但是哈里公的電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 269.36,
+      "end": 270.52,
+      "text": "沒有人會去電欄企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 270.52,
+      "end": 271.32,
+      "text": "幹生產",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 271.32,
+      "end": 272.24,
+      "text": "幹銷售",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 272.24,
+      "end": 273.16,
+      "text": "幹賣電欄的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 273.16,
+      "end": 274.68,
+      "text": "大多去的別的行業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 274.68,
+      "end": 275.88,
+      "text": "因為電欄的行業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 275.88,
+      "end": 276.44,
+      "text": "舉動了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 276.44,
+      "end": 277.84,
+      "text": "他根本就不怎麼招研發",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 277.84,
+      "end": 280.16,
+      "text": "而這就咬多的生產銷售港多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 280.16,
+      "end": 281.6,
+      "text": "所以哈里公的電器專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 281.6,
+      "end": 283.32,
+      "text": "沒有任何人會去電欄企業的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 283.32,
+      "end": 284.36,
+      "text": "黃母軍校也不清",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 284.36,
+      "end": 285.48,
+      "text": "黃母軍校也不去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 285.48,
+      "end": 286.76,
+      "text": "還有中原工序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 286.76,
+      "end": 287.52,
+      "text": "中原工序",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 287.52,
+      "end": 290.08,
+      "text": "要改名河南電影科大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 290.08,
+      "end": 291.48,
+      "text": "別說你中原工序案了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 291.52,
+      "end": 293.08,
+      "text": "就算你考到很著一本大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 293.08,
+      "end": 294.64,
+      "text": "甚至你考到了貴電",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 294.64,
+      "end": 296.08,
+      "text": "你去看一下貴電去了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 296.08,
+      "end": 297.24,
+      "text": "什麼單位去了幾個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 297.24,
+      "end": 298.72,
+      "text": "就連貴電的計算機",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 298.72,
+      "end": 300.12,
+      "text": "電子都快撐不住了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 300.12,
+      "end": 301.64,
+      "text": "更不要說你是普通二本學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 301.64,
+      "end": 302.28,
+      "text": "計算機電子了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 302.28,
+      "end": 303.12,
+      "text": "純鬥論",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 303.12,
+      "end": 304.68,
+      "text": "這就是河南大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 304.68,
+      "end": 306.84,
+      "text": "每個省的每一個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 306.84,
+      "end": 307.88,
+      "text": "有什麼企業招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 307.88,
+      "end": 308.92,
+      "text": "招的多不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 308.92,
+      "end": 310.24,
+      "text": "你都能在我家長",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 310.24,
+      "end": 312.04,
+      "text": "宣找到就業數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 312.04,
+      "end": 313.8,
+      "text": "當你知道了每個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 313.8,
+      "end": 315.8,
+      "text": "去了什麼單位去了多不多之後",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 315.8,
+      "end": 317.24,
+      "text": "你會發現很多大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 317.24,
+      "end": 318.12,
+      "text": "分入超級高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 318.12,
+      "end": 319.32,
+      "text": "就越超級的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 319.32,
+      "end": 320.48,
+      "text": "反而有些大學呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 320.52,
+      "end": 321.44,
+      "text": "分入很低",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 321.44,
+      "end": 322.12,
+      "text": "明顯不大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 322.12,
+      "end": 323.32,
+      "text": "但是就越超級好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 323.32,
+      "end": 324.92,
+      "text": "你想知道哪個成了哪個大學",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "河南省除了華北屬於水平大學還有河南理工再加半個河南科技大學以外河南的其他一本都不太哲學華水就業好 華水就業超級好這需要在很多省份55656567甚至中央合作500億可以這麼跟你說他絕對不比600%借差還有河南理工大學就業好河南理工不管是電網還是發電揚器 都超級正可還有行業 沒探行業進的超級多比如進的神華 進的神文源的超渡除此之外河南科大學也還行一對選校走成借的黃武軍校只能說也還行比如他們年紀的表多像綠州 綠州 哈州人們們向都來招包括他的招聘會 專長招聘會全國走上起都來招但是福利貸愈確實不是特別高這種傳統的裝備知道也雖然陽光起但是福利貸愈跟電力鐵路捨比確實比不過包括洛州 洛州是中國最大的州城企業 對不對來著招聘特別度但是福利貸愈確實一般般本科大概四五千塊錢碩士大概六千塊錢當然洛州也招研發港洛州招研發港了下線河北工業大學普通的一本大學只能幹生產更為修 更基層的技術港有興趣的可以給洛州的人事打電話也認為知道了全國走上起當然都來招都來招但是工資確實一般般端南的其他一本大學就不太值得選了比如河南大學河南大學雖然說點還是挺多的包括河南大學考工業的也比如河南工業考試他排全省第三但是具體來招聘的別的專業像電器機械子動畫 旋旋電子的基本上就沒啥好起來招聘了來招了比如福島班的呀或者是信箱狀學的或者福島班的呀基本上工客們也很容易河南貴大學糧式不高校王牌瑞也是食品算是糧式不高校但是你去看一下中糧 中處糧美麗校招能進的人很少很少只有幾個拔家的能進去大部分去不了大部分孩子進個食品廠啊什麼普羅興店分廠啊什麼製藥廠啊的醬油廠啊什麼糧食廠啊方便面廠啊養豬廠啊或者是白酒廠啊或者是麵粉廠啊什麼暗激酵母廠啊大多的去種層單位鄭州清貴大學跟河南農大這兩個院校是淹草高校這一日就是他們的淹草專業進到淹草的比例確實將近一半的孩子能進中淹工業全廠但是盡量不要選因為他淹草專業他不像電氣積極的棕化電氣積極的棕化你這個行業不要我去那個行業那個行業不要我去那個行業但是淹草專業你只要進不了中淹你沒退入他沒有退入而且有興趣你可以看看因為每個央國企每年去哪兒帶來州每個大學找幾個人每個專業找幾人都有數據我告訴你就連中淹工業每年招的比較多的都是電氣積極限棕化的不是淹草的這就是河南的一本大學河南有幾個二本比如鄭州航州州航就要超級好這需要在河南村高點有5456別的這種分析別的地方大概在500分左右就業絕對不贏559差鄭州航你們可以看一下他聚集的聚集數據全國氛圍內一共有那麼七八個二本別看那麼500分就業絕對不贏白酒茶會說還有一個叫河南工學院的你看一下這個需要的招兵會20年秋招這學校98個比也生有9這個人只是去到電欄企業了去的確是距離超級高但是電欄企業他不像別的企業像護臉王企業新年人企業或者是手機行業要把他們可能照研發港比較多但是這種電欄企業大多照的什麼大多照的是生產至少銷售比較多包括看招兵會什麼湖北的湖南的包括江蘇大廣東的電欄企業都來招都來招而大部分招在這工藝招在這銷售招在生產招激增崗位又不是這麼好揚國企揚國企的話有活力帶領五重普通明起又沒什麼太高的活力帶領大部分呢就四千塊錢五千塊錢對不對所以找工作去容易但是他所有的行業未來推薦甚至你去看一下電欄界的黃母軍校哈爾濱利用大學電欄界的黃母軍校但是哈里公的電器沒有人會去電欄企業幹生產幹銷售幹賣電欄的大多去的別的行業因為電欄的行業舉動了他根本就不怎麼招研發而這就咬多的生產銷售港多所以哈里公的電器專業沒有任何人會去電欄企業的黃母軍校也不清黃母軍校也不去還有中原工序中原工序要改名河南電影科大學別說你中原工序案了就算你考到很著一本大學甚至你考到了貴電你去看一下貴電去了什麼單位去了幾個人就連貴電的計算機電子都快撐不住了更不要說你是普通二本學計算機電子了純鬥論這就是河南大學每個省的每一個大學有什麼企業招招的多不多你都能在我家長宣找到就業數據當你知道了每個大學去了什麼單位去了多不多之後你會發現很多大學分入超級高就越超級的反而有些大學呢分入很低明顯不大但是就越超級好你想知道哪個成了哪個大學"
+}

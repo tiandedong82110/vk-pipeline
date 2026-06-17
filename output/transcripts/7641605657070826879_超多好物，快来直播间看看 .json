@@ -1,0 +1,114 @@
+{
+  "video_id": "7641605657070826879_超多好物，快来直播间看看 ",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 123,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.94,
+      "text": "比如你能去五百七 能去到五十个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 2.94,
+      "end": 6.28,
+      "text": "你一定会去查这个大学的报言论",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 6.28,
+      "end": 10.64,
+      "text": "升学率 学科评估排名 软科排名",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.64,
+      "end": 11.68,
+      "text": "你一定会查的几",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.68,
+      "end": 14.2,
+      "text": "你一定会查的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.2,
+      "end": 16.16,
+      "text": "你一定会查的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 16.16,
+      "end": 19.84,
+      "text": "对不对 对不对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 19.84,
+      "end": 21.24,
+      "text": "查完之后 哎呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.24,
+      "end": 22.36,
+      "text": "比如我去 我去那",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 22.36,
+      "end": 24.4,
+      "text": "这几句大学 报名率高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 24.4,
+      "end": 26.68,
+      "text": "升率高 学科排名高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 26.68,
+      "end": 27.96,
+      "text": "软科排名高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.96,
+      "end": 29.56,
+      "text": "哎 我查完了 我查完了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 29.84,
+      "end": 30.64,
+      "text": "对不对",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.64,
+      "end": 32.24,
+      "text": "然后给他们开个训",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "比如你能去五百七 能去到五十个大学你一定会去查这个大学的报言论升学率 学科评估排名 软科排名你一定会查的几你一定会查的你一定会查的对不对 对不对查完之后 哎呀比如我去 我去那这几句大学 报名率高升率高 学科排名高软科排名高哎 我查完了 我查完了对不对然后给他们开个训"
+}

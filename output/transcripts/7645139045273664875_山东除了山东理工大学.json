@@ -1,0 +1,1535 @@
+{
+  "video_id": "7645139045273664875_山东除了山东理工大学",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 1520,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": "山東除了山東理工大學以外",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 3.68,
+      "end": 7.12,
+      "text": "山東的其他一本大學都不太著急",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 7.12,
+      "end": 10.0,
+      "text": "比如企業大學、清了大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.0,
+      "end": 11.52,
+      "text": "千兩年近得比較多的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 11.52,
+      "end": 12.96,
+      "text": "海爾海信技隊比較多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.96,
+      "end": 13.68,
+      "text": "但是沒用啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.68,
+      "end": 15.44,
+      "text": "海爾海信這兩年雙飛大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 15.44,
+      "end": 16.0,
+      "text": "一個不要啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 16.0,
+      "end": 16.72,
+      "text": "一個不要啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 16.72,
+      "end": 18.4,
+      "text": "海信也是雙飛一個不要",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.4,
+      "end": 19.36,
+      "text": "別的單位技隊比較多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 19.36,
+      "end": 20.24,
+      "text": "因為銀行啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.24,
+      "end": 22.4,
+      "text": "化工廠銀行商的一般般了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 22.72,
+      "end": 24.64,
+      "text": "只是因為在清島有醫學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 24.64,
+      "end": 25.68,
+      "text": "有法學比較厲害",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.68,
+      "end": 27.44,
+      "text": "所以整體分數很高很高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.44,
+      "end": 28.96,
+      "text": "但是它的功課專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 28.96,
+      "end": 30.72,
+      "text": "就業絕對對不起的分數",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.72,
+      "end": 32.24,
+      "text": "山東可以大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 32.24,
+      "end": 33.44,
+      "text": "山東可以大學說出話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 33.44,
+      "end": 34.56,
+      "text": "就業還可以",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 34.88,
+      "end": 36.56,
+      "text": "比如你看一下它的電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 36.56,
+      "end": 37.32,
+      "text": "機器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.32,
+      "end": 38.24,
+      "text": "自動化專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 38.24,
+      "end": 39.6,
+      "text": "分別去了什麼單位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.6,
+      "end": 40.32,
+      "text": "去了幾個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 40.32,
+      "end": 41.52,
+      "text": "就業還可以",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.52,
+      "end": 44.32,
+      "text": "但是你去看一下山東理工大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.32,
+      "end": 45.68,
+      "text": "每個專業去了什麼單位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 45.68,
+      "end": 46.32,
+      "text": "去了幾個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 46.32,
+      "end": 47.68,
+      "text": "基本上跟它一模一樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.68,
+      "end": 48.48,
+      "text": "一模一樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.48,
+      "end": 50.6,
+      "text": "但是山東理工大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.6,
+      "end": 51.48,
+      "text": "比山東科技",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 51.48,
+      "end": 52.92,
+      "text": "分了第三次數字了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 52.92,
+      "end": 53.84,
+      "text": "對吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 54.52,
+      "end": 56.44,
+      "text": "不過山東科技有幾個專業可以",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.44,
+      "end": 57.04,
+      "text": "比山東原",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.08,
+      "end": 58.6,
+      "text": "山東原有安全",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.6,
+      "end": 59.24,
+      "text": "採礦",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 59.24,
+      "end": 60.2,
+      "text": "還有地址訂單班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.2,
+      "end": 61.32,
+      "text": "確實現在不錯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.32,
+      "end": 62.52,
+      "text": "它分了最低的專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 62.52,
+      "end": 63.72,
+      "text": "反而是下筆超級高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.72,
+      "end": 65.12,
+      "text": "當然假如你想去山東的話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 65.12,
+      "end": 66.32,
+      "text": "假如你能出什麼話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 66.32,
+      "end": 67.44,
+      "text": "還有幾個分動地的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.44,
+      "end": 71.12,
+      "text": "清島科技向焦類的黃普軍校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 71.12,
+      "end": 72.12,
+      "text": "就是個校伙",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 72.92,
+      "end": 74.12,
+      "text": "每年確實",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 74.12,
+      "end": 75.6,
+      "text": "每年罪的的招兵會",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 75.6,
+      "end": 76.52,
+      "text": "秋極招聘",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 76.52,
+      "end": 77.88,
+      "text": "向焦類的好企也都來著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 77.88,
+      "end": 78.88,
+      "text": "什麼賽倫集團",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.88,
+      "end": 79.52,
+      "text": "林陸倫胎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.52,
+      "end": 80.92,
+      "text": "司角倫胎都來著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.2,
+      "end": 81.76,
+      "text": "確實都來著",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 81.76,
+      "end": 82.64,
+      "text": "那能夠給多少錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.64,
+      "end": 84.28,
+      "text": "本科四千五",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.28,
+      "end": 85.84,
+      "text": "碩士六千塊錢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 85.84,
+      "end": 86.56,
+      "text": "不就這樣嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 87.52,
+      "end": 89.2,
+      "text": "而且相交企業雄不利待於嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 89.2,
+      "end": 90.28,
+      "text": "沒什麼不利待於",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 90.28,
+      "end": 92.72,
+      "text": "所以名氣超大就業很一般的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 92.72,
+      "end": 94.28,
+      "text": "然後是幾年大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 94.28,
+      "end": 95.84,
+      "text": "幾年大學沒想要特色",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 95.84,
+      "end": 97.04,
+      "text": "每年來招聘的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 97.04,
+      "end": 98.12,
+      "text": "基本都是普通企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 98.12,
+      "end": 99.08,
+      "text": "什麼只要廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.08,
+      "end": 99.88,
+      "text": "建材廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.88,
+      "end": 100.84,
+      "text": "水泥廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 100.84,
+      "end": 101.8,
+      "text": "剛爹廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.8,
+      "end": 103.96,
+      "text": "工地人物業管理公司",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 103.96,
+      "end": 105.28,
+      "text": "幾年二劑床",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 105.28,
+      "end": 106.56,
+      "text": "幾年二劑床不錯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 106.56,
+      "end": 107.88,
+      "text": "幾年二劑床不錯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.88,
+      "end": 110.56,
+      "text": "是一個傳統的機械的制造業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 110.56,
+      "end": 111.32,
+      "text": "確實有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 111.32,
+      "end": 112.72,
+      "text": "但是能經得很少",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 112.72,
+      "end": 114.64,
+      "text": "每年招聘的都是幾個單位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 114.64,
+      "end": 115.44,
+      "text": "什麼只要廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 115.44,
+      "end": 117.08,
+      "text": "工地人花工茶多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 117.08,
+      "end": 118.68,
+      "text": "廣場裡公大學就不能說了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 118.68,
+      "end": 120.0,
+      "text": "招聘最好的單位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 120.0,
+      "end": 121.44,
+      "text": "官方信任的告訴你們",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 121.44,
+      "end": 122.52,
+      "text": "假如交配的最好的單位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 122.52,
+      "end": 123.36,
+      "text": "中鐵二劑",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 123.36,
+      "end": 123.8,
+      "text": "工地人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 123.8,
+      "end": 124.84,
+      "text": "中電鍵工地人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 124.84,
+      "end": 126.12,
+      "text": "貌財險保險公司的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 126.12,
+      "end": 127.16,
+      "text": "七路歸大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 127.16,
+      "end": 128.0,
+      "text": "網紅演校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 128.0,
+      "end": 129.32,
+      "text": "名氣超大就業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 129.32,
+      "end": 130.2,
+      "text": "沒啥就業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 130.2,
+      "end": 132.36,
+      "text": "甚至他說他保密專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 132.36,
+      "end": 133.52,
+      "text": "每年九十個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 133.52,
+      "end": 135.2,
+      "text": "能進保密局十六個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 135.2,
+      "end": 136.6,
+      "text": "能進中國兵器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 136.6,
+      "end": 137.2,
+      "text": "中國電客",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 137.2,
+      "end": 137.56,
+      "text": "我告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 137.56,
+      "end": 138.72,
+      "text": "這數據大概是假的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 138.72,
+      "end": 140.4,
+      "text": "首先你看一下國際保密局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 140.4,
+      "end": 141.4,
+      "text": "國家保密局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 141.4,
+      "end": 142.84,
+      "text": "每個二劑單位的招聘數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 142.84,
+      "end": 143.6,
+      "text": "你看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 143.6,
+      "end": 144.6,
+      "text": "全國的保密局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 144.6,
+      "end": 145.56,
+      "text": "也就照個一兩百人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 145.56,
+      "end": 146.48,
+      "text": "全國照一兩百人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 146.48,
+      "end": 146.88,
+      "text": "照什麼樣",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 146.88,
+      "end": 147.64,
+      "text": "照計算機類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 147.64,
+      "end": 148.16,
+      "text": "法學類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 148.16,
+      "end": 148.64,
+      "text": "財快類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 148.64,
+      "end": 149.44,
+      "text": "經濟類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 149.44,
+      "end": 150.08,
+      "text": "計算機類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 150.08,
+      "end": 151.68,
+      "text": "全國也有照個似乎神",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 151.68,
+      "end": 152.76,
+      "text": "你平常你們學校",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 152.76,
+      "end": 154.16,
+      "text": "就有十六個人進保密局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.16,
+      "end": 154.96,
+      "text": "別的學校的計算機",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 154.96,
+      "end": 156.56,
+      "text": "就進不了保密局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 156.56,
+      "end": 157.84,
+      "text": "還有他進中國兵器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 157.84,
+      "end": 158.52,
+      "text": "中國電客",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 158.52,
+      "end": 159.6,
+      "text": "代表率也會假的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 159.6,
+      "end": 161.12,
+      "text": "首先中國電子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 161.12,
+      "end": 162.28,
+      "text": "中國電客作為",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 162.28,
+      "end": 163.76,
+      "text": "福利代表最早聯合器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 163.76,
+      "end": 165.16,
+      "text": "普通二劑的每資格",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 165.16,
+      "end": 166.32,
+      "text": "普通二劑進不去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 166.32,
+      "end": 167.76,
+      "text": "各不算其中工業了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 167.76,
+      "end": 168.96,
+      "text": "包括中國兵器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 168.96,
+      "end": 169.32,
+      "text": "工業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 169.32,
+      "end": 171.32,
+      "text": "中國兵器裝備的招聘大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 171.32,
+      "end": 173.0,
+      "text": "除了九八五二二",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 173.0,
+      "end": 174.28,
+      "text": "再加上兵工器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 174.28,
+      "end": 175.32,
+      "text": "再加上煙大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 175.32,
+      "end": 176.6,
+      "text": "實行工業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 176.6,
+      "end": 177.28,
+      "text": "還有哈里公",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 177.28,
+      "end": 178.04,
+      "text": "還有幾個二本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 178.04,
+      "end": 179.04,
+      "text": "還有幾個三本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 179.04,
+      "end": 180.44,
+      "text": "但是根本沒有起入工業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 180.44,
+      "end": 181.6,
+      "text": "沒有起入工業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 181.6,
+      "end": 183.68,
+      "text": "包括你看企業工業大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 183.68,
+      "end": 184.68,
+      "text": "最大的招聘位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 184.68,
+      "end": 185.64,
+      "text": "秋招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 185.64,
+      "end": 186.2,
+      "text": "企業工業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 186.2,
+      "end": 186.96,
+      "text": "報告都告訴你們",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 186.96,
+      "end": 187.48,
+      "text": "來招聘的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 187.48,
+      "end": 188.48,
+      "text": "沒什麼好起來招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 188.48,
+      "end": 189.72,
+      "text": "沒什麼好企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 189.72,
+      "end": 191.64,
+      "text": "你看一下他招聘了幾千個企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 191.64,
+      "end": 192.8,
+      "text": "你看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 192.8,
+      "end": 193.76,
+      "text": "啥好企業都沒有",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 193.76,
+      "end": 195.2,
+      "text": "根本就沒有軍工的企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 195.2,
+      "end": 195.76,
+      "text": "來招聘的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 195.76,
+      "end": 197.0,
+      "text": "都是什麼招銷售的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 197.0,
+      "end": 197.96,
+      "text": "招服務員的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 197.96,
+      "end": 198.76,
+      "text": "招計算幹活",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 198.76,
+      "end": 199.28,
+      "text": "招聘來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 199.28,
+      "end": 200.08,
+      "text": "招聘來",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 200.2,
+      "end": 201.88,
+      "text": "慎重高你來招聘的工作",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 201.88,
+      "end": 202.36,
+      "text": "很少",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 202.36,
+      "end": 203.24,
+      "text": "慶祝归聘的聘的聘的工作",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 203.24,
+      "end": 204.4,
+      "text": "都不應找的工作大多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 205.96,
+      "end": 207.08,
+      "text": "更不如說什麼保密了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 207.08,
+      "end": 207.92,
+      "text": "是吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 207.92,
+      "end": 208.88,
+      "text": "山東農大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 208.88,
+      "end": 210.76,
+      "text": "山東大馬上平均流",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 210.76,
+      "end": 211.4,
+      "text": "平均流",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 211.4,
+      "end": 212.36,
+      "text": "就領用了嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 212.36,
+      "end": 213.2,
+      "text": "每年來招聘的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 213.2,
+      "end": 214.48,
+      "text": "多少個企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 214.48,
+      "end": 215.44,
+      "text": "什麼生物廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 215.44,
+      "end": 216.2,
+      "text": "化肥廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 216.2,
+      "end": 216.88,
+      "text": "似料廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 216.88,
+      "end": 217.6,
+      "text": "養豬廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 217.6,
+      "end": 218.12,
+      "text": "到這玩意",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 218.12,
+      "end": 219.32,
+      "text": "每年都這玩意",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 219.32,
+      "end": 220.16,
+      "text": "平均流了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 220.16,
+      "end": 221.68,
+      "text": "就好起來招聘了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 221.68,
+      "end": 223.48,
+      "text": "還有什麼煙台大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 223.48,
+      "end": 225.48,
+      "text": "一來大學新建了一個合工專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 225.48,
+      "end": 227.48,
+      "text": "就把新建合工專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 227.48,
+      "end": 229.44,
+      "text": "因為山東要在煙台",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 229.44,
+      "end": 231.24,
+      "text": "在微海建好幾合成站",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 231.24,
+      "end": 232.52,
+      "text": "不但正在建這三個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 232.52,
+      "end": 234.52,
+      "text": "而且合准建成的還有好幾個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 234.52,
+      "end": 235.72,
+      "text": "但是有用嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 235.72,
+      "end": 237.0,
+      "text": "我建在了你這兒了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 237.0,
+      "end": 238.28,
+      "text": "而且你們需要有個專業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 238.28,
+      "end": 239.44,
+      "text": "那我就要你們大學的嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 239.44,
+      "end": 240.8,
+      "text": "他不要啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 240.8,
+      "end": 242.64,
+      "text": "山東合成根本就不要",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 242.64,
+      "end": 244.24,
+      "text": "煙台大大孩子呀",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 244.24,
+      "end": 244.84,
+      "text": "不信的話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 244.84,
+      "end": 245.76,
+      "text": "你打這個話試試",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 245.76,
+      "end": 247.4,
+      "text": "打山東合成的人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.4,
+      "end": 247.76,
+      "text": "是電話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.76,
+      "end": 248.92,
+      "text": "你打個問的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 248.92,
+      "end": 249.76,
+      "text": "包括你看想",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 249.76,
+      "end": 251.84,
+      "text": "煙台大學合工人就業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 251.84,
+      "end": 254.4,
+      "text": "他在合專業每年只有一個孩子進合成",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 254.4,
+      "end": 256.12,
+      "text": "一個孩子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 256.12,
+      "end": 257.76,
+      "text": "你還選嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 257.76,
+      "end": 258.44,
+      "text": "而且我告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 258.44,
+      "end": 260.48,
+      "text": "想去合電根本就不應該學合工成",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 260.48,
+      "end": 262.0,
+      "text": "你去看一下每個央企",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 262.0,
+      "end": 263.64,
+      "text": "每年在哪個大招",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 263.64,
+      "end": 265.24,
+      "text": "每個大學招幾個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 265.24,
+      "end": 267.04,
+      "text": "每個專業招幾個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 267.04,
+      "end": 267.68,
+      "text": "你就知道了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 267.68,
+      "end": 270.2,
+      "text": "合電這是最多的電器能動自動化機器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 270.2,
+      "end": 271.32,
+      "text": "而不是合",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 271.32,
+      "end": 273.04,
+      "text": "所以山東的一本大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 273.04,
+      "end": 275.16,
+      "text": "除了山東理工大學以外",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 275.16,
+      "end": 277.32,
+      "text": "其他的一本大學都沒什麼進入比",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 277.32,
+      "end": 278.36,
+      "text": "都不太值得學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 278.36,
+      "end": 280.28,
+      "text": "每一個省的每一個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 280.28,
+      "end": 283.12,
+      "text": "你都能在我家長學院找到就業數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 283.12,
+      "end": 284.4,
+      "text": "你想出的哪個大學",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "山東除了山東理工大學以外山東的其他一本大學都不太著急比如企業大學、清了大學千兩年近得比較多的海爾海信技隊比較多但是沒用啊海爾海信這兩年雙飛大學一個不要啊一個不要啊海信也是雙飛一個不要別的單位技隊比較多因為銀行啊化工廠銀行商的一般般了只是因為在清島有醫學有法學比較厲害所以整體分數很高很高但是它的功課專業就業絕對對不起的分數山東可以大學山東可以大學說出話就業還可以比如你看一下它的電器機器自動化專業分別去了什麼單位去了幾個人就業還可以但是你去看一下山東理工大學每個專業去了什麼單位去了幾個人基本上跟它一模一樣一模一樣但是山東理工大學比山東科技分了第三次數字了對吧不過山東科技有幾個專業可以比山東原山東原有安全採礦還有地址訂單班確實現在不錯它分了最低的專業反而是下筆超級高當然假如你想去山東的話假如你能出什麼話還有幾個分動地的清島科技向焦類的黃普軍校就是個校伙每年確實每年罪的的招兵會秋極招聘向焦類的好企也都來著什麼賽倫集團林陸倫胎司角倫胎都來著確實都來著那能夠給多少錢本科四千五碩士六千塊錢不就這樣嗎而且相交企業雄不利待於嗎沒什麼不利待於所以名氣超大就業很一般的然後是幾年大學幾年大學沒想要特色每年來招聘的基本都是普通企業什麼只要廠建材廠水泥廠剛爹廠工地人物業管理公司幾年二劑床幾年二劑床不錯幾年二劑床不錯是一個傳統的機械的制造業確實有但是能經得很少每年招聘的都是幾個單位什麼只要廠工地人花工茶多廣場裡公大學就不能說了招聘最好的單位官方信任的告訴你們假如交配的最好的單位中鐵二劑工地人中電鍵工地人貌財險保險公司的七路歸大學網紅演校名氣超大就業沒啥就業甚至他說他保密專業每年九十個人能進保密局十六個能進中國兵器中國電客我告訴你這數據大概是假的首先你看一下國際保密局國家保密局每個二劑單位的招聘數據你看一下全國的保密局也就照個一兩百人全國照一兩百人照什麼樣照計算機類法學類財快類經濟類計算機類全國也有照個似乎神你平常你們學校就有十六個人進保密局別的學校的計算機就進不了保密局還有他進中國兵器中國電客代表率也會假的首先中國電子中國電客作為福利代表最早聯合器普通二劑的每資格普通二劑進不去各不算其中工業了包括中國兵器工業中國兵器裝備的招聘大學除了九八五二二再加上兵工器再加上煙大實行工業還有哈里公還有幾個二本還有幾個三本但是根本沒有起入工業沒有起入工業包括你看企業工業大學最大的招聘位秋招企業工業報告都告訴你們來招聘的沒什麼好起來招沒什麼好企業你看一下他招聘了幾千個企業你看一下啥好企業都沒有根本就沒有軍工的企業來招聘的都是什麼招銷售的招服務員的招計算幹活招聘來招聘來慎重高你來招聘的工作很少慶祝归聘的聘的聘的工作都不應找的工作大多更不如說什麼保密了是吧山東農大山東大馬上平均流平均流就領用了嗎每年來招聘的多少個企業什麼生物廠化肥廠似料廠養豬廠到這玩意每年都這玩意平均流了就好起來招聘了還有什麼煙台大學一來大學新建了一個合工專業就把新建合工專業因為山東要在煙台在微海建好幾合成站不但正在建這三個而且合准建成的還有好幾個但是有用嗎我建在了你這兒了而且你們需要有個專業那我就要你們大學的嗎他不要啊山東合成根本就不要煙台大大孩子呀不信的話你打這個話試試打山東合成的人是電話你打個問的包括你看想煙台大學合工人就業他在合專業每年只有一個孩子進合成一個孩子你還選嗎而且我告訴你想去合電根本就不應該學合工成你去看一下每個央企每年在哪個大招每個大學招幾個人每個專業招幾個人你就知道了合電這是最多的電器能動自動化機器而不是合所以山東的一本大學除了山東理工大學以外其他的一本大學都沒什麼進入比都不太值得學每一個省的每一個大學你都能在我家長學院找到就業數據你想出的哪個大學"
+}

@@ -1,0 +1,520 @@
+{
+  "video_id": "7451077631753112844",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 297,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "text": "要做好 Good night",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 5.76,
+      "end": 7.48,
+      "text": "開著了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 8.54,
+      "end": 9.78,
+      "text": "你還沒啤酒",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.08,
+      "end": 12.92,
+      "text": "沒啞",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.92,
+      "end": 13.92,
+      "text": "他是水潮多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.58,
+      "end": 19.52,
+      "text": "來了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 21.2,
+      "end": 22.64,
+      "text": "又收ine呆了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.0,
+      "end": 30.5,
+      "text": "我",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 53.5,
+      "end": 54.8,
+      "text": "来 我都赶紧往后跑了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 54.8,
+      "end": 55.8,
+      "text": "我还在自己站呢",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.8,
+      "end": 59.8,
+      "text": "来了 我上",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 59.8,
+      "end": 60.8,
+      "text": "走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.8,
+      "end": 68.8,
+      "text": "上来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 76.8,
+      "end": 78.8,
+      "text": "走 走 走 走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 79.8,
+      "end": 80.8,
+      "text": "走 走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 87.8,
+      "end": 88.8,
+      "text": "来 走 走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 96.8,
+      "end": 97.8,
+      "text": "走 走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 98.8,
+      "end": 99.8,
+      "text": "走 走 走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.8,
+      "end": 102.8,
+      "text": "走 走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 109.8,
+      "end": 111.8,
+      "text": "来 空气泡脑",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 111.8,
+      "end": 112.8,
+      "text": "来 空气",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 112.8,
+      "end": 114.8,
+      "text": "断了个 断了个 跑 断了个车",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 116.8,
+      "end": 118.8,
+      "text": "接 接断了个空",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 124.8,
+      "end": 126.8,
+      "text": "你去看 你去看 毛啊 你去看毛啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 126.8,
+      "end": 128.8,
+      "text": "你拍两个视频 你去看 看毛啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 128.8,
+      "end": 129.8,
+      "text": "看毛啊",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 136.8,
+      "end": 138.8,
+      "text": "MHM蓝色",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 143.8,
+      "end": 145.8,
+      "text": "晏蓝的 晏蓝的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 145.8,
+      "end": 147.8,
+      "text": "车了 水着 车了 水着",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 155.8,
+      "end": 156.8,
+      "text": "哦 哦 哦",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 158.8,
+      "end": 160.8,
+      "text": "螺旋了螺旋了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 166.8,
+      "end": 168.8,
+      "text": "螺旋了我操",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 188.8,
+      "end": 190.8,
+      "text": "螺旋了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 192.8,
+      "end": 194.8,
+      "text": "哇塵",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 194.8,
+      "end": 196.8,
+      "text": "我偷偷",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 196.8,
+      "end": 198.8,
+      "text": "走走走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 198.8,
+      "end": 200.8,
+      "text": "出去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 204.8,
+      "end": 206.8,
+      "text": "哇塵",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 210.8,
+      "end": 212.8,
+      "text": "哇塵",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 212.8,
+      "end": 214.8,
+      "text": "掙口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 218.8,
+      "end": 222.84,
+      "text": "在陪空",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 223.8,
+      "end": 225.8,
+      "text": "走進樓梯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 228.8,
+      "end": 231.8,
+      "text": "走進樓梯",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 234.8,
+      "end": 238.8,
+      "text": "去進我就",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 238.8,
+      "end": 240.8,
+      "text": "出水",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 240.8,
+      "end": 242.08,
+      "text": "你不要",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 242.08,
+      "end": 243.2,
+      "text": "我好想你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.2,
+      "end": 248.2,
+      "text": "哇塵",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 251.48,
+      "end": 253.28,
+      "text": "沒有 它沒有放在我右中口",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 254.96,
+      "end": 255.8,
+      "text": "正確我先走",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 258.8,
+      "end": 260.24,
+      "text": "沒有 它沒有放在我右中",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 264.08,
+      "end": 265.36,
+      "text": "哎呀 終於",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 267.2,
+      "end": 267.8,
+      "text": "終於",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 270.8,
+      "end": 272.8,
+      "text": "我全部都吃不去了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 272.8,
+      "end": 273.8,
+      "text": "来来来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 273.8,
+      "end": 274.8,
+      "text": "还没翻",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 274.8,
+      "end": 275.8,
+      "text": "刚刚下面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 275.8,
+      "end": 276.8,
+      "text": "我这个还掉我的跳",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 278.8,
+      "end": 279.8,
+      "text": "车车车",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 279.8,
+      "end": 280.8,
+      "text": "我都吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 280.8,
+      "end": 281.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 281.8,
+      "end": 282.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 282.8,
+      "end": 283.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 283.8,
+      "end": 284.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 284.8,
+      "end": 285.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 285.8,
+      "end": 286.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 286.8,
+      "end": 287.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 287.8,
+      "end": 288.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 288.8,
+      "end": 289.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 289.8,
+      "end": 290.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 290.8,
+      "end": 291.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 291.8,
+      "end": 292.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 292.8,
+      "end": 293.8,
+      "text": "我吃",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "要做好 Good night開著了你還沒啤酒沒啞他是水潮多來了又收ine呆了我来 我都赶紧往后跑了我还在自己站呢来了 我上走上来走 走 走 走走 走来 走 走走 走走 走 走走 走来 空气泡脑来 空气断了个 断了个 跑 断了个车接 接断了个空你去看 你去看 毛啊 你去看毛啊你拍两个视频 你去看 看毛啊看毛啊MHM蓝色晏蓝的 晏蓝的车了 水着 车了 水着哦 哦 哦螺旋了螺旋了螺旋了我操螺旋了哇塵我偷偷走走走出去哇塵哇塵掙口在陪空走進樓梯走進樓梯去進我就出水你不要我好想你哇塵沒有 它沒有放在我右中口正確我先走沒有 它沒有放在我右中哎呀 終於終於我全部都吃不去了来来来还没翻刚刚下面我这个还掉我的跳车车车我都吃我吃我吃我吃我吃我吃我吃我吃我吃我吃我吃我吃我吃我吃"
+}

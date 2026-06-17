@@ -1,0 +1,408 @@
+{
+  "video_id": "7603554048050254821",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 477,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.24,
+      "text": "志愿田报三步法学会了之后",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 3.24,
+      "end": 4.64,
+      "text": "你自己能报志愿",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 4.64,
+      "end": 8.28,
+      "text": "第一步用这种志愿卡",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 8.28,
+      "end": 10.68,
+      "text": "把比你分高20分的大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.68,
+      "end": 13.32,
+      "text": "跟低20分的大学都给找出来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 13.32,
+      "end": 14.88,
+      "text": "可能你能找到50座所",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.88,
+      "end": 18.48,
+      "text": "第二步把每个大学的聚业数据看一看",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.48,
+      "end": 20.32,
+      "text": "看有什么好企业招聘",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.32,
+      "end": 22.76,
+      "text": "比如说这里面有个河北大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 22.76,
+      "end": 25.6,
+      "text": "你发现河北大学来招聘的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 25.6,
+      "end": 27.32,
+      "text": "都是学尔斯副导班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 27.32,
+      "end": 29.72,
+      "text": "只要常导班的3招销售",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 29.72,
+      "end": 32.32,
+      "text": "产生导班的小米不过来招销售",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 32.32,
+      "end": 34.24,
+      "text": "都是这类企业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 34.24,
+      "end": 37.04,
+      "text": "所以这个时候就把大学删掉",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 37.04,
+      "end": 39.64,
+      "text": "哪怕他排名特别高也不要选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 39.64,
+      "end": 42.2,
+      "text": "比如哈尔宾李宫大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 42.2,
+      "end": 44.4,
+      "text": "你发现他就会特别好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.4,
+      "end": 46.68,
+      "text": "招聘的好企业特别多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 46.68,
+      "end": 48.4,
+      "text": "这个时候就把他留下来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.4,
+      "end": 49.56,
+      "text": "这样的话",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 49.56,
+      "end": 51.64,
+      "text": "你可能从这50个大学里面",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 51.64,
+      "end": 53.08,
+      "text": "篩选出5流个来",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 53.08,
+      "end": 55.16,
+      "text": "第三步选专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 55.16,
+      "end": 57.52,
+      "text": "选专业不是看大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.52,
+      "end": 59.36,
+      "text": "专业是哪个是立墙",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 59.4,
+      "end": 61.4,
+      "text": "比如这家工业大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.4,
+      "end": 63.16,
+      "text": "他的化学机械",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 63.16,
+      "end": 65.44,
+      "text": "弄化计算机是立特别强",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 65.44,
+      "end": 67.12,
+      "text": "但是不是选他们",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 67.12,
+      "end": 69.32,
+      "text": "而是看这家工业大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 69.32,
+      "end": 70.96,
+      "text": "序处都什么单位",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.96,
+      "end": 73.48,
+      "text": "比如说去了都是安奸巨头",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 73.48,
+      "end": 75.48,
+      "text": "海康威士大华电子",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 75.48,
+      "end": 78.48,
+      "text": "序光学都是电子光电巨头",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.48,
+      "end": 80.36,
+      "text": "所以我要选他的电子类",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 80.36,
+      "end": 82.28,
+      "text": "个光电力最绝的选",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.28,
+      "end": 85.32,
+      "text": "而不是他的王牌化工机械自动化",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 85.32,
+      "end": 86.92,
+      "text": "另外还有个大学",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 86.92,
+      "end": 88.32,
+      "text": "比如失铁大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 88.36,
+      "end": 90.76,
+      "text": "失铁大每年进体陆局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 90.76,
+      "end": 93.4,
+      "text": "进中车进国能特别多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 93.4,
+      "end": 95.52,
+      "text": "那我就看体陆局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 95.52,
+      "end": 97.8,
+      "text": "每个专业分别着了多人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 97.8,
+      "end": 99.6,
+      "text": "看哪个专业着的人多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 99.6,
+      "end": 100.4,
+      "text": "我选哪个专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 100.4,
+      "end": 101.4,
+      "text": "比如说招对着的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 101.4,
+      "end": 102.08,
+      "text": "交通应书",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 102.08,
+      "end": 102.72,
+      "text": "电器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 102.72,
+      "end": 103.56,
+      "text": "车量",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 103.56,
+      "end": 104.28,
+      "text": "接设计",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 104.28,
+      "end": 105.12,
+      "text": "轨道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 105.12,
+      "end": 105.8,
+      "text": "招对多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 105.8,
+      "end": 107.0,
+      "text": "我选这几专业",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.0,
+      "end": 107.64,
+      "text": "这样的话",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 107.64,
+      "end": 108.68,
+      "text": "你的证表就出来了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 108.68,
+      "end": 111.24,
+      "text": "这是最有效的支援天报方式",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "志愿田报三步法学会了之后你自己能报志愿第一步用这种志愿卡把比你分高20分的大学跟低20分的大学都给找出来可能你能找到50座所第二步把每个大学的聚业数据看一看看有什么好企业招聘比如说这里面有个河北大学你发现河北大学来招聘的都是学尔斯副导班只要常导班的3招销售产生导班的小米不过来招销售都是这类企业所以这个时候就把大学删掉哪怕他排名特别高也不要选比如哈尔宾李宫大学你发现他就会特别好招聘的好企业特别多这个时候就把他留下来这样的话你可能从这50个大学里面篩选出5流个来第三步选专业选专业不是看大学专业是哪个是立墙比如这家工业大学他的化学机械弄化计算机是立特别强但是不是选他们而是看这家工业大学序处都什么单位比如说去了都是安奸巨头海康威士大华电子序光学都是电子光电巨头所以我要选他的电子类个光电力最绝的选而不是他的王牌化工机械自动化另外还有个大学比如失铁大失铁大每年进体陆局进中车进国能特别多那我就看体陆局每个专业分别着了多人看哪个专业着的人多我选哪个专业比如说招对着的交通应书电器车量接设计轨道招对多我选这几专业这样的话你的证表就出来了这是最有效的支援天报方式"
+}

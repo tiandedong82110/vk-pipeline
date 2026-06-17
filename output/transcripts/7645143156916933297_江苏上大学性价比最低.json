@@ -1,0 +1,1031 @@
+{
+  "video_id": "7645143156916933297_江苏上大学性价比最低",
+  "language": "zh",
+  "model_used": "faster-whisper-base",
+  "word_count": 1235,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "text": "上大學性價比最低的省分之一",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 3.6,
+      "end": 4.48,
+      "text": "江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 4.48,
+      "end": 5.32,
+      "text": "你要知道",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 5.32,
+      "end": 6.96,
+      "text": "只要這個大學在江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 6.96,
+      "end": 8.48,
+      "text": "肺肯定有超級高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 8.48,
+      "end": 10.96,
+      "text": "因為江蘇的孩子想像到江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 10.96,
+      "end": 12.76,
+      "text": "外省的孩子也像是江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 12.76,
+      "end": 14.88,
+      "text": "因為江蘇經濟好大學多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 14.88,
+      "end": 15.96,
+      "text": "所以都想去",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 15.96,
+      "end": 17.2,
+      "text": "但是你去看一下",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 17.2,
+      "end": 18.84,
+      "text": "江蘇的每個大學去了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 18.84,
+      "end": 20.64,
+      "text": "什麼單位去了幾個數據",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 20.64,
+      "end": 22.24,
+      "text": "很多很多大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 22.24,
+      "end": 24.64,
+      "text": "就業絕對對不起那個高分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 24.64,
+      "end": 26.88,
+      "text": "比如咱們就拿電器跟計算機",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 26.88,
+      "end": 28.48,
+      "text": "這兩大主流方向來講",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 28.52,
+      "end": 30.16,
+      "text": "比如男性大的電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 30.16,
+      "end": 32.4,
+      "text": "還有男精雷大的電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 32.4,
+      "end": 35.56,
+      "text": "他們的電器竟然跟東北電力粉樣高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 35.56,
+      "end": 38.12,
+      "text": "你要知道東北電力大學電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 38.12,
+      "end": 41.36,
+      "text": "超路孩子去的是山東江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 41.36,
+      "end": 42.28,
+      "text": "這類的電網",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 42.28,
+      "end": 44.12,
+      "text": "包括你們江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 44.12,
+      "end": 46.64,
+      "text": "浙江還有廣東最好的陽光器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 46.64,
+      "end": 47.84,
+      "text": "比如國電頭江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 47.84,
+      "end": 48.68,
+      "text": "歸園頭廣東",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 48.68,
+      "end": 50.68,
+      "text": "招的最多的一定有東北電力",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 50.68,
+      "end": 51.68,
+      "text": "一定有東北電力",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 51.68,
+      "end": 53.08,
+      "text": "所以男性大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 53.08,
+      "end": 56.0,
+      "text": "男性雷大學竟然跟東北電力粉樣高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 56.0,
+      "end": 57.04,
+      "text": "存這個小夥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 57.08,
+      "end": 58.48,
+      "text": "包括男精雷大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 58.48,
+      "end": 60.36,
+      "text": "男精雷大學電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 60.36,
+      "end": 61.92,
+      "text": "竟然跟三峽大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 61.92,
+      "end": 64.16,
+      "text": "長沙里公大學富陽高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 64.16,
+      "end": 66.28,
+      "text": "你去看一下男精雷大學具體",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 66.28,
+      "end": 68.36,
+      "text": "就會去向電網的話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 68.36,
+      "end": 70.48,
+      "text": "他們一下資格發電量器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 70.48,
+      "end": 72.36,
+      "text": "確實有一點能進中核的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 72.36,
+      "end": 73.24,
+      "text": "去是有幾個",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 73.24,
+      "end": 75.72,
+      "text": "但是你看下長沙里公大學電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 75.72,
+      "end": 77.32,
+      "text": "去了什麼單位去了幾個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 77.32,
+      "end": 78.76,
+      "text": "完全不一個量級的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 78.76,
+      "end": 80.56,
+      "text": "想去你們江浙的發電量器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 80.56,
+      "end": 82.12,
+      "text": "太容易了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 82.12,
+      "end": 84.64,
+      "text": "包括男同大學電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 84.68,
+      "end": 87.4,
+      "text": "竟然比實鐵大的電器還高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 87.4,
+      "end": 89.68,
+      "text": "不同大學電器能幹啥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 89.68,
+      "end": 92.0,
+      "text": "但是實鐵大的電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 92.0,
+      "end": 94.64,
+      "text": "一定能回江蘇的上海局",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 94.64,
+      "end": 97.4,
+      "text": "甚至連洋洲大學的電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 97.4,
+      "end": 98.8,
+      "text": "你說能幹啥",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 98.8,
+      "end": 100.0,
+      "text": "電網",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 100.0,
+      "end": 100.84,
+      "text": "電場",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 100.84,
+      "end": 103.08,
+      "text": "電力電力巨頭都去不了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 103.08,
+      "end": 105.16,
+      "text": "他竟然比哈里公富來高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 105.16,
+      "end": 108.24,
+      "text": "你去看一下華爾濱李公大學電器",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 108.24,
+      "end": 109.28,
+      "text": "說是就會去向",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 109.28,
+      "end": 110.04,
+      "text": "我告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 110.04,
+      "end": 112.92,
+      "text": "他去了都是江浙的電力電的巨頭",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 112.92,
+      "end": 114.6,
+      "text": "所以完全不會擋詞",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 114.6,
+      "end": 115.8,
+      "text": "對比原電器了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 115.8,
+      "end": 118.16,
+      "text": "咱對比計算機電子已經行吧",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 118.16,
+      "end": 120.96,
+      "text": "比如計算機蘇州大學計算機",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 120.96,
+      "end": 124.2,
+      "text": "竟然敢跟深圳大學計算機負擔樣高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 124.2,
+      "end": 126.12,
+      "text": "你去看一下每個大廠",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 126.12,
+      "end": 128.08,
+      "text": "在每個大學的人說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 128.08,
+      "end": 131.04,
+      "text": "深圳大學能排到全國前十幾",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 131.04,
+      "end": 133.48,
+      "text": "而蘇大連排都排排不好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 133.48,
+      "end": 134.52,
+      "text": "包括男性大",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 134.52,
+      "end": 135.96,
+      "text": "男性大就會笑話",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 135.96,
+      "end": 137.76,
+      "text": "男性大的騰訊班",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 137.76,
+      "end": 140.04,
+      "text": "竟然比和航電的快高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 140.04,
+      "end": 140.8,
+      "text": "有用嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 140.8,
+      "end": 142.72,
+      "text": "男性的騰訊班能夠騰訊嗎",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 142.76,
+      "end": 144.4,
+      "text": "這個球一年進零個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 144.4,
+      "end": 145.48,
+      "text": "進零個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 145.48,
+      "end": 146.44,
+      "text": "包括生學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 146.44,
+      "end": 147.76,
+      "text": "生學也很差",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 147.76,
+      "end": 149.64,
+      "text": "包括男性裏的大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 149.64,
+      "end": 155.12,
+      "text": "江蘇大學計算機竟然比重慶油電大學負擔高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 155.12,
+      "end": 157.4,
+      "text": "你去看一下重慶大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 157.4,
+      "end": 158.96,
+      "text": "二年",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 158.96,
+      "end": 160.4,
+      "text": "二三年",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 160.4,
+      "end": 161.32,
+      "text": "二四年",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 161.32,
+      "end": 162.56,
+      "text": "二五年的就去向",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 162.56,
+      "end": 164.64,
+      "text": "你要知道重慶油電",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 164.64,
+      "end": 166.0,
+      "text": "他在計算機電子類",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 166.0,
+      "end": 168.56,
+      "text": "是比將近三分之一二要還厲害",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 168.56,
+      "end": 169.92,
+      "text": "但是在江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 169.92,
+      "end": 171.92,
+      "text": "他的分數竟然比不過江蘇大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 171.92,
+      "end": 174.36,
+      "text": "竟然比不過男性裏的大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 174.36,
+      "end": 176.32,
+      "text": "所以江蘇的很多很多大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 176.32,
+      "end": 178.36,
+      "text": "下比超低超低",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 178.36,
+      "end": 180.04,
+      "text": "當然江蘇與好大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 180.04,
+      "end": 181.08,
+      "text": "比如像南航",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 181.08,
+      "end": 181.72,
+      "text": "南里",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 181.72,
+      "end": 183.88,
+      "text": "這頂級二要確實沒得說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 183.88,
+      "end": 185.32,
+      "text": "包括海大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 185.32,
+      "end": 186.08,
+      "text": "捉寬大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 186.08,
+      "end": 188.28,
+      "text": "他們的電器能動自動化機器也缺了很厲害",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 188.28,
+      "end": 189.6,
+      "text": "卻超級好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 189.6,
+      "end": 191.0,
+      "text": "包括男性裏的",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 191.0,
+      "end": 193.96,
+      "text": "男性油電的就業比一半的二要還厲害",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 193.96,
+      "end": 195.24,
+      "text": "包括男性共識選",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 195.24,
+      "end": 197.0,
+      "text": "男共識選不管是電網跟發電",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 197.0,
+      "end": 197.68,
+      "text": "超級人可",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 197.68,
+      "end": 198.76,
+      "text": "進的超級多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 198.76,
+      "end": 200.76,
+      "text": "但是江蘇的其他很多日本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 200.8,
+      "end": 202.28,
+      "text": "新加坡特本也特本地",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 202.28,
+      "end": 203.72,
+      "text": "甚至可以這麼跟你說",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 203.72,
+      "end": 205.96,
+      "text": "江蘇除了我剛說了幾個大學之外",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 205.96,
+      "end": 207.08,
+      "text": "你只要出手",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 207.08,
+      "end": 209.84,
+      "text": "我那你選到分數比你低二三十分",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 209.84,
+      "end": 211.8,
+      "text": "就業比你還好的大學性性",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 211.8,
+      "end": 214.08,
+      "text": "所以江蘇新加坡太低了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 214.08,
+      "end": 215.88,
+      "text": "不過江蘇有幾個小日本劇本",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 215.88,
+      "end": 217.48,
+      "text": "超級好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 217.48,
+      "end": 220.2,
+      "text": "所以對於大部分中低四種者來講",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 220.2,
+      "end": 221.2,
+      "text": "只要你考不到南航",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 221.2,
+      "end": 224.12,
+      "text": "南裏江蘇的大學稍微是弄點",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 224.12,
+      "end": 227.36,
+      "text": "甚至連上海上海一家最高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 227.36,
+      "end": 229.64,
+      "text": "只要需要在上海分一定超級高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 229.64,
+      "end": 232.92,
+      "text": "但是你去看一下上海的每一個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 232.92,
+      "end": 235.6,
+      "text": "畢業去了什麼企業去了幾個人",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 235.6,
+      "end": 237.64,
+      "text": "甚至上海經驗",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 237.64,
+      "end": 239.52,
+      "text": "小花本子就業都超級好",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 239.52,
+      "end": 242.12,
+      "text": "人家分高但是值確實值",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 242.12,
+      "end": 243.64,
+      "text": "就業對體的分數",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 243.64,
+      "end": 245.44,
+      "text": "但是江蘇很多好的大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 245.44,
+      "end": 247.44,
+      "text": "下比太低太低了",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 247.44,
+      "end": 248.28,
+      "text": "而求高低",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 248.28,
+      "end": 249.56,
+      "text": "今年會分更高",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 249.56,
+      "end": 250.12,
+      "text": "你信不信",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 250.12,
+      "end": 251.6,
+      "text": "不全網都在吹江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 251.6,
+      "end": 252.92,
+      "text": "都在吹江蘇",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 252.92,
+      "end": 253.8,
+      "text": "他們和了大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 253.8,
+      "end": 254.92,
+      "text": "新加坡會越來越低",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 254.92,
+      "end": 255.8,
+      "text": "越來越低",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 255.8,
+      "end": 257.8,
+      "text": "每一個省的每一個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 257.8,
+      "end": 259.28,
+      "text": "畢業去了什麼企業",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 259.32,
+      "end": 260.16,
+      "text": "去的人多不多",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 260.16,
+      "end": 261.24,
+      "text": "我都能告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 261.24,
+      "end": 262.36,
+      "text": "包括江蘇的每個大學",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 262.36,
+      "end": 263.28,
+      "text": "我都能告訴你",
+      "confidence": 0,
+      "speaker": ""
+    },
+    {
+      "start": 263.28,
+      "end": 264.56,
+      "text": "你想知道那個大學",
+      "confidence": 0,
+      "speaker": ""
+    }
+  ],
+  "full_text": "上大學性價比最低的省分之一江蘇你要知道只要這個大學在江蘇肺肯定有超級高因為江蘇的孩子想像到江蘇外省的孩子也像是江蘇因為江蘇經濟好大學多所以都想去但是你去看一下江蘇的每個大學去了什麼單位去了幾個數據很多很多大學就業絕對對不起那個高分比如咱們就拿電器跟計算機這兩大主流方向來講比如男性大的電器還有男精雷大的電器他們的電器竟然跟東北電力粉樣高你要知道東北電力大學電器超路孩子去的是山東江蘇這類的電網包括你們江蘇浙江還有廣東最好的陽光器比如國電頭江蘇歸園頭廣東招的最多的一定有東北電力一定有東北電力所以男性大男性雷大學竟然跟東北電力粉樣高存這個小夥包括男精雷大學男精雷大學電器竟然跟三峽大學長沙里公大學富陽高你去看一下男精雷大學具體就會去向電網的話他們一下資格發電量器確實有一點能進中核的去是有幾個但是你看下長沙里公大學電器去了什麼單位去了幾個人完全不一個量級的想去你們江浙的發電量器太容易了包括男同大學電器竟然比實鐵大的電器還高不同大學電器能幹啥但是實鐵大的電器一定能回江蘇的上海局甚至連洋洲大學的電器你說能幹啥電網電場電力電力巨頭都去不了他竟然比哈里公富來高你去看一下華爾濱李公大學電器說是就會去向我告訴你他去了都是江浙的電力電的巨頭所以完全不會擋詞對比原電器了咱對比計算機電子已經行吧比如計算機蘇州大學計算機竟然敢跟深圳大學計算機負擔樣高你去看一下每個大廠在每個大學的人說深圳大學能排到全國前十幾而蘇大連排都排排不好包括男性大男性大就會笑話男性大的騰訊班竟然比和航電的快高有用嗎男性的騰訊班能夠騰訊嗎這個球一年進零個人進零個人包括生學生學也很差包括男性裏的大學江蘇大學計算機竟然比重慶油電大學負擔高你去看一下重慶大學二年二三年二四年二五年的就去向你要知道重慶油電他在計算機電子類是比將近三分之一二要還厲害但是在江蘇他的分數竟然比不過江蘇大學竟然比不過男性裏的大學所以江蘇的很多很多大學下比超低超低當然江蘇與好大學比如像南航南里這頂級二要確實沒得說包括海大學捉寬大學他們的電器能動自動化機器也缺了很厲害卻超級好包括男性裏的男性油電的就業比一半的二要還厲害包括男性共識選男共識選不管是電網跟發電超級人可進的超級多但是江蘇的其他很多日本新加坡特本也特本地甚至可以這麼跟你說江蘇除了我剛說了幾個大學之外你只要出手我那你選到分數比你低二三十分就業比你還好的大學性性所以江蘇新加坡太低了不過江蘇有幾個小日本劇本超級好所以對於大部分中低四種者來講只要你考不到南航南裏江蘇的大學稍微是弄點甚至連上海上海一家最高只要需要在上海分一定超級高但是你去看一下上海的每一個大學畢業去了什麼企業去了幾個人甚至上海經驗小花本子就業都超級好人家分高但是值確實值就業對體的分數但是江蘇很多好的大學下比太低太低了而求高低今年會分更高你信不信不全網都在吹江蘇都在吹江蘇他們和了大學新加坡會越來越低越來越低每一個省的每一個大學畢業去了什麼企業去的人多不多我都能告訴你包括江蘇的每個大學我都能告訴你你想知道那個大學"
+}
